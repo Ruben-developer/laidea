@@ -9,6 +9,9 @@ biografías, favoritos, modo oscuro/claro, filtros y estadísticas. Deploy en Cl
 `laidea-beta.antarquia.cl` desde `develop`). GitHub Pages quedó retirado.
 (rollback = revertir el DNS a `ruben-developer.github.io`).
 
+Antes de tocar el repo, carga la skill `antarquia-sitios`; para catálogo,
+`antarquia-contenido`.
+
 ## Stack (IMPORTANTE)
 - **React 18** + **Vite 4** + **Tailwind CSS 3** — JavaScript/JSX (NO TypeScript).
 - Commands:
@@ -166,7 +169,15 @@ data/registros/   # registro.json (métricas diarias del agente)
 - Además de la tarea del plan, el agente puede hacer 1-2 mejoras pequeñas y seguras
   por turno, en commits separados.
 
-## Subagentes disponibles
-- `@daily-dev` (primary): rutina diaria autónoma, 2 turnos (00:00 y 12:00).
-- `@ux-review`: revisa UX/UI y entrega `data/registros/ux-report.md`.
-- `@content-importer`: importa obras (PDFs/docx locales) con `pdftotext` y verifica HTTP 200 antes de publicar.
+## Agentes y skills
+- Skill `antarquia-sitios`: convenciones del paraguas, Workers y verificación.
+- Skill `antarquia-contenido`: esquemas de catálogo, licencias e invariantes.
+- `antarquia-qa` (global): revisión read-only; entrega informe con severidad.
+- `antarquia-ops` (global): build, deploy beta/prod y verificación.
+- `security-audit` (global): auditoría de seguridad antes de publicar.
+- `ux-review` (repo): revisa UX/UI y accesibilidad; escribe
+  `data/registros/ux-report.md`.
+- `content-importer` (repo): importa obras con `pdftotext` y verifica HTTP 200
+  antes de publicar.
+- La rutina diaria (`daily-dev`) es una tarea programada del agente principal,
+  no un subagente.
