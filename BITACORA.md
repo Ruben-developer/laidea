@@ -202,10 +202,17 @@
 | — | 🧑 Manual | (pendiente) | **La cabecera vuelve a ser texto (PRE).** Se retira el logotipo-imagen y se restaura **«La Idea»** como `<h1>` con la misma tipografía y tamaño que los títulos de sección (`text-3xl md:text-4xl font-display uppercase tracking-wide`, rojo de noche / ámbar de día). Debajo, **«Biblioteca Digital Anarquista»** en sans. Se elimina la regla de `estilos-extra.css` que fijaba el `h1` de Collage Vino en `clamp(2.9rem,7.5vw,6rem)` y pisaba las clases de tamaño. `npm run check` verde: **285 tests** (13 skipped), 0 errores de lint, build OK. |
 | — | 🧑 Manual | (pendiente) | **Tamaño de cabecera (PRE).** «La Idea» sube **3 pt** (30 → 34 px en móvil, 36 → 40 px en escritorio) y «Biblioteca Digital Anarquista» sube **1 pt** (12/14/16 → 13,3/15,3/17,3 px). `npm run check` verde: **285 tests** (13 skipped), 0 errores de lint, build OK. |
 | — | 🧑 Manual | (pendiente) | **Más tamaño en la cabecera (PRE).** «La Idea» sube otro poco: **+1 pt** en móvil (34 → 35,3 px) y **+3 pt** en escritorio (40 → 44 px). El subtítulo no cambia. `npm run check` verde: **285 tests** (13 skipped), 0 errores de lint, build OK. |
+| — | 🧑 Manual | `07a8c2e` | **Promoción a producción.** `develop` se fusiona en `main` (`e7571f5`) con la reorganización de Praxis, el estilo único, la cabecera de texto y los ajustes de tamaño. El primer despliegue falló porque Cloudflare no permite mover la ruta `laidea.antarquia.cl` a un worker nuevo: se conserva el nombre interno `biblioteca-anarquista` en `wrangler.prod.jsonc` (`07a8c2e`). Producción responde **200** con el bundle nuevo (`index-6d2eb4b8.js`); CI verde: lint, **285 tests**, build y deploy OK. `develop` queda sincronizado con `main`. |
 
 > Verificación: `npm run check` (lint 0 errores + **296 tests** + build) verde; capturas de mapa día/noche, Praxis y línea temporal en Clásico. Solo en `develop` → `laidea-beta.antarquia.cl`.
 
-> **Reorganización de Praxis (tandas 1 y 2):** verificado en beta con **25 corrientes**; «Anarquismo sin adjetivos» pasa de 152 a **64 obras**, las **152 originales siguen cubiertas** y las nuevas categorías muestran 7 y 9 obras. Producción sigue en `dda890c`.
+> **Reorganización de Praxis (tandas 1 y 2):** verificado en beta con **25 corrientes**; «Anarquismo sin adjetivos» pasa de 152 a **64 obras**, las **152 originales siguen cubiertas** y las nuevas categorías muestran 7 y 9 obras. Producción ya incluye esas tandas tras la promoción a `main` (`07a8c2e`).
+
+## 2026-11-06 — Línea temporal: fuera el botón de filtros (PRE)
+
+| Hora | Tipo | Commit | Detalle |
+|------|------|--------|---------|
+| — | 🧑 Manual | (pendiente) | **Línea temporal más simple (PRE).** Se elimina el botón **«Filtros»** y su panel de década/categoría/región; queda solo el buscador de eventos. Cuando la búsqueda no devuelve resultados, la vista ya no se sustituye por una tarjeta de bloqueo: el buscador sigue visible y editable, y el aviso «No hay eventos que coincidan con la búsqueda» aparece dentro del timeline. `npm run check` verde: **283 tests** (13 skipped), 0 errores de lint, build OK. |
 
 ## Estado actual
 
