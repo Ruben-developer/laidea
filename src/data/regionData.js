@@ -929,6 +929,38 @@ export const regionData = {
     "iso": "es",
     "books": [
       {
+        "title": "Durruti en la revolución española",
+        "author": "Abel Paz",
+        "category": "historia",
+        "filename": "Abel Paz - Durruti en la revolución española (1996).pdf",
+        "pubYear": 1996
+      },
+      {
+        "title": "Pequea historia del reformismo okupa matritense",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "historia",
+        "filename": "Distribuidora Peligrosidad Social - Pequea historia del reformismo okupa matritense.pdf"
+      },
+      {
+        "title": "Homenaje a Catalua",
+        "author": "George Orwell",
+        "category": "historia",
+        "filename": "George Orwell - Homenaje a Catalua.pdf"
+      },
+      {
+        "title": "Mujeres Libres. Emancipacción femenina y revolución social",
+        "author": "Helena Andres Granel",
+        "category": "historia",
+        "filename": "Helena Andres Granel - Mujeres Libres. Emancipacción femenina y revolución social.pdf"
+      },
+      {
+        "title": "Los anarquistas en la crisis politica española",
+        "author": "José Peirats",
+        "category": "historia",
+        "filename": "José Peirats - Los anarquistas en la crisis politica española (2006).pdf",
+        "pubYear": 2006
+      },
+      {
         "title": "La colectivizacin",
         "author": "G Balkanski",
         "category": "historia",
@@ -4960,6 +4992,13 @@ export const regionData = {
     "iso": "ru",
     "books": [
       {
+        "title": "Setenta dias en Rusia. Lo que yo pienso",
+        "author": "Ángel Pestaña",
+        "category": "historia",
+        "filename": "Ángel Pestaña - Setenta dias en Rusia. Lo que yo pienso (1920).pdf",
+        "pubYear": 1920
+      },
+      {
         "title": "Kronstadt 1921",
         "author": "Paul Avrich",
         "pubYear": 1970,
@@ -5295,6 +5334,13 @@ export const regionData = {
     "iso": "ua",
     "books": [
       {
+        "title": "Historia del Movimiento Makhnovista",
+        "author": "Piotr Archinov",
+        "category": "historia",
+        "filename": "Piotr Archinov - Historia del Movimiento Makhnovista (2006).pdf",
+        "pubYear": 2006
+      },
+      {
         "title": "Los anarquistas en la Revolución Rusa: la Makhnovtchina (Ucrania 1919)",
         "author": "François Hombourger",
         "pubYear": 1981,
@@ -5344,6 +5390,13 @@ export const regionData = {
   "Uruguay": {
     "iso": "uy",
     "books": [
+      {
+        "title": "La primera huelga general en el Uruguay (23 de mayo 1911)",
+        "author": "Pascual Muñoz",
+        "category": "historia",
+        "filename": "Pascual Muñoz - La primera huelga general en el Uruguay (23 de mayo 1911) (2011).pdf",
+        "pubYear": 2011
+      },
       {
         "title": "Fuga del penal de Punta Carretas",
         "author": "Varios autores",
@@ -5463,6 +5516,24 @@ export const regionData = {
   },
   "Internacional": {
     "books": [
+      {
+        "title": "Republicanos espaoles en la liberación de París",
+        "author": "Eduardo Pons Prades",
+        "category": "historia",
+        "filename": "Eduardo Pons Prades - Republicanos espaoles en la liberación de París.pdf"
+      },
+      {
+        "title": "La Comuna de París",
+        "author": "Louise Michel",
+        "category": "historia",
+        "filename": "Louise Michel - La Comuna de París.pdf"
+      },
+      {
+        "title": "Vidas cortas pero llenas",
+        "author": "Varios Autores",
+        "category": "historia",
+        "filename": "Varios Autores - Vidas cortas pero llenas.pdf"
+      },
       {
         "title": "Utopismo socialista (1830-1893)",
         "author": "Carlos M Rama (ed.)",
@@ -6097,6 +6168,315 @@ export const regionData = {
   },
   "Ideas": {
     "books": [
+      {
+        "title": "Mujeres para la historia. La España soleada del siglo XX",
+        "author": "Antonina Rodrigo",
+        "category": "acratas",
+        "filename": "Antonina Rodrigo - Mujeres para la historia. La España soleada del siglo XX.pdf"
+      },
+      {
+        "title": "Tinieblas y sangre (abril 1949 - julio 1952)",
+        "author": "Antonio Téllez Sola",
+        "category": "acratas",
+        "filename": "Antonio Téllez Sola - Tinieblas y sangre (abril 1949 - julio 1952).pdf"
+      },
+      {
+        "title": "Erich Mühsam. Su vida, su trabajo, su martirio",
+        "author": "Augustin Souchy",
+        "category": "acratas",
+        "filename": "Augustin Souchy - Erich Mühsam. Su vida, su trabajo, su martirio.pdf"
+      },
+      {
+        "title": "Lirios y caonazos . La prosa anarquista de Vicente Huidobro",
+        "author": "Dan Connor",
+        "category": "acratas",
+        "filename": "Dan Connor - Lirios y caonazos . La prosa anarquista de Vicente Huidobro.pdf"
+      },
+      {
+        "title": "Práxedis G. Guerrero. Un fragmento de la revolución",
+        "author": "Enrique Barreiro Tablada",
+        "category": "acratas",
+        "filename": "Enrique Barreiro Tablada - Práxedis G. Guerrero. Un fragmento de la revolución (1928).pdf",
+        "pubYear": 1928
+      },
+      {
+        "title": "Recuerdos de un militante de la CNT",
+        "author": "Enrique Martin",
+        "category": "acratas",
+        "filename": "Enrique Martin - Recuerdos de un militante de la CNT (1979).pdf",
+        "pubYear": 1979
+      },
+      {
+        "title": "Algunos",
+        "author": "José Santos Gonzalez Vera",
+        "category": "acratas",
+        "filename": "José Santos Gonzalez Vera - Algunos (1959).pdf",
+        "pubYear": 1959
+      },
+      {
+        "title": "Entrevista con Lenin",
+        "author": "Nestor Majno",
+        "category": "acratas",
+        "filename": "Nestor Majno - Entrevista con Lenin.pdf"
+      },
+      {
+        "title": "Editores Mexicanos Unidos. La obra cultural del exiliado Fidel Miro",
+        "author": "Rafael Maestre Marin y Pilar Molina Beneyto",
+        "category": "acratas",
+        "filename": "Rafael Maestre Marin y Pilar Molina Beneyto - Editores Mexicanos Unidos. La obra cultural del exiliado Fidel Miro.pdf"
+      },
+      {
+        "title": "Martirio, memoria, historia. Sobre los subversivos y la expulsin de Casimiro Barrios, 1920",
+        "author": "Raymond Craib",
+        "category": "acratas",
+        "filename": "Raymond Craib - Martirio, memoria, historia. Sobre los subversivos y la expulsin de Casimiro Barrios, 1920 (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "La ejecucción de Francisco Ferrer",
+        "author": "Rudolf Rocker",
+        "category": "acratas",
+        "filename": "Rudolf Rocker - La ejecucción de Francisco Ferrer.pdf"
+      },
+      {
+        "title": "El pensament politic de Salvador Segui",
+        "author": "Xavier Diez I Rodriguez",
+        "category": "acratas",
+        "filename": "Xavier Diez I Rodriguez - El pensament politic de Salvador Segui (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "Huye, hombre, huye. Diario de un preso FIES",
+        "author": "Xose Tarrio",
+        "category": "acratas",
+        "filename": "Xose Tarrio - Huye, hombre, huye. Diario de un preso FIES (2008).pdf",
+        "pubYear": 2008
+      },
+      {
+        "title": "Propuestas anarcofeministas en La conquista del pan",
+        "author": "Yanira Hermida",
+        "category": "historia",
+        "filename": "Yanira Hermida - Propuestas anarcofeministas en La conquista del pan.pdf"
+      },
+      {
+        "title": "Cristo el anarquista",
+        "author": "AnIbal Vaz de Mello",
+        "category": "teoria",
+        "filename": "AnIbal Vaz de Mello - Cristo el anarquista.pdf"
+      },
+      {
+        "title": "Trescientos hombres y yo. Estampa de una revolución",
+        "author": "Ana Delso",
+        "category": "teoria",
+        "filename": "Ana Delso - Trescientos hombres y yo. Estampa de una revolución.pdf"
+      },
+      {
+        "title": "Justo Vives",
+        "author": "Anselmo Lorenzo",
+        "category": "teoria",
+        "filename": "Anselmo Lorenzo - Justo Vives (1893).pdf",
+        "pubYear": 1893
+      },
+      {
+        "title": "Problemas del anarquismo y de la revolución en China",
+        "author": "Ba Jin",
+        "category": "teoria",
+        "filename": "Ba Jin - Problemas del anarquismo y de la revolución en China.pdf"
+      },
+      {
+        "title": "La revolución desjacobinizada",
+        "author": "Daniel Guerin",
+        "category": "teoria",
+        "filename": "Daniel Guerin - La revolución desjacobinizada.pdf"
+      },
+      {
+        "title": "Lenin o el socialismo desde arriba",
+        "author": "Daniel Guerin",
+        "category": "teoria",
+        "filename": "Daniel Guerin - Lenin o el socialismo desde arriba.pdf"
+      },
+      {
+        "title": "Marxismo y socialismo libertario",
+        "author": "Daniel Guerin",
+        "category": "teoria",
+        "filename": "Daniel Guerin - Marxismo y socialismo libertario (1959).pdf",
+        "pubYear": 1959
+      },
+      {
+        "title": "Para un marxismo libertario",
+        "author": "Daniel Guerin",
+        "category": "teoria",
+        "filename": "Daniel Guerin - Para un marxismo libertario.pdf"
+      },
+      {
+        "title": "Rosa Luxemburg y la espontaneidad revolucionaria",
+        "author": "Daniel Guerin",
+        "category": "teoria",
+        "filename": "Daniel Guerin - Rosa Luxemburg y la espontaneidad revolucionaria (1971).pdf",
+        "pubYear": 1971
+      },
+      {
+        "title": "Historias peligrosas (sobre Howard Zinn)",
+        "author": "David Brooks",
+        "category": "teoria",
+        "filename": "David Brooks - Historias peligrosas (sobre Howard Zinn).pdf"
+      },
+      {
+        "title": "En deuda. Una historia alternativa de la economía",
+        "author": "David Graeber",
+        "category": "teoria",
+        "filename": "David Graeber - En deuda. Una historia alternativa de la economía.pdf"
+      },
+      {
+        "title": "Un despertar al proletariado",
+        "author": "Delfin Levano",
+        "category": "teoria",
+        "filename": "Delfin Levano - Un despertar al proletariado (1931).pdf",
+        "pubYear": 1931
+      },
+      {
+        "title": "Estrategias de resistencia y ataque",
+        "author": "Distribuidora Conos Como Llamas",
+        "category": "teoria",
+        "filename": "Distribuidora Conos Como Llamas - Estrategias de resistencia y ataque.pdf"
+      },
+      {
+        "title": "El manifiesto de los alienados",
+        "author": "E Armand",
+        "category": "teoria",
+        "filename": "E Armand - El manifiesto de los alienados (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "Walt Whitman y los wobblies",
+        "author": "Elizabeth Ann Ketelle",
+        "category": "teoria",
+        "filename": "Elizabeth Ann Ketelle - Walt Whitman y los wobblies.pdf"
+      },
+      {
+        "title": "Diálogos del calobozo (El socialismo colectivista y el comunismo-anárquico)",
+        "author": "Emilio Hugas y V Serrano",
+        "category": "teoria",
+        "filename": "Emilio Hugas y V Serrano - Diálogos del calobozo (El socialismo colectivista y el comunismo-anárquico).pdf"
+      },
+      {
+        "title": "Direccción politica u orientacción ideologica del movimiento obrero",
+        "author": "Emilio López Arango",
+        "category": "teoria",
+        "filename": "Emilio López Arango - Direccción politica u orientacción ideologica del movimiento obrero.pdf"
+      },
+      {
+        "title": "Ideas y etica",
+        "author": "Emilio López Arango",
+        "category": "teoria",
+        "filename": "Emilio López Arango - Ideas y etica.pdf"
+      },
+      {
+        "title": "La oposicción al marxismo en el movimiento obrero",
+        "author": "Emilio López Arango",
+        "category": "teoria",
+        "filename": "Emilio López Arango - La oposicción al marxismo en el movimiento obrero.pdf"
+      },
+      {
+        "title": "Medios de lucha",
+        "author": "Emilio López Arango",
+        "category": "teoria",
+        "filename": "Emilio López Arango - Medios de lucha.pdf"
+      },
+      {
+        "title": "Filosofía del ateísmo",
+        "author": "Emma Goldman",
+        "category": "teoria",
+        "filename": "Emma Goldman - Filosofía del ateísmo.pdf"
+      },
+      {
+        "title": "Viviendo mi vida",
+        "author": "Emma Goldman",
+        "category": "teoria",
+        "filename": "Emma Goldman - Viviendo mi vida (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "Vladimir Ilyitsch Ulyanof Lenin",
+        "author": "Emma Goldman",
+        "category": "teoria",
+        "filename": "Emma Goldman - Vladimir Ilyitsch Ulyanof Lenin.pdf"
+      },
+      {
+        "title": "Bulgaria desconocida",
+        "author": "Eugen Relgis",
+        "category": "teoria",
+        "filename": "Eugen Relgis - Bulgaria desconocida.pdf"
+      },
+      {
+        "title": "Corazones y motores",
+        "author": "Eugen Relgis",
+        "category": "teoria",
+        "filename": "Eugen Relgis - Corazones y motores.pdf"
+      },
+      {
+        "title": "Juana de Arco. Sacrificada por la Iglesia",
+        "author": "Han Ryner",
+        "category": "teoria",
+        "filename": "Han Ryner - Juana de Arco. Sacrificada por la Iglesia.pdf"
+      },
+      {
+        "title": "El humanisferio",
+        "author": "Joseph Dejacque",
+        "category": "teoria",
+        "filename": "Joseph Dejacque - El humanisferio.pdf"
+      },
+      {
+        "title": "El capitalista y el trabajador y Los inocentes",
+        "author": "José Sánchez Rosa",
+        "category": "teoria",
+        "filename": "José Sánchez Rosa - El capitalista y el trabajador y Los inocentes (1918).pdf",
+        "pubYear": 1918
+      },
+      {
+        "title": "Hachando los alambrados",
+        "author": "Martín Castro y Carlos Molina",
+        "category": "teoria",
+        "filename": "Martín Castro y Carlos Molina - Hachando los alambrados (1959).pdf",
+        "pubYear": 1959
+      },
+      {
+        "title": "La ciudad anarquista americana",
+        "author": "Pierre Quiroule",
+        "category": "teoria",
+        "filename": "Pierre Quiroule - La ciudad anarquista americana.pdf"
+      },
+      {
+        "title": "Escuela de rebeldia",
+        "author": "Salvador Segui",
+        "category": "teoria",
+        "filename": "Salvador Segui - Escuela de rebeldia.pdf"
+      },
+      {
+        "title": "Yo sueo a colores",
+        "author": "Wolfi Landstreicher",
+        "category": "teoria",
+        "filename": "Wolfi Landstreicher - Yo sueo a colores.pdf"
+      },
+      {
+        "title": "Dos articulos",
+        "author": "Zo DAxa",
+        "category": "teoria",
+        "filename": "Zo DAxa - Dos articulos.pdf"
+      },
+      {
+        "title": "La passión del ego (textos)",
+        "author": "Zo DAxa",
+        "category": "teoria",
+        "filename": "Zo DAxa - La passión del ego (textos).pdf"
+      },
+      {
+        "title": "Violencia",
+        "author": "Ángel Samblancat",
+        "category": "teoria",
+        "filename": "Ángel Samblancat - Violencia (1923).pdf",
+        "pubYear": 1923
+      },
       {
         "title": "Del antagonismo Este-Oeste a la contradicción Norte-Sur",
         "author": "Abraham Guillen",
