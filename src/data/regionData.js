@@ -39,6 +39,12 @@ export const regionData = {
     "iso": "ar",
     "books": [
       {
+        "title": "Textos",
+        "author": "Virginia Bolten",
+        "category": "historia",
+        "filename": "Virginia Bolten - Textos.pdf"
+      },
+      {
         "title": "La FORA",
         "author": "Diego Abad de Santillán",
         "pubYear": 1933,
@@ -458,6 +464,13 @@ export const regionData = {
     "iso": "cl",
     "books": [
       {
+        "title": "De la poesía a la revolución",
+        "author": "Manuel Rojas",
+        "category": "historia",
+        "filename": "Manuel Rojas - De la poesía a la revolución (1938).pdf",
+        "pubYear": 1938
+      },
+      {
         "title": "La propaganda por los hechos en el movimiento anarquista chileno (1890-1910)",
         "author": "Igor Goicovic Donoso",
         "pubYear": 2006,
@@ -768,6 +781,13 @@ export const regionData = {
     "iso": "co",
     "books": [
       {
+        "title": "El anarquismo en Colombia",
+        "author": "Ángel J Cappelletti",
+        "category": "historia",
+        "filename": "Ángel J Cappelletti - El anarquismo en Colombia (2014).pdf",
+        "pubYear": 2014
+      },
+      {
         "title": "Los orígenes del anarquismo en Colombia y su relación con el liberalismo",
         "author": "Diego Paredes Goicochea",
         "pubYear": 2017,
@@ -908,6 +928,25 @@ export const regionData = {
   "España": {
     "iso": "es",
     "books": [
+      {
+        "title": "La colectivizacin",
+        "author": "G Balkanski",
+        "category": "historia",
+        "filename": "G Balkanski - La colectivizacin (1975).pdf",
+        "pubYear": 1975
+      },
+      {
+        "title": "Lobos en España (Estudio político-religioso)",
+        "author": "Miguel Gimenez Igualada",
+        "category": "historia",
+        "filename": "Miguel Gimenez Igualada - Lobos en España (Estudio político-religioso).pdf"
+      },
+      {
+        "title": "El Amigo del Pueblo. Un modelo de prensa obrera. Azuaga 1930-33",
+        "author": "Ángel Olmedo Alonso",
+        "category": "historia",
+        "filename": "Ángel Olmedo Alonso - El Amigo del Pueblo. Un modelo de prensa obrera. Azuaga 1930-33.pdf"
+      },
       {
         "title": "Mujeres Libres",
         "author": "Anarcofeminismo",
@@ -4552,6 +4591,12 @@ export const regionData = {
     "iso": "mx",
     "books": [
       {
+        "title": "Manifiesto y poemas",
+        "author": "Praxedis G. Guerrero",
+        "category": "historia",
+        "filename": "Praxedis G. Guerrero - Manifiesto y poemas.pdf"
+      },
+      {
         "title": "Revolución en Baja California, México (1911)",
         "author": "D. L. Nevin",
         "pubYear": 1998,
@@ -4755,6 +4800,12 @@ export const regionData = {
   "Paraguay": {
     "iso": "py",
     "books": [
+      {
+        "title": "El dolor paraguayo",
+        "author": "Rafael Barrett",
+        "category": "historia",
+        "filename": "Rafael Barrett - El dolor paraguayo.pdf"
+      },
       {
         "title": "La comuna de Encarnación",
         "author": "Varios autores",
@@ -5413,6 +5464,19 @@ export const regionData = {
   "Internacional": {
     "books": [
       {
+        "title": "Utopismo socialista (1830-1893)",
+        "author": "Carlos M Rama (ed.)",
+        "category": "historia",
+        "filename": "Carlos M Rama (ed.) - Utopismo socialista (1830-1893).pdf"
+      },
+      {
+        "title": "El anarquismo en América Latina",
+        "author": "Ángel J Cappelletti y Carlos M Rama",
+        "category": "historia",
+        "filename": "Ángel J Cappelletti y Carlos M Rama - El anarquismo en América Latina (1990).pdf",
+        "pubYear": 1990
+      },
+      {
         "title": "Anarquismos no occidentales",
         "author": "Jason Adams",
         "pubYear": 2003,
@@ -6033,6 +6097,5946 @@ export const regionData = {
   },
   "Ideas": {
     "books": [
+      {
+        "title": "Del antagonismo Este-Oeste a la contradicción Norte-Sur",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - Del antagonismo Este-Oeste a la contradicción Norte-Sur.pdf"
+      },
+      {
+        "title": "El antagonismo entre las dos Americas",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - El antagonismo entre las dos Americas.pdf"
+      },
+      {
+        "title": "El desarrollo economico desigual",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - El desarrollo economico desigual.pdf"
+      },
+      {
+        "title": "El futuro de América Latina, sera peor o mejor",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - El futuro de América Latina, sera peor o mejor.pdf"
+      },
+      {
+        "title": "El pago de la deuda externa deteriora a los Gobiernos demoliberales",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - El pago de la deuda externa deteriora a los Gobiernos demoliberales.pdf"
+      },
+      {
+        "title": "Estrategia de la guerrilla urbana",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - Estrategia de la guerrilla urbana (1966).pdf",
+        "pubYear": 1966
+      },
+      {
+        "title": "Hambre en el ano 2000",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - Hambre en el ano 2000.pdf"
+      },
+      {
+        "title": "La automatizacción del trabajo",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - La automatizacción del trabajo.pdf"
+      },
+      {
+        "title": "La dependencia occidental de minerales estrategicos del Tercer Mundo",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - La dependencia occidental de minerales estrategicos del Tercer Mundo.pdf"
+      },
+      {
+        "title": "La dialectica de la guerra",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - La dialectica de la guerra.pdf"
+      },
+      {
+        "title": "La geografia del hambre",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - La geografia del hambre.pdf"
+      },
+      {
+        "title": "La gran crisis de América Latina",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - La gran crisis de América Latina.pdf"
+      },
+      {
+        "title": "La productividad desigual entre las naciones",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - La productividad desigual entre las naciones.pdf"
+      },
+      {
+        "title": "La propiedad social, modelo peruano de autogestion",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - La propiedad social, modelo peruano de autogestion (1976).pdf",
+        "pubYear": 1976
+      },
+      {
+        "title": "La revolución tecnologica, la mas importante del siglo XX",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - La revolución tecnologica, la mas importante del siglo XX.pdf"
+      },
+      {
+        "title": "Teoria de la violencia",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - Teoria de la violencia (1965).pdf",
+        "pubYear": 1965
+      },
+      {
+        "title": "Una bomba demografica",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - Una bomba demografica.pdf"
+      },
+      {
+        "title": "Una sociedad de burocratas",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - Una sociedad de burocratas.pdf"
+      },
+      {
+        "title": "revolución tecnologica y conservadurismo economico",
+        "author": "Abraham Guillen",
+        "category": "teoria",
+        "filename": "Abraham Guillen - revolución tecnologica y conservadurismo economico.pdf"
+      },
+      {
+        "title": "Revalorizacción de la guerrilla urbana",
+        "author": "Abraham Guillen y Donald Hodges",
+        "category": "teoria",
+        "filename": "Abraham Guillen y Donald Hodges - Revalorizacción de la guerrilla urbana.pdf"
+      },
+      {
+        "title": "Acerca del poder moral del arte",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Acerca del poder moral del arte.pdf"
+      },
+      {
+        "title": "Antologia de textos",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Antologia de textos.pdf"
+      },
+      {
+        "title": "Apotegmas a propósito del marxismo (Con motivo de la conmemoracción del nacimiento de Carlos Marx)",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Apotegmas a propósito del marxismo (Con motivo de la conmemoracción del nacimiento de Carlos Marx).pdf"
+      },
+      {
+        "title": "Apuntes sobre destino",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Apuntes sobre destino.pdf"
+      },
+      {
+        "title": "Arte e indisciplina",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Arte e indisciplina.pdf"
+      },
+      {
+        "title": "Autor anonimo",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Autor anonimo.pdf"
+      },
+      {
+        "title": "Ciencia. Pro y contra",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Ciencia. Pro y contra.pdf"
+      },
+      {
+        "title": "Ciudad",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Ciudad.pdf"
+      },
+      {
+        "title": "Como hacer vivir a los muertos",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Como hacer vivir a los muertos.pdf"
+      },
+      {
+        "title": "Como se mata a un nino para hacer un hombre",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Como se mata a un nino para hacer un hombre.pdf"
+      },
+      {
+        "title": "Comunicado urgente contra el despilfarro",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Comunicado urgente contra el despilfarro.pdf"
+      },
+      {
+        "title": "Contra el arte",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Contra el arte.pdf"
+      },
+      {
+        "title": "Contra el hombre (con dos epilogos de Isabel Escudero)",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Contra el hombre (con dos epilogos de Isabel Escudero).pdf"
+      },
+      {
+        "title": "Contra el preso comun",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Contra el preso comun.pdf"
+      },
+      {
+        "title": "Contra el tiempo",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Contra el tiempo.pdf"
+      },
+      {
+        "title": "Contra la Realidad",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Contra la Realidad.pdf"
+      },
+      {
+        "title": "Contra la democracia",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Contra la democracia.pdf"
+      },
+      {
+        "title": "Contra la fe",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Contra la fe.pdf"
+      },
+      {
+        "title": "Contra la paz",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Contra la paz.pdf"
+      },
+      {
+        "title": "Creencia. Vinculo. Mas alla",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Creencia. Vinculo. Mas alla.pdf"
+      },
+      {
+        "title": "De Dios",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - De Dios.pdf"
+      },
+      {
+        "title": "De la culpa a la causa",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - De la culpa a la causa.pdf"
+      },
+      {
+        "title": "De la realidad",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - De la realidad.pdf"
+      },
+      {
+        "title": "Del fin al sinfin",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Del fin al sinfin.pdf"
+      },
+      {
+        "title": "Del hablar insurrecto y la rebelión de las lenguas",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Del hablar insurrecto y la rebelión de las lenguas.pdf"
+      },
+      {
+        "title": "Demencia y Razón en las relaciones amorosas",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Demencia y Razón en las relaciones amorosas.pdf"
+      },
+      {
+        "title": "Deporte, juego y competicción",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Deporte, juego y competicción.pdf"
+      },
+      {
+        "title": "Desengaños acerca de Universidad, Enseñanza, Investigacción",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Desengaños acerca de Universidad, Enseñanza, Investigacción.pdf"
+      },
+      {
+        "title": "Dialectica y mito",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Dialectica y mito.pdf"
+      },
+      {
+        "title": "Dios y el dinero",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Dios y el dinero.pdf"
+      },
+      {
+        "title": "El Mercado de Futuros",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - El Mercado de Futuros.pdf"
+      },
+      {
+        "title": "El comun contra la democracia",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - El comun contra la democracia.pdf"
+      },
+      {
+        "title": "El papel del intelectual",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - El papel del intelectual.pdf"
+      },
+      {
+        "title": "El placer de hacer con las manos",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - El placer de hacer con las manos.pdf"
+      },
+      {
+        "title": "El sexo y lo sagrado",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - El sexo y lo sagrado.pdf"
+      },
+      {
+        "title": "El ultimo patriarca",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - El ultimo patriarca.pdf"
+      },
+      {
+        "title": "Ensenar a no saber",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Ensenar a no saber.pdf"
+      },
+      {
+        "title": "Familia. La idea y los sentimientos",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Familia. La idea y los sentimientos.pdf"
+      },
+      {
+        "title": "Fragmentos",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Fragmentos.pdf"
+      },
+      {
+        "title": "Hijos para que",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Hijos para que.pdf"
+      },
+      {
+        "title": "Izquierda-derecha",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Izquierda-derecha.pdf"
+      },
+      {
+        "title": "La Razón comun",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - La Razón comun.pdf"
+      },
+      {
+        "title": "La necesidad de ser ateo",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - La necesidad de ser ateo.pdf"
+      },
+      {
+        "title": "La rotura de la mascara",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - La rotura de la mascara.pdf"
+      },
+      {
+        "title": "La rotura del sujeto",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - La rotura del sujeto.pdf"
+      },
+      {
+        "title": "La utilidad del arte",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - La utilidad del arte.pdf"
+      },
+      {
+        "title": "Lalia (Ensayos de estudio linguistico de la Sociedad)",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Lalia (Ensayos de estudio linguistico de la Sociedad).pdf"
+      },
+      {
+        "title": "Lo que puede el poder",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Lo que puede el poder.pdf"
+      },
+      {
+        "title": "Mito-Historia y otras invenciones",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Mito-Historia y otras invenciones.pdf"
+      },
+      {
+        "title": "Orden y providencia",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Orden y providencia.pdf"
+      },
+      {
+        "title": "Para desconfiar de la aplicación de los métodos tecnológicos en educación",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Para desconfiar de la aplicación de los métodos tecnológicos en educación.pdf"
+      },
+      {
+        "title": "Para evitar confusiones en el uso del termino verdad",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Para evitar confusiones en el uso del termino verdad.pdf"
+      },
+      {
+        "title": "Para quien se trabaja",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Para quien se trabaja.pdf"
+      },
+      {
+        "title": "Placer y negacción",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Placer y negacción.pdf"
+      },
+      {
+        "title": "Pobres hombres",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Pobres hombres.pdf"
+      },
+      {
+        "title": "Pueblo contra uno, uno contra pueblo",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Pueblo contra uno, uno contra pueblo.pdf"
+      },
+      {
+        "title": "Que comprar, que vender",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Que comprar, que vender.pdf"
+      },
+      {
+        "title": "Que el yo no soy yo",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Que el yo no soy yo.pdf"
+      },
+      {
+        "title": "Que es el Estado",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Que es el Estado.pdf"
+      },
+      {
+        "title": "Que no se sabe quien soy yo",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Que no se sabe quien soy yo.pdf"
+      },
+      {
+        "title": "Que sabe un nino",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Que sabe un nino.pdf"
+      },
+      {
+        "title": "Que se puede contra el poder",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Que se puede contra el poder.pdf"
+      },
+      {
+        "title": "Sobre el sujeto",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Sobre el sujeto.pdf"
+      },
+      {
+        "title": "Sobre la necesidad del automovil",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Sobre la necesidad del automovil.pdf"
+      },
+      {
+        "title": "Sobre la realidad",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Sobre la realidad.pdf"
+      },
+      {
+        "title": "Tentativas para precisar la imprecissión del uso de ciertos terminos",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Tentativas para precisar la imprecissión del uso de ciertos terminos.pdf"
+      },
+      {
+        "title": "Triunfo del matrimonio",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Triunfo del matrimonio.pdf"
+      },
+      {
+        "title": "Violencia, organizacción, Enseñanza y cultura",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Violencia, organizacción, Enseñanza y cultura.pdf"
+      },
+      {
+        "title": "Yo no soy ese",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - Yo no soy ese.pdf"
+      },
+      {
+        "title": "análisis de la sociedad del bienestar",
+        "author": "Agustín García Calvo",
+        "category": "teoria",
+        "filename": "Agustín García Calvo - análisis de la sociedad del bienestar.pdf"
+      },
+      {
+        "title": "El poder de la educacción",
+        "author": "Albano Rosell",
+        "category": "teoria",
+        "filename": "Albano Rosell - El poder de la educacción.pdf"
+      },
+      {
+        "title": "El hombre rebelde",
+        "author": "Albert Camus",
+        "category": "teoria",
+        "filename": "Albert Camus - El hombre rebelde (1978).pdf",
+        "pubYear": 1978
+      },
+      {
+        "title": "El mito de Sísifo",
+        "author": "Albert Camus",
+        "category": "teoria",
+        "filename": "Albert Camus - El mito de Sísifo (1995).pdf",
+        "pubYear": 1995
+      },
+      {
+        "title": "Escritos libertarios",
+        "author": "Albert Camus",
+        "category": "teoria",
+        "filename": "Albert Camus - Escritos libertarios.pdf"
+      },
+      {
+        "title": "Moral y política",
+        "author": "Albert Camus",
+        "category": "teoria",
+        "filename": "Albert Camus - Moral y política (1984).pdf",
+        "pubYear": 1984
+      },
+      {
+        "title": "Novela y rebeldía",
+        "author": "Albert Camus",
+        "category": "teoria",
+        "filename": "Albert Camus - Novela y rebeldía.pdf"
+      },
+      {
+        "title": "4 Textos",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - 4 Textos.pdf"
+      },
+      {
+        "title": "A los reclutas",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - A los reclutas.pdf"
+      },
+      {
+        "title": "A los resignados",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - A los resignados.pdf"
+      },
+      {
+        "title": "A nuestros amigos que se detienen",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - A nuestros amigos que se detienen.pdf"
+      },
+      {
+        "title": "Actividad anarquista",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Actividad anarquista.pdf"
+      },
+      {
+        "title": "Contra los pastores, contra los rebaos",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Contra los pastores, contra los rebaos (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "El Verbo",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El Verbo.pdf"
+      },
+      {
+        "title": "El criminal",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El criminal.pdf"
+      },
+      {
+        "title": "El descanso semanal",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El descanso semanal.pdf"
+      },
+      {
+        "title": "El ganado patritico",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El ganado patritico.pdf"
+      },
+      {
+        "title": "El hombre y la justicia",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El hombre y la justicia.pdf"
+      },
+      {
+        "title": "El hombre y la masa",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El hombre y la masa.pdf"
+      },
+      {
+        "title": "El pueblo se divierte",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El pueblo se divierte.pdf"
+      },
+      {
+        "title": "El rebao electoral",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El rebao electoral.pdf"
+      },
+      {
+        "title": "El sindicato o la muerte",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - El sindicato o la muerte.pdf"
+      },
+      {
+        "title": "Impresiones",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Impresiones.pdf"
+      },
+      {
+        "title": "La alegría de vivir",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - La alegría de vivir.pdf"
+      },
+      {
+        "title": "La libertad",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - La libertad.pdf"
+      },
+      {
+        "title": "Las rebeliones tiles",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Las rebeliones tiles.pdf"
+      },
+      {
+        "title": "Nmero 13",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Nmero 13.pdf"
+      },
+      {
+        "title": "Nuestras voluntades",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Nuestras voluntades.pdf"
+      },
+      {
+        "title": "Obsesin",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Obsesin.pdf"
+      },
+      {
+        "title": "Socialismo y anarquismo",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Socialismo y anarquismo.pdf"
+      },
+      {
+        "title": "Última bondad",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - Última bondad.pdf"
+      },
+      {
+        "title": "áAbajo la ley",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - áAbajo la ley.pdf"
+      },
+      {
+        "title": "áAsombrosa victoria",
+        "author": "Albert Libertad",
+        "category": "teoria",
+        "filename": "Albert Libertad - áAsombrosa victoria.pdf"
+      },
+      {
+        "title": "Delincuencia y poder. La psicología de la dominación",
+        "author": "Alex Comfort",
+        "category": "teoria",
+        "filename": "Alex Comfort - Delincuencia y poder. La psicología de la dominación.pdf"
+      },
+      {
+        "title": "El ABC del comunismo libertario",
+        "author": "Alexander Berkman",
+        "category": "teoria",
+        "filename": "Alexander Berkman - El ABC del comunismo libertario (2006).pdf",
+        "pubYear": 2006
+      },
+      {
+        "title": "La necesidad de trasladar los ideales a la vida",
+        "author": "Alexander Berkman",
+        "category": "teoria",
+        "filename": "Alexander Berkman - La necesidad de trasladar los ideales a la vida.pdf"
+      },
+      {
+        "title": "Elogio a la vida",
+        "author": "Alexandra David-Néel",
+        "category": "teoria",
+        "filename": "Alexandra David-Néel - Elogio a la vida.pdf"
+      },
+      {
+        "title": "Por qué he robado",
+        "author": "Alexandre Marius Jacob",
+        "category": "acratas",
+        "filename": "Alexandre Marius Jacob - Por qué he robado.pdf"
+      },
+      {
+        "title": "Anarquismo",
+        "author": "Alfonso Martinez Rizo",
+        "category": "teoria",
+        "filename": "Alfonso Martinez Rizo - Anarquismo.pdf"
+      },
+      {
+        "title": "El paro forzoso",
+        "author": "Alfonso Martinez Rizo",
+        "category": "teoria",
+        "filename": "Alfonso Martinez Rizo - El paro forzoso.pdf"
+      },
+      {
+        "title": "Laicismo",
+        "author": "Alfonso Martinez Rizo",
+        "category": "teoria",
+        "filename": "Alfonso Martinez Rizo - Laicismo.pdf"
+      },
+      {
+        "title": "Sindicalismo",
+        "author": "Alfonso Martinez Rizo",
+        "category": "teoria",
+        "filename": "Alfonso Martinez Rizo - Sindicalismo.pdf"
+      },
+      {
+        "title": "Curso de sociología (I). La sociología",
+        "author": "Alfredo Errandonea",
+        "category": "teoria",
+        "filename": "Alfredo Errandonea - Curso de sociología (I). La sociología.pdf"
+      },
+      {
+        "title": "Curso de sociología (IV). Las nociones analíticas",
+        "author": "Alfredo Errandonea",
+        "category": "teoria",
+        "filename": "Alfredo Errandonea - Curso de sociología (IV). Las nociones analíticas.pdf"
+      },
+      {
+        "title": "Curso de sociología (V). La estructura de la sociedad",
+        "author": "Alfredo Errandonea",
+        "category": "teoria",
+        "filename": "Alfredo Errandonea - Curso de sociología (V). La estructura de la sociedad.pdf"
+      },
+      {
+        "title": "Curso de sociología (VIII). Integracin, dominacin, participacin y conflicto",
+        "author": "Alfredo Errandonea",
+        "category": "teoria",
+        "filename": "Alfredo Errandonea - Curso de sociología (VIII). Integracin, dominacin, participacin y conflicto.pdf"
+      },
+      {
+        "title": "Dominacin y explotacin",
+        "author": "Alfredo Errandonea",
+        "category": "teoria",
+        "filename": "Alfredo Errandonea - Dominacin y explotacin.pdf"
+      },
+      {
+        "title": "Sociología de la dominacin",
+        "author": "Alfredo Errandonea",
+        "category": "teoria",
+        "filename": "Alfredo Errandonea - Sociología de la dominacin.pdf"
+      },
+      {
+        "title": "Destruyamos el trabajo",
+        "author": "Alfredo M Bonanno",
+        "category": "teoria",
+        "filename": "Alfredo M Bonanno - Destruyamos el trabajo.pdf"
+      },
+      {
+        "title": "El ncleo de base autnomo",
+        "author": "Alfredo M Bonanno",
+        "category": "teoria",
+        "filename": "Alfredo M Bonanno - El ncleo de base autnomo.pdf"
+      },
+      {
+        "title": "El placer armado",
+        "author": "Alfredo M Bonanno",
+        "category": "teoria",
+        "filename": "Alfredo M Bonanno - El placer armado.pdf"
+      },
+      {
+        "title": "La tensin anarquista. El placer armado",
+        "author": "Alfredo M Bonanno",
+        "category": "teoria",
+        "filename": "Alfredo M Bonanno - La tensin anarquista. El placer armado (2012).pdf",
+        "pubYear": 2012
+      },
+      {
+        "title": "Los anarquistas molestan",
+        "author": "Alfredo M Bonanno",
+        "category": "teoria",
+        "filename": "Alfredo M Bonanno - Los anarquistas molestan.pdf"
+      },
+      {
+        "title": "Movimiento ficticio y movimiento real",
+        "author": "Alfredo M Bonanno",
+        "category": "teoria",
+        "filename": "Alfredo M Bonanno - Movimiento ficticio y movimiento real.pdf"
+      },
+      {
+        "title": "Seleccin de textos",
+        "author": "Alfredo M Bonanno",
+        "category": "teoria",
+        "filename": "Alfredo M Bonanno - Seleccin de textos (2007).pdf",
+        "pubYear": 2007
+      },
+      {
+        "title": "Una crítica de los métodos sindicalistas",
+        "author": "Alfredo M Bonanno",
+        "category": "teoria",
+        "filename": "Alfredo M Bonanno - Una crítica de los métodos sindicalistas (2005).pdf",
+        "pubYear": 2005
+      },
+      {
+        "title": "Encerrados bajo llave",
+        "author": "Alfredo M. Bonanno et al.",
+        "category": "teoria",
+        "filename": "Alfredo M. Bonanno et al. - Encerrados bajo llave (2009).pdf",
+        "pubYear": 2009
+      },
+      {
+        "title": "Del apoyo mutuo a la solidaridad neoliberal",
+        "author": "Alfredo Olmeda",
+        "category": "teoria",
+        "filename": "Alfredo Olmeda - Del apoyo mutuo a la solidaridad neoliberal (2017).pdf",
+        "pubYear": 2017
+      },
+      {
+        "title": "Compilacción de escritos",
+        "author": "Alfredo Vallota",
+        "category": "teoria",
+        "filename": "Alfredo Vallota - Compilacción de escritos.pdf"
+      },
+      {
+        "title": "Necesidad de utopias",
+        "author": "Alfredo Vallota",
+        "category": "teoria",
+        "filename": "Alfredo Vallota - Necesidad de utopias.pdf"
+      },
+      {
+        "title": "Ser no-violento",
+        "author": "Alfredo Vallota",
+        "category": "teoria",
+        "filename": "Alfredo Vallota - Ser no-violento.pdf"
+      },
+      {
+        "title": "Los fantasmas de la conciencia",
+        "author": "Alfredo Velasco Nunez",
+        "category": "teoria",
+        "filename": "Alfredo Velasco Nunez - Los fantasmas de la conciencia.pdf"
+      },
+      {
+        "title": "La estética anarquista",
+        "author": "André Reszler",
+        "category": "teoria",
+        "filename": "André Reszler - La estética anarquista (1974).pdf",
+        "pubYear": 1974
+      },
+      {
+        "title": "Arte y anarquismo",
+        "author": "André Rezsler",
+        "category": "teoria",
+        "filename": "André Rezsler - Arte y anarquismo.pdf"
+      },
+      {
+        "title": "El hombre, Dios y el Estado. Contribución en torno a la cuestión de la teología politica",
+        "author": "Anibal DAuria",
+        "category": "teoria",
+        "filename": "Anibal DAuria - El hombre, Dios y el Estado. Contribución en torno a la cuestión de la teología politica (2014).pdf",
+        "pubYear": 2014
+      },
+      {
+        "title": "Manifiesto",
+        "author": "Anselme Bellegarrigue",
+        "category": "teoria",
+        "filename": "Anselme Bellegarrigue - Manifiesto.pdf"
+      },
+      {
+        "title": "El Estado",
+        "author": "Anselmo Lorenzo",
+        "category": "teoria",
+        "filename": "Anselmo Lorenzo - El Estado.pdf"
+      },
+      {
+        "title": "El pueblo",
+        "author": "Anselmo Lorenzo",
+        "category": "teoria",
+        "filename": "Anselmo Lorenzo - El pueblo (2009).pdf",
+        "pubYear": 2009
+      },
+      {
+        "title": "La fiesta del trabajo",
+        "author": "Anselmo Lorenzo",
+        "category": "teoria",
+        "filename": "Anselmo Lorenzo - La fiesta del trabajo.pdf"
+      },
+      {
+        "title": "Posicin revolucionaria",
+        "author": "Antonio Casanova",
+        "category": "teoria",
+        "filename": "Antonio Casanova - Posicin revolucionaria (1945).pdf",
+        "pubYear": 1945
+      },
+      {
+        "title": "El individuo y la masa y La educacción de la libertad",
+        "author": "Antonio Pellicer Paraire",
+        "category": "teoria",
+        "filename": "Antonio Pellicer Paraire - El individuo y la masa y La educacción de la libertad (1908).pdf",
+        "pubYear": 1908
+      },
+      {
+        "title": "El libro rojo del cole",
+        "author": "Anónimo",
+        "category": "teoria",
+        "filename": "Anónimo - El libro rojo del cole.pdf"
+      },
+      {
+        "title": "Manual del guerrillero urbano",
+        "author": "Anónimo",
+        "category": "teoria",
+        "filename": "Anónimo - Manual del guerrillero urbano.pdf"
+      },
+      {
+        "title": "Determinismo y responsabilidad",
+        "author": "Augustin Hamon",
+        "category": "teoria",
+        "filename": "Augustin Hamon - Determinismo y responsabilidad.pdf"
+      },
+      {
+        "title": "Psicologia del militar profesional",
+        "author": "Augustin Hamon",
+        "category": "teoria",
+        "filename": "Augustin Hamon - Psicologia del militar profesional.pdf"
+      },
+      {
+        "title": "Bakunin básico",
+        "author": "Bakunin",
+        "category": "teoria",
+        "filename": "Bakunin - Bakunin básico (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "Citas de Bakunin (Bakunin y las artes)",
+        "author": "Bakunin",
+        "category": "teoria",
+        "filename": "Bakunin - Citas de Bakunin (Bakunin y las artes).pdf"
+      },
+      {
+        "title": "Militarismo en tiempos de Syriza",
+        "author": "Batalln Descalzo",
+        "category": "teoria",
+        "filename": "Batalln Descalzo - Militarismo en tiempos de Syriza.pdf"
+      },
+      {
+        "title": "Repensar el poder",
+        "author": "Beltrán Roca Martinez",
+        "category": "teoria",
+        "filename": "Beltrán Roca Martinez - Repensar el poder.pdf"
+      },
+      {
+        "title": "Representacción y poder sindical. Elementos para el debate",
+        "author": "Beltrán Roca Martinez",
+        "category": "teoria",
+        "filename": "Beltrán Roca Martinez - Representacción y poder sindical. Elementos para el debate (2012).pdf",
+        "pubYear": 2012
+      },
+      {
+        "title": "Conflicto y cambio en el tercer sector. Carisma, control externo y heterogeneidad en las ONGD",
+        "author": "Beltrán Roca Martínez",
+        "category": "teoria",
+        "filename": "Beltrán Roca Martínez - Conflicto y cambio en el tercer sector. Carisma, control externo y heterogeneidad en las ONGD.pdf"
+      },
+      {
+        "title": "Adversarios del sindicalismo. Un análisis del discurso antisindical en el diario español La Razón",
+        "author": "Beltrán Roca Martínez y Rubén Sánchez Caamaño",
+        "category": "teoria",
+        "filename": "Beltrán Roca Martínez y Rubén Sánchez Caamaño - Adversarios del sindicalismo. Un análisis del discurso antisindical en el diario español La Razón.pdf"
+      },
+      {
+        "title": "Declaracción de propositos de Liberty",
+        "author": "Benjamín R Tucker",
+        "category": "teoria",
+        "filename": "Benjamín R Tucker - Declaracción de propositos de Liberty.pdf"
+      },
+      {
+        "title": "Libertad Individual (Compilacción)",
+        "author": "Benjamín R Tucker",
+        "category": "teoria",
+        "filename": "Benjamín R Tucker - Libertad Individual (Compilacción).pdf"
+      },
+      {
+        "title": "Autoridad e individuo",
+        "author": "Bertrand Russell",
+        "category": "teoria",
+        "filename": "Bertrand Russell - Autoridad e individuo.pdf"
+      },
+      {
+        "title": "La libertad y las universidades",
+        "author": "Bertrand Russell",
+        "category": "teoria",
+        "filename": "Bertrand Russell - La libertad y las universidades.pdf"
+      },
+      {
+        "title": "Los caminos de la libertad. El socialismo, el anarquismo y el sindicalismo",
+        "author": "Bertrand Russell",
+        "category": "teoria",
+        "filename": "Bertrand Russell - Los caminos de la libertad. El socialismo, el anarquismo y el sindicalismo.pdf"
+      },
+      {
+        "title": "Por que no soy cristiano",
+        "author": "Bertrand Russell",
+        "category": "teoria",
+        "filename": "Bertrand Russell - Por que no soy cristiano.pdf"
+      },
+      {
+        "title": "El adis a la red de Hakim Bey",
+        "author": "Bey",
+        "category": "teoria",
+        "filename": "Bey - El adis a la red de Hakim Bey.pdf"
+      },
+      {
+        "title": "Anarquía 101",
+        "author": "Bob Black",
+        "category": "teoria",
+        "filename": "Bob Black - Anarquía 101 (2012).pdf",
+        "pubYear": 2012
+      },
+      {
+        "title": "La abolicin del trabajo",
+        "author": "Bob Black",
+        "category": "teoria",
+        "filename": "Bob Black - La abolicin del trabajo.pdf"
+      },
+      {
+        "title": "Introduccin al estudio antropolgico de la religin",
+        "author": "Brian Morris",
+        "category": "teoria",
+        "filename": "Brian Morris - Introduccin al estudio antropolgico de la religin.pdf"
+      },
+      {
+        "title": "Pueblos sin gobierno",
+        "author": "Brian Morris",
+        "category": "teoria",
+        "filename": "Brian Morris - Pueblos sin gobierno.pdf"
+      },
+      {
+        "title": "Religin y antropología. Una introduccin crítica",
+        "author": "Brian Morris",
+        "category": "teoria",
+        "filename": "Brian Morris - Religin y antropología. Una introduccin crítica.pdf"
+      },
+      {
+        "title": "El comunismo libertario.lt",
+        "author": "CNT",
+        "category": "teoria",
+        "filename": "CNT - El comunismo libertario.lt.pdf"
+      },
+      {
+        "title": "FAI - Manual del militante",
+        "author": "CNT",
+        "category": "teoria",
+        "filename": "CNT - FAI - Manual del militante (1937).pdf",
+        "pubYear": 1937
+      },
+      {
+        "title": "Dossier en defensa de la AIT, CNT y el anarcosindicalismo",
+        "author": "CNT Confederacción Nacional del Trabajo",
+        "category": "teoria",
+        "filename": "CNT Confederacción Nacional del Trabajo - Dossier en defensa de la AIT, CNT y el anarcosindicalismo.pdf"
+      },
+      {
+        "title": "Feminismo o feminismos Una introducción a las diferencias teóricas del feminismo",
+        "author": "CNT Confederacción Nacional del Trabajo",
+        "category": "teoria",
+        "filename": "CNT Confederacción Nacional del Trabajo - Feminismo o feminismos Una introducción a las diferencias teóricas del feminismo.pdf"
+      },
+      {
+        "title": "La CNT ante las elecciones sindicales",
+        "author": "CNT Confederacción Nacional del Trabajo",
+        "category": "teoria",
+        "filename": "CNT Confederacción Nacional del Trabajo - La CNT ante las elecciones sindicales.pdf"
+      },
+      {
+        "title": "Programa revolucionario de la CNT (julio de 1917)",
+        "author": "CNT Confederacción Nacional del Trabajo",
+        "category": "teoria",
+        "filename": "CNT Confederacción Nacional del Trabajo - Programa revolucionario de la CNT (julio de 1917).pdf"
+      },
+      {
+        "title": "análisis sobre la situacción del campo andaluz",
+        "author": "CNT Cordoba",
+        "category": "teoria",
+        "filename": "CNT Cordoba - análisis sobre la situacción del campo andaluz.pdf"
+      },
+      {
+        "title": "El Estado y las clases",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - El Estado y las clases.pdf"
+      },
+      {
+        "title": "El culto al obrero",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - El culto al obrero.pdf"
+      },
+      {
+        "title": "El delirio racista",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - El delirio racista (2010).pdf",
+        "pubYear": 2010
+      },
+      {
+        "title": "El marxismo y la abolicin del Estado",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - El marxismo y la abolicin del Estado.pdf"
+      },
+      {
+        "title": "El trabajo atractivo",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - El trabajo atractivo.pdf"
+      },
+      {
+        "title": "El trabajo atrayente",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - El trabajo atrayente (1937).pdf",
+        "pubYear": 1937
+      },
+      {
+        "title": "Escritos IV (La Idea)",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - Escritos IV (La Idea).pdf"
+      },
+      {
+        "title": "Escritos VI (El trabajo)",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - Escritos VI (El trabajo).pdf"
+      },
+      {
+        "title": "Escritos",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - Escritos.pdf"
+      },
+      {
+        "title": "Humanismo y anarquismo",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - Humanismo y anarquismo.pdf"
+      },
+      {
+        "title": "La Plataforma (1927)",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - La Plataforma (1927) (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "La abolicin y extincin del Estado",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - La abolicin y extincin del Estado.pdf"
+      },
+      {
+        "title": "La apoteosis imperial. Genealogía religiosa del poder",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - La apoteosis imperial. Genealogía religiosa del poder (2019).pdf",
+        "pubYear": 2019
+      },
+      {
+        "title": "La autodemocracia",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - La autodemocracia.pdf"
+      },
+      {
+        "title": "Los principios",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - Los principios.pdf"
+      },
+      {
+        "title": "Maldiciones bíblicas",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - Maldiciones bíblicas (1977).pdf",
+        "pubYear": 1977
+      },
+      {
+        "title": "Marxismo, clases y Estado (Cuatro artículos)",
+        "author": "Camillo Berneri",
+        "category": "teoria",
+        "filename": "Camillo Berneri - Marxismo, clases y Estado (Cuatro artículos).pdf"
+      },
+      {
+        "title": "El futuro del anarquismo. Conversacción con Ángel J. Cappelletti",
+        "author": "Cappelletti",
+        "category": "teoria",
+        "filename": "Cappelletti - El futuro del anarquismo. Conversacción con Ángel J. Cappelletti.pdf"
+      },
+      {
+        "title": "Anarquía y comunismo",
+        "author": "Carlo Cafiero",
+        "category": "teoria",
+        "filename": "Carlo Cafiero - Anarquía y comunismo (2020).pdf",
+        "pubYear": 2020
+      },
+      {
+        "title": "Compendio de El Capital",
+        "author": "Carlo Cafiero",
+        "category": "teoria",
+        "filename": "Carlo Cafiero - Compendio de El Capital (2018).pdf",
+        "pubYear": 2018
+      },
+      {
+        "title": "introducción al pensamiento de Martin Buber",
+        "author": "Carlos Díaz",
+        "category": "teoria",
+        "filename": "Carlos Díaz - introducción al pensamiento de Martin Buber (1991).pdf",
+        "pubYear": 1991
+      },
+      {
+        "title": "Modelos autoritarios latinoamericanos del siglo XX",
+        "author": "Carlos M Rama",
+        "category": "teoria",
+        "filename": "Carlos M Rama - Modelos autoritarios latinoamericanos del siglo XX.pdf"
+      },
+      {
+        "title": "Teoría de la historia. Introduccin a los estudios histricos",
+        "author": "Carlos M Rama",
+        "category": "teoria",
+        "filename": "Carlos M Rama - Teoría de la historia. Introduccin a los estudios histricos (1974).pdf",
+        "pubYear": 1974
+      },
+      {
+        "title": "La tiranía de la tiranía",
+        "author": "Cathy Levine",
+        "category": "teoria",
+        "filename": "Cathy Levine - La tiranía de la tiranía.pdf"
+      },
+      {
+        "title": "organizacin",
+        "author": "Centros Sociales Okupados. la Metrpolis y la Auto",
+        "category": "teoria",
+        "filename": "Centros Sociales Okupados. la Metrpolis y la Auto - organizacin.pdf"
+      },
+      {
+        "title": "Dignidad, libertad e independencia",
+        "author": "Ch Drysdale",
+        "category": "teoria",
+        "filename": "Ch Drysdale - Dignidad, libertad e independencia.pdf"
+      },
+      {
+        "title": "Desenvolvimiento de la humanidad",
+        "author": "Charles Malato",
+        "category": "teoria",
+        "filename": "Charles Malato - Desenvolvimiento de la humanidad.pdf"
+      },
+      {
+        "title": "Filosofía del anarquismo",
+        "author": "Charles Malato",
+        "category": "teoria",
+        "filename": "Charles Malato - Filosofía del anarquismo.pdf"
+      },
+      {
+        "title": "Revolución cristiana y revolución social",
+        "author": "Charles Malato",
+        "category": "teoria",
+        "filename": "Charles Malato - Revolución cristiana y revolución social.pdf"
+      },
+      {
+        "title": "Partes de mí que me asustan",
+        "author": "Chris Crass",
+        "category": "teoria",
+        "filename": "Chris Crass - Partes de mí que me asustan.pdf"
+      },
+      {
+        "title": "Educacin revolucionaria",
+        "author": "Christiaan Cornelissen",
+        "category": "teoria",
+        "filename": "Christiaan Cornelissen - Educacin revolucionaria.pdf"
+      },
+      {
+        "title": "El Robo. Dos textos sobre la expropiacción individual",
+        "author": "Circulo Anarquico Villa Española",
+        "category": "teoria",
+        "filename": "Circulo Anarquico Villa Española - El Robo. Dos textos sobre la expropiacción individual.pdf"
+      },
+      {
+        "title": "La Amenaza Nuclear",
+        "author": "Circulo Anarquico Villa Española",
+        "category": "teoria",
+        "filename": "Circulo Anarquico Villa Española - La Amenaza Nuclear.pdf"
+      },
+      {
+        "title": "Contra el arte y el artista",
+        "author": "Colectivo Desface",
+        "category": "teoria",
+        "filename": "Colectivo Desface - Contra el arte y el artista (2012).pdf",
+        "pubYear": 2012
+      },
+      {
+        "title": "Morir Trabajando",
+        "author": "Colectivo Solidario",
+        "category": "teoria",
+        "filename": "Colectivo Solidario - Morir Trabajando (2009).pdf",
+        "pubYear": 2009
+      },
+      {
+        "title": "Ciudades ideales",
+        "author": "Colin Ward",
+        "category": "teoria",
+        "filename": "Colin Ward - Ciudades ideales.pdf"
+      },
+      {
+        "title": "La ciudad anarquica",
+        "author": "Colin Ward",
+        "category": "teoria",
+        "filename": "Colin Ward - La ciudad anarquica.pdf"
+      },
+      {
+        "title": "Reflexiones sobre las Zonas Temporalmente Autonomas",
+        "author": "Colin Ward",
+        "category": "teoria",
+        "filename": "Colin Ward - Reflexiones sobre las Zonas Temporalmente Autonomas.pdf"
+      },
+      {
+        "title": "A nuestros amigos",
+        "author": "Comite Invisible",
+        "category": "teoria",
+        "filename": "Comite Invisible - A nuestros amigos (2014).pdf",
+        "pubYear": 2014
+      },
+      {
+        "title": "La insurrección que viene",
+        "author": "Comite Invisible",
+        "category": "teoria",
+        "filename": "Comite Invisible - La insurrección que viene (2010).pdf",
+        "pubYear": 2010
+      },
+      {
+        "title": "Comunicados",
+        "author": "Conspiracción de Celulas del Fuego",
+        "category": "teoria",
+        "filename": "Conspiracción de Celulas del Fuego - Comunicados.pdf"
+      },
+      {
+        "title": "Reventando lo existente. Reflexiones del combate minoritario",
+        "author": "Conspiracción de Celulas del Fuego",
+        "category": "teoria",
+        "filename": "Conspiracción de Celulas del Fuego - Reventando lo existente. Reflexiones del combate minoritario.pdf"
+      },
+      {
+        "title": "Contribucin a lalucha contra la cárcel",
+        "author": "Constantino Cavalleri",
+        "category": "teoria",
+        "filename": "Constantino Cavalleri - Contribucin a lalucha contra la cárcel.pdf"
+      },
+      {
+        "title": "La insurreccin anárquica del siglo XXI",
+        "author": "Constantino Cavalleri et al.",
+        "category": "teoria",
+        "filename": "Constantino Cavalleri et al. - La insurreccin anárquica del siglo XXI (2009).pdf",
+        "pubYear": 2009
+      },
+      {
+        "title": "La mitología del trabajo",
+        "author": "CrimethInc",
+        "category": "teoria",
+        "filename": "CrimethInc - La mitología del trabajo.pdf"
+      },
+      {
+        "title": "Mas alla de la democracia",
+        "author": "CrimethInc",
+        "category": "teoria",
+        "filename": "CrimethInc - Mas alla de la democracia.pdf"
+      },
+      {
+        "title": "Para cambiar todo",
+        "author": "CrimethInc",
+        "category": "teoria",
+        "filename": "CrimethInc - Para cambiar todo.pdf"
+      },
+      {
+        "title": "Qué es la cultura de seguridad",
+        "author": "CrimethInc",
+        "category": "teoria",
+        "filename": "CrimethInc - Qué es la cultura de seguridad.pdf"
+      },
+      {
+        "title": "Resistencia digital. Manual de seguridad operacional e instrumental para smartphones",
+        "author": "Criptica",
+        "category": "teoria",
+        "filename": "Criptica - Resistencia digital. Manual de seguridad operacional e instrumental para smartphones (2019).pdf",
+        "pubYear": 2019
+      },
+      {
+        "title": "10 cosas que los ecologistas deben saber sobre la energía renovable",
+        "author": "Distribuidora Anarquista Polaris",
+        "category": "teoria",
+        "filename": "Distribuidora Anarquista Polaris - 10 cosas que los ecologistas deben saber sobre la energía renovable.pdf"
+      },
+      {
+        "title": "Anarquía Biocéntrica",
+        "author": "Distribuidora Anarquista Polaris",
+        "category": "teoria",
+        "filename": "Distribuidora Anarquista Polaris - Anarquía Biocéntrica.pdf"
+      },
+      {
+        "title": "Colonialismo, imperialismo y liberación animal",
+        "author": "Distribuidora Anarquista Polaris",
+        "category": "teoria",
+        "filename": "Distribuidora Anarquista Polaris - Colonialismo, imperialismo y liberación animal.pdf"
+      },
+      {
+        "title": "Hasta que todes seamos libres...",
+        "author": "Distribuidora Anarquista Polaris",
+        "category": "teoria",
+        "filename": "Distribuidora Anarquista Polaris - Hasta que todes seamos libres....pdf"
+      },
+      {
+        "title": "Los Delirios de Calibán",
+        "author": "Distribuidora Anarquista Polaris",
+        "category": "teoria",
+        "filename": "Distribuidora Anarquista Polaris - Los Delirios de Calibán.pdf"
+      },
+      {
+        "title": "Manifiesto Reclama tu mente",
+        "author": "Distribuidora Anarquista Polaris",
+        "category": "teoria",
+        "filename": "Distribuidora Anarquista Polaris - Manifiesto Reclama tu mente.pdf"
+      },
+      {
+        "title": "Reflexiones para un mundo sin policía",
+        "author": "Distribuidora Anarquista Polaris",
+        "category": "teoria",
+        "filename": "Distribuidora Anarquista Polaris - Reflexiones para un mundo sin policía.pdf"
+      },
+      {
+        "title": "A algunos maricas les gustan los coos",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - A algunos maricas les gustan los coos.pdf"
+      },
+      {
+        "title": "A la calle los propietarios",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - A la calle los propietarios.pdf"
+      },
+      {
+        "title": "A revolta dos caracois 2",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - A revolta dos caracois 2.pdf"
+      },
+      {
+        "title": "A revolta dos caracois",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - A revolta dos caracois.pdf"
+      },
+      {
+        "title": "Abre el culo y se abrirá tu mente",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Abre el culo y se abrirá tu mente.pdf"
+      },
+      {
+        "title": "Argumentos contra la procreación",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Argumentos contra la procreación.pdf"
+      },
+      {
+        "title": "Azcar es asesinato",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Azcar es asesinato.pdf"
+      },
+      {
+        "title": "Cmo dar el primer paso",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Cmo dar el primer paso.pdf"
+      },
+      {
+        "title": "Consentimiento sexual",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Consentimiento sexual.pdf"
+      },
+      {
+        "title": "Cruising",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Cruising.pdf"
+      },
+      {
+        "title": "Cuando la militancia elige tomar las armas",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Cuando la militancia elige tomar las armas.pdf"
+      },
+      {
+        "title": "Cáncer. Un proceso biolgico a nuestro servicio",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Cáncer. Un proceso biolgico a nuestro servicio.pdf"
+      },
+      {
+        "title": "Dejar de fumar",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Dejar de fumar.pdf"
+      },
+      {
+        "title": "Desmontando la cultura de la monogamia",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Desmontando la cultura de la monogamia.pdf"
+      },
+      {
+        "title": "Destruir la sexualidad",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Destruir la sexualidad.pdf"
+      },
+      {
+        "title": "Droga es racismo",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Droga es racismo.pdf"
+      },
+      {
+        "title": "El manifiesto homosexual",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - El manifiesto homosexual.pdf"
+      },
+      {
+        "title": "El privilegio cisexual",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - El privilegio cisexual.pdf"
+      },
+      {
+        "title": "El timo del virus de la hepatitis-C",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - El timo del virus de la hepatitis-C.pdf"
+      },
+      {
+        "title": "Espacios peligrosos",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Espacios peligrosos.pdf"
+      },
+      {
+        "title": "Estamos todas en continuo cambio",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Estamos todas en continuo cambio.pdf"
+      },
+      {
+        "title": "Estrategias de resistencia y ataque",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Estrategias de resistencia y ataque.pdf"
+      },
+      {
+        "title": "Foucault para encapuchadas",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Foucault para encapuchadas.pdf"
+      },
+      {
+        "title": "Fundamentando las bases de una lucha anticapitalista contra la cultura mongama",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Fundamentando las bases de una lucha anticapitalista contra la cultura mongama.pdf"
+      },
+      {
+        "title": "Furia travesti",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Furia travesti.pdf"
+      },
+      {
+        "title": "Gorda",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Gorda.pdf"
+      },
+      {
+        "title": "Guerra al patriarcado, guerra a la tecnología asesina",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Guerra al patriarcado, guerra a la tecnología asesina.pdf"
+      },
+      {
+        "title": "Hacia la insurreccin más queer",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Hacia la insurreccin más queer.pdf"
+      },
+      {
+        "title": "Hacia un mundo menos jodido",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Hacia un mundo menos jodido.pdf"
+      },
+      {
+        "title": "Hacia un transfeminismo insurreccional",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Hacia un transfeminismo insurreccional.pdf"
+      },
+      {
+        "title": "Historia de un anti-taller de drogas",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Historia de un anti-taller de drogas.pdf"
+      },
+      {
+        "title": "Imperialismo gay",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Imperialismo gay.pdf"
+      },
+      {
+        "title": "Ingresos forzosos",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Ingresos forzosos.pdf"
+      },
+      {
+        "title": "Jornadas anarcofeministas",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Jornadas anarcofeministas.pdf"
+      },
+      {
+        "title": "La heterosexualidad obligatoria",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - La heterosexualidad obligatoria.pdf"
+      },
+      {
+        "title": "La okupacin como analizador",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - La okupacin como analizador.pdf"
+      },
+      {
+        "title": "La realidad de las ciencias de la salud. Limitaciones de la psicología y los crímenes de la psiquiatría",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - La realidad de las ciencias de la salud. Limitaciones de la psicología y los crímenes de la psiquiatría.pdf"
+      },
+      {
+        "title": "Manual de autodefensa para mujeres y otras expresiones de género no hegemnicas",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Manual de autodefensa para mujeres y otras expresiones de género no hegemnicas.pdf"
+      },
+      {
+        "title": "Maricas y feminismo",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Maricas y feminismo.pdf"
+      },
+      {
+        "title": "Mi camino es de todo menos hetero",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Mi camino es de todo menos hetero.pdf"
+      },
+      {
+        "title": "Okupacin. Más que cuatro paredes",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Okupacin. Más que cuatro paredes.pdf"
+      },
+      {
+        "title": "Podemos. Esperanza o desilusin anunciada",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Podemos. Esperanza o desilusin anunciada.pdf"
+      },
+      {
+        "title": "Por qué Hitler no era vegetariano",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Por qué Hitler no era vegetariano.pdf"
+      },
+      {
+        "title": "Queers, leed esto",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Queers, leed esto.pdf"
+      },
+      {
+        "title": "RAAD",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - RAAD.pdf"
+      },
+      {
+        "title": "Recopilacin de textos sobre anarcoindependentismo I",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Recopilacin de textos sobre anarcoindependentismo I.pdf"
+      },
+      {
+        "title": "Recopilacin de textos sobre anarcoindependentismo II",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Recopilacin de textos sobre anarcoindependentismo II.pdf"
+      },
+      {
+        "title": "Reflexionando sobre el sexo",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Reflexionando sobre el sexo.pdf"
+      },
+      {
+        "title": "Reflexiones hermafroditas",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Reflexiones hermafroditas.pdf"
+      },
+      {
+        "title": "Reflexiones sobre liberacin animal",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Reflexiones sobre liberacin animal.pdf"
+      },
+      {
+        "title": "Reinonas, putas y chaperas",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Reinonas, putas y chaperas.pdf"
+      },
+      {
+        "title": "Relaciones abiertas para principiantes",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Relaciones abiertas para principiantes.pdf"
+      },
+      {
+        "title": "Responsabilizándonos",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Responsabilizándonos.pdf"
+      },
+      {
+        "title": "SCUM Manifiesto",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - SCUM Manifiesto.pdf"
+      },
+      {
+        "title": "Sexo colectivo",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Sexo colectivo.pdf"
+      },
+      {
+        "title": "Sida. Un mito que se derrumba",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Sida. Un mito que se derrumba.pdf"
+      },
+      {
+        "title": "Todo lo que quisiste saber sobre la lucha por la vivienda y no te atreviste a preguntar",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Todo lo que quisiste saber sobre la lucha por la vivienda y no te atreviste a preguntar.pdf"
+      },
+      {
+        "title": "Veganismo",
+        "author": "Distribuidora Peligrosidad Social",
+        "category": "teoria",
+        "filename": "Distribuidora Peligrosidad Social - Veganismo.pdf"
+      },
+      {
+        "title": "El Poder y Estado. Reflexiones sobre la Dominación",
+        "author": "Ediciones la Peste",
+        "category": "teoria",
+        "filename": "Ediciones la Peste - El Poder y Estado. Reflexiones sobre la Dominación.pdf"
+      },
+      {
+        "title": "Organizacción Ácrata",
+        "author": "Ediciones la Peste",
+        "category": "teoria",
+        "filename": "Ediciones la Peste - Organizacción Ácrata.pdf"
+      },
+      {
+        "title": "Perspectivas y debates anarquistas sobre el poder",
+        "author": "Ediciones la Peste",
+        "category": "teoria",
+        "filename": "Ediciones la Peste - Perspectivas y debates anarquistas sobre el poder.pdf"
+      },
+      {
+        "title": "23 Tesis en torno a la revuelta",
+        "author": "Editorial Segadores",
+        "category": "teoria",
+        "filename": "Editorial Segadores - 23 Tesis en torno a la revuelta.pdf"
+      },
+      {
+        "title": "Aprender a ser hombre",
+        "author": "Editorial Segadores",
+        "category": "teoria",
+        "filename": "Editorial Segadores - Aprender a ser hombre.pdf"
+      },
+      {
+        "title": "Bienvenidos al futuro. Una solución anarquista al cambio climático",
+        "author": "Editorial Segadores",
+        "category": "teoria",
+        "filename": "Editorial Segadores - Bienvenidos al futuro. Una solución anarquista al cambio climático.pdf"
+      },
+      {
+        "title": "Brujería y cointracultura gay",
+        "author": "Editorial Segadores",
+        "category": "teoria",
+        "filename": "Editorial Segadores - Brujería y cointracultura gay.pdf"
+      },
+      {
+        "title": "Guerra Social, Tensin Antisocial",
+        "author": "Editorial Segadores",
+        "category": "teoria",
+        "filename": "Editorial Segadores - Guerra Social, Tensin Antisocial.pdf"
+      },
+      {
+        "title": "Huelga de alquileres",
+        "author": "Editorial Segadores",
+        "category": "teoria",
+        "filename": "Editorial Segadores - Huelga de alquileres (2020).pdf",
+        "pubYear": 2020
+      },
+      {
+        "title": "La Niña de la Bruja",
+        "author": "Editorial Segadores",
+        "category": "teoria",
+        "filename": "Editorial Segadores - La Niña de la Bruja.pdf"
+      },
+      {
+        "title": "Regalos peligrosos. Una visión anarquista de la depresión bipolar y la enfermedad mental",
+        "author": "Editorial Segadores",
+        "category": "teoria",
+        "filename": "Editorial Segadores - Regalos peligrosos. Una visión anarquista de la depresión bipolar y la enfermedad mental.pdf"
+      },
+      {
+        "title": "Blanco - El federalismo expuesto por Pi Margall",
+        "author": "Edmundo Gonzalez",
+        "category": "teoria",
+        "filename": "Edmundo Gonzalez - Blanco - El federalismo expuesto por Pi Margall (1932).pdf",
+        "pubYear": 1932
+      },
+      {
+        "title": "Un idioma para todos. El esperanto",
+        "author": "Eduardo Vivancos",
+        "category": "teoria",
+        "filename": "Eduardo Vivancos - Un idioma para todos. El esperanto.pdf"
+      },
+      {
+        "title": "La CNT ante el futuro inmediato",
+        "author": "Eduardo de Guzmán",
+        "category": "teoria",
+        "filename": "Eduardo de Guzmán - La CNT ante el futuro inmediato (1977).pdf",
+        "pubYear": 1977
+      },
+      {
+        "title": "Los primitivos (Vol. I)",
+        "author": "Elie Reclus",
+        "category": "teoria",
+        "filename": "Elie Reclus - Los primitivos (Vol. I) (1907).pdf",
+        "pubYear": 1907
+      },
+      {
+        "title": "Los primitivos (Vol. II)",
+        "author": "Elie Reclus",
+        "category": "teoria",
+        "filename": "Elie Reclus - Los primitivos (Vol. II) (1907).pdf",
+        "pubYear": 1907
+      },
+      {
+        "title": "El partido del trabajo",
+        "author": "Emile Pouget",
+        "category": "teoria",
+        "filename": "Emile Pouget - El partido del trabajo.pdf"
+      },
+      {
+        "title": "El sindicato",
+        "author": "Emile Pouget",
+        "category": "teoria",
+        "filename": "Emile Pouget - El sindicato.pdf"
+      },
+      {
+        "title": "Amor y matrimonio",
+        "author": "Emma Goldman",
+        "category": "teoria",
+        "filename": "Emma Goldman - Amor y matrimonio.pdf"
+      },
+      {
+        "title": "La prostitución",
+        "author": "Emma Goldman",
+        "category": "teoria",
+        "filename": "Emma Goldman - La prostitución.pdf"
+      },
+      {
+        "title": "La rebeldía no es anarquismo",
+        "author": "Enrique C Arenas Robles",
+        "category": "teoria",
+        "filename": "Enrique C Arenas Robles - La rebeldía no es anarquismo.pdf"
+      },
+      {
+        "title": "evolución super-organica (La naturaleza y el problema social)",
+        "author": "Enrique Lluria",
+        "category": "teoria",
+        "filename": "Enrique Lluria - evolución super-organica (La naturaleza y el problema social) (1905).pdf",
+        "pubYear": 1905
+      },
+      {
+        "title": "Amor y anarquía",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Amor y anarquía.pdf"
+      },
+      {
+        "title": "Anarquismo y anarquía",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Anarquismo y anarquía.pdf"
+      },
+      {
+        "title": "Cuestiones de táctica",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Cuestiones de táctica.pdf"
+      },
+      {
+        "title": "El sabio y el revolucionario",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - El sabio y el revolucionario.pdf"
+      },
+      {
+        "title": "En tiempo de elecciones",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - En tiempo de elecciones.pdf"
+      },
+      {
+        "title": "Hacer el bien por la fuerza",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Hacer el bien por la fuerza.pdf"
+      },
+      {
+        "title": "Hacia el anarquismo",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Hacia el anarquismo.pdf"
+      },
+      {
+        "title": "Hacia la anarquía",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Hacia la anarquía.pdf"
+      },
+      {
+        "title": "Ideario",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Ideario.pdf"
+      },
+      {
+        "title": "Ideología anarquista",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Ideología anarquista (2008).pdf",
+        "pubYear": 2008
+      },
+      {
+        "title": "La cuestin econmica",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - La cuestin econmica.pdf"
+      },
+      {
+        "title": "La situacin",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - La situacin.pdf"
+      },
+      {
+        "title": "La violencia como factor social",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - La violencia como factor social.pdf"
+      },
+      {
+        "title": "Los deberes de la hora presente",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Los deberes de la hora presente.pdf"
+      },
+      {
+        "title": "Mi primer encuentro con Bakunin",
+        "author": "Errico Malatesta",
+        "category": "acratas",
+        "filename": "Errico Malatesta - Mi primer encuentro con Bakunin.pdf"
+      },
+      {
+        "title": "Nuestro programa",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Nuestro programa.pdf"
+      },
+      {
+        "title": "Por qué el fascismo vence",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Por qué el fascismo vence.pdf"
+      },
+      {
+        "title": "Un plan de organizacción anarquista",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Un plan de organizacción anarquista.pdf"
+      },
+      {
+        "title": "Un poco de teoría",
+        "author": "Errico Malatesta",
+        "category": "teoria",
+        "filename": "Errico Malatesta - Un poco de teoría.pdf"
+      },
+      {
+        "title": "Discurso de la servidumbre voluntaria",
+        "author": "Etienne de la Boetie",
+        "category": "teoria",
+        "filename": "Etienne de la Boetie - Discurso de la servidumbre voluntaria (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "Humanitarismo y Eugenismo",
+        "author": "Eugen Relgis",
+        "category": "teoria",
+        "filename": "Eugen Relgis - Humanitarismo y Eugenismo.pdf"
+      },
+      {
+        "title": "Individualismo, Estética y Humanitarismo",
+        "author": "Eugen Relgis",
+        "category": "teoria",
+        "filename": "Eugen Relgis - Individualismo, Estética y Humanitarismo.pdf"
+      },
+      {
+        "title": "La internacional pacifista",
+        "author": "Eugen Relgis",
+        "category": "teoria",
+        "filename": "Eugen Relgis - La internacional pacifista (1932).pdf",
+        "pubYear": 1932
+      },
+      {
+        "title": "Las aberraciones sexuales en la Alemania nazi",
+        "author": "Eugen Relgis",
+        "category": "teoria",
+        "filename": "Eugen Relgis - Las aberraciones sexuales en la Alemania nazi.pdf"
+      },
+      {
+        "title": "Los Principios Humanitaristas",
+        "author": "Eugen Relgis",
+        "category": "teoria",
+        "filename": "Eugen Relgis - Los Principios Humanitaristas.pdf"
+      },
+      {
+        "title": "La bancarrota fraudulenta del marxismo",
+        "author": "Eusebio C Carbo",
+        "category": "teoria",
+        "filename": "Eusebio C Carbo - La bancarrota fraudulenta del marxismo (1941).pdf",
+        "pubYear": 1941
+      },
+      {
+        "title": "Participación de mujeres en el movimiento sindical. análisis desde la perspectiva de los recursos de poder",
+        "author": "Eva Bermúdez Figueroa y Beltrán Roca Martínez",
+        "category": "teoria",
+        "filename": "Eva Bermúdez Figueroa y Beltrán Roca Martínez - Participación de mujeres en el movimiento sindical. análisis desde la perspectiva de los recursos de poder.pdf"
+      },
+      {
+        "title": "Génesis de la inexistencia de dios",
+        "author": "Everth Provoste",
+        "category": "teoria",
+        "filename": "Everth Provoste - Génesis de la inexistencia de dios.pdf"
+      },
+      {
+        "title": "Pensamiento armado",
+        "author": "Everth Provoste",
+        "category": "teoria",
+        "filename": "Everth Provoste - Pensamiento armado.pdf"
+      },
+      {
+        "title": "Socia Revolucio",
+        "author": "Everth Provoste",
+        "category": "teoria",
+        "filename": "Everth Provoste - Socia Revolucio.pdf"
+      },
+      {
+        "title": "Una defensa del anarkismo",
+        "author": "Everth Provoste",
+        "category": "teoria",
+        "filename": "Everth Provoste - Una defensa del anarkismo.pdf"
+      },
+      {
+        "title": "Joseph Proudhon",
+        "author": "Extractos de Una Carta de Joseph Dejacque A Pierre",
+        "category": "teoria",
+        "filename": "Extractos de Una Carta de Joseph Dejacque A Pierre - Joseph Proudhon (2004).pdf",
+        "pubYear": 2004
+      },
+      {
+        "title": "Critica del crisitianismo",
+        "author": "F Laurent",
+        "category": "teoria",
+        "filename": "F Laurent - Critica del crisitianismo.pdf"
+      },
+      {
+        "title": "Armas de barrio. Luchas por la vivienda",
+        "author": "FAGC Et al",
+        "category": "teoria",
+        "filename": "FAGC Et al - Armas de barrio. Luchas por la vivienda (2021).pdf",
+        "pubYear": 2021
+      },
+      {
+        "title": "Hazlo Tu Mismo. Recupera tu vida",
+        "author": "FAP",
+        "category": "teoria",
+        "filename": "FAP - Hazlo Tu Mismo. Recupera tu vida (2008).pdf",
+        "pubYear": 2008
+      },
+      {
+        "title": "Hazlo tu mism, Recupera tu vida I",
+        "author": "Federacción Anarco Punk",
+        "category": "teoria",
+        "filename": "Federacción Anarco Punk - Hazlo tu mism, Recupera tu vida I.pdf"
+      },
+      {
+        "title": "Hazlo tu mism, Recupera tu vida II",
+        "author": "Federacción Anarco Punk",
+        "category": "teoria",
+        "filename": "Federacción Anarco Punk - Hazlo tu mism, Recupera tu vida II.pdf"
+      },
+      {
+        "title": "Que es el anarquismo",
+        "author": "Federica Montseny",
+        "category": "teoria",
+        "filename": "Federica Montseny - Que es el anarquismo.pdf"
+      },
+      {
+        "title": "El ideal y la revolución",
+        "author": "Federico Urales",
+        "category": "teoria",
+        "filename": "Federico Urales - El ideal y la revolución (1933).pdf",
+        "pubYear": 1933
+      },
+      {
+        "title": "La anarquía al alcance de todos",
+        "author": "Federico Urales",
+        "category": "teoria",
+        "filename": "Federico Urales - La anarquía al alcance de todos (1931).pdf",
+        "pubYear": 1931
+      },
+      {
+        "title": "pedagogía social. Como educar a los hombres",
+        "author": "Federico Urales",
+        "category": "teoria",
+        "filename": "Federico Urales - pedagogía social. Como educar a los hombres.pdf"
+      },
+      {
+        "title": "Crear un pueblo fuerte",
+        "author": "Felipe Correa",
+        "category": "teoria",
+        "filename": "Felipe Correa - Crear un pueblo fuerte.pdf"
+      },
+      {
+        "title": "Poder, Dominación y autogestion",
+        "author": "Felipe Correa",
+        "category": "teoria",
+        "filename": "Felipe Correa - Poder, Dominación y autogestion.pdf"
+      },
+      {
+        "title": "El miedo al conflicto",
+        "author": "Feral Faun",
+        "category": "teoria",
+        "filename": "Feral Faun - El miedo al conflicto.pdf"
+      },
+      {
+        "title": "Los policías en nuestras cabezas",
+        "author": "Feral Faun",
+        "category": "teoria",
+        "filename": "Feral Faun - Los policías en nuestras cabezas.pdf"
+      },
+      {
+        "title": "Revolución salvaje",
+        "author": "Feral Faun",
+        "category": "teoria",
+        "filename": "Feral Faun - Revolución salvaje.pdf"
+      },
+      {
+        "title": "La contribución de sangre. Al esclavo",
+        "author": "Fermín Salvochea Álvarez",
+        "category": "teoria",
+        "filename": "Fermín Salvochea Álvarez - La contribución de sangre. Al esclavo (1900).pdf",
+        "pubYear": 1900
+      },
+      {
+        "title": "El arte y la rebeldía (Conferencia, París, 1896)",
+        "author": "Fernand Pelloutier",
+        "category": "teoria",
+        "filename": "Fernand Pelloutier - El arte y la rebeldía (Conferencia, París, 1896).pdf"
+      },
+      {
+        "title": "Carta a La Revolte",
+        "author": "Fernando Tarrida del Marmol",
+        "category": "teoria",
+        "filename": "Fernando Tarrida del Marmol - Carta a La Revolte.pdf"
+      },
+      {
+        "title": "La muerte",
+        "author": "Fernando Tarrida del Marmol",
+        "category": "teoria",
+        "filename": "Fernando Tarrida del Marmol - La muerte.pdf"
+      },
+      {
+        "title": "Los malos pastores",
+        "author": "Fernando Tarrida del Marmol",
+        "category": "teoria",
+        "filename": "Fernando Tarrida del Marmol - Los malos pastores.pdf"
+      },
+      {
+        "title": "Descentrar la mirada para ampliar la vissión",
+        "author": "Florencia Brizuela Gonzalez y Uriel López Martinez",
+        "category": "teoria",
+        "filename": "Florencia Brizuela Gonzalez y Uriel López Martinez - Descentrar la mirada para ampliar la vissión (2018).pdf",
+        "pubYear": 2018
+      },
+      {
+        "title": "El caudillaje criminal en Sud América",
+        "author": "Florencio Sánchez",
+        "category": "teoria",
+        "filename": "Florencio Sánchez - El caudillaje criminal en Sud América.pdf"
+      },
+      {
+        "title": "Socialismo o monopolismo",
+        "author": "Francesco Saverio Merlino",
+        "category": "teoria",
+        "filename": "Francesco Saverio Merlino - Socialismo o monopolismo.pdf"
+      },
+      {
+        "title": "El futuro de España. Ante la crisis mundial",
+        "author": "Francisco Ferre",
+        "category": "teoria",
+        "filename": "Francisco Ferre - El futuro de España. Ante la crisis mundial.pdf"
+      },
+      {
+        "title": "pedagogía anarquista",
+        "author": "Francisco José Cuevas Noa",
+        "category": "teoria",
+        "filename": "Francisco José Cuevas Noa - pedagogía anarquista.pdf"
+      },
+      {
+        "title": "Nietzscheanismo y anarquismo en el periodico Anticristo",
+        "author": "Francisco José Fernández Andujar",
+        "category": "teoria",
+        "filename": "Francisco José Fernández Andujar - Nietzscheanismo y anarquismo en el periodico Anticristo.pdf"
+      },
+      {
+        "title": "Contra el Leviatán y contra su historia",
+        "author": "Fredy Perlman",
+        "category": "teoria",
+        "filename": "Fredy Perlman - Contra el Leviatán y contra su historia (2019).pdf",
+        "pubYear": 2019
+      },
+      {
+        "title": "El persistente atractivo del nacionalismo",
+        "author": "Fredy Perlman",
+        "category": "teoria",
+        "filename": "Fredy Perlman - El persistente atractivo del nacionalismo (1998).pdf",
+        "pubYear": 1998
+      },
+      {
+        "title": "La reproduccin de la vida cotidiana (y otros textos)",
+        "author": "Fredy Perlman",
+        "category": "teoria",
+        "filename": "Fredy Perlman - La reproduccin de la vida cotidiana (y otros textos) (2019).pdf",
+        "pubYear": 2019
+      },
+      {
+        "title": "Asuntos contemporáneos",
+        "author": "Félix B Basterra",
+        "category": "teoria",
+        "filename": "Félix B Basterra - Asuntos contemporáneos (1908).pdf",
+        "pubYear": 1908
+      },
+      {
+        "title": "Carta a Pedro Dorado Montero",
+        "author": "Félix B Basterra",
+        "category": "teoria",
+        "filename": "Félix B Basterra - Carta a Pedro Dorado Montero.pdf"
+      },
+      {
+        "title": "Federalismo. Estructura y dinamica federal",
+        "author": "Félix Carrasquer Launed",
+        "category": "teoria",
+        "filename": "Félix Carrasquer Launed - Federalismo. Estructura y dinamica federal (2018).pdf",
+        "pubYear": 2018
+      },
+      {
+        "title": "Marxismo o autogestion",
+        "author": "Félix Carrasquer Launed",
+        "category": "teoria",
+        "filename": "Félix Carrasquer Launed - Marxismo o autogestion (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "Una experiencia de educación autogestionada",
+        "author": "Félix Carrasquer Launed",
+        "category": "teoria",
+        "filename": "Félix Carrasquer Launed - Una experiencia de educación autogestionada (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "Filosofia para ninos. Genealogia de un proyecto",
+        "author": "Félix García Moriyon",
+        "category": "teoria",
+        "filename": "Félix García Moriyon - Filosofia para ninos. Genealogia de un proyecto.pdf"
+      },
+      {
+        "title": "La condicción docente y la calidad de la educación",
+        "author": "Félix García Moriyon",
+        "category": "teoria",
+        "filename": "Félix García Moriyon - La condicción docente y la calidad de la educación.pdf"
+      },
+      {
+        "title": "Llegar a ser personas razonables",
+        "author": "Félix García Moriyon",
+        "category": "teoria",
+        "filename": "Félix García Moriyon - Llegar a ser personas razonables.pdf"
+      },
+      {
+        "title": "Los derechos humanos y la educación del ciudadano",
+        "author": "Félix García Moriyon",
+        "category": "teoria",
+        "filename": "Félix García Moriyon - Los derechos humanos y la educación del ciudadano.pdf"
+      },
+      {
+        "title": "Tesis sobre los derechos humanos",
+        "author": "Félix García Moriyon",
+        "category": "teoria",
+        "filename": "Félix García Moriyon - Tesis sobre los derechos humanos.pdf"
+      },
+      {
+        "title": "El sentido de la vida",
+        "author": "Félix Marti Ibanez",
+        "category": "teoria",
+        "filename": "Félix Marti Ibanez - El sentido de la vida.pdf"
+      },
+      {
+        "title": "Tres mensajes a la mujer",
+        "author": "Félix Marti Ibanez",
+        "category": "teoria",
+        "filename": "Félix Marti Ibanez - Tres mensajes a la mujer.pdf"
+      },
+      {
+        "title": "El fascismo ayer y hoy",
+        "author": "G Balkanski",
+        "category": "teoria",
+        "filename": "G Balkanski - El fascismo ayer y hoy.pdf"
+      },
+      {
+        "title": "Conversacin con Eduardo Colombo",
+        "author": "G.L.A.D",
+        "category": "teoria",
+        "filename": "G.L.A.D - Conversacin con Eduardo Colombo.pdf"
+      },
+      {
+        "title": "revolución es mas que una palabra",
+        "author": "Gabriel Kuhn",
+        "category": "teoria",
+        "filename": "Gabriel Kuhn - revolución es mas que una palabra.pdf"
+      },
+      {
+        "title": "Parte de un recorrido. Compilado de escritos de Gabriel Pombo da Silva",
+        "author": "Gabriel Pombo Da Silva",
+        "category": "acratas",
+        "filename": "Gabriel Pombo Da Silva - Parte de un recorrido. Compilado de escritos de Gabriel Pombo da Silva.pdf"
+      },
+      {
+        "title": "Una conversacin sobre educacin libertaria. La visita de Silvio Gallo a Chile",
+        "author": "Gallo",
+        "category": "teoria",
+        "filename": "Gallo - Una conversacin sobre educacin libertaria. La visita de Silvio Gallo a Chile (2014).pdf",
+        "pubYear": 2014
+      },
+      {
+        "title": "Elementos de Anarquía",
+        "author": "Gaspar Christopher Clemmens",
+        "category": "teoria",
+        "filename": "Gaspar Christopher Clemmens - Elementos de Anarquía (1901).pdf",
+        "pubYear": 1901
+      },
+      {
+        "title": "La falacia del marxismo",
+        "author": "Gaston Leval",
+        "category": "teoria",
+        "filename": "Gaston Leval - La falacia del marxismo.pdf"
+      },
+      {
+        "title": "Los escritores y Leviatán",
+        "author": "George Orwell",
+        "category": "teoria",
+        "filename": "George Orwell - Los escritores y Leviatán.pdf"
+      },
+      {
+        "title": "La tiranía del reloj",
+        "author": "George Woodcock",
+        "category": "teoria",
+        "filename": "George Woodcock - La tiranía del reloj.pdf"
+      },
+      {
+        "title": "Reflexiones sobre la violencia",
+        "author": "Georges Sorel",
+        "category": "teoria",
+        "filename": "Georges Sorel - Reflexiones sobre la violencia (1978).pdf",
+        "pubYear": 1978
+      },
+      {
+        "title": "ABC Sindicalista",
+        "author": "Georges Yvetot",
+        "category": "teoria",
+        "filename": "Georges Yvetot - ABC Sindicalista (1908).pdf",
+        "pubYear": 1908
+      },
+      {
+        "title": "Muller, Alfredo - El Vivir bien. Una critica cultural del capitalismo",
+        "author": "Gomez",
+        "category": "teoria",
+        "filename": "Gomez - Muller, Alfredo - El Vivir bien. Una critica cultural del capitalismo.pdf"
+      },
+      {
+        "title": "Muller, Alfredo - Subtetividad y justicia social. Reflexiones a partir de Levinas",
+        "author": "Gomez",
+        "category": "teoria",
+        "filename": "Gomez - Muller, Alfredo - Subtetividad y justicia social. Reflexiones a partir de Levinas.pdf"
+      },
+      {
+        "title": "Polémica entre iek y Graeber en torno a la resistencia y el trabajo de Simon Critchley",
+        "author": "Graeber",
+        "category": "teoria",
+        "filename": "Graeber - Polémica entre iek y Graeber en torno a la resistencia y el trabajo de Simon Critchley.pdf"
+      },
+      {
+        "title": "Manifiesto contra el trabajo",
+        "author": "Grupo Krisis",
+        "category": "teoria",
+        "filename": "Grupo Krisis - Manifiesto contra el trabajo.pdf"
+      },
+      {
+        "title": "Anarquismo y feminismo",
+        "author": "Grupo Moiras",
+        "category": "teoria",
+        "filename": "Grupo Moiras - Anarquismo y feminismo.pdf"
+      },
+      {
+        "title": "Anarquismo-Socialismo",
+        "author": "Gustav Landauer",
+        "category": "teoria",
+        "filename": "Gustav Landauer - Anarquismo-Socialismo.pdf"
+      },
+      {
+        "title": "Incitacin al socialismo. La revolución",
+        "author": "Gustav Landauer",
+        "category": "teoria",
+        "filename": "Gustav Landauer - Incitacin al socialismo. La revolución.pdf"
+      },
+      {
+        "title": "La revolución",
+        "author": "Gustav Landauer",
+        "category": "teoria",
+        "filename": "Gustav Landauer - La revolución.pdf"
+      },
+      {
+        "title": "Inmediatismo",
+        "author": "Hakim Bey",
+        "category": "teoria",
+        "filename": "Hakim Bey - Inmediatismo.pdf"
+      },
+      {
+        "title": "Millennium",
+        "author": "Hakim Bey",
+        "category": "teoria",
+        "filename": "Hakim Bey - Millennium.pdf"
+      },
+      {
+        "title": "Religin anarquista",
+        "author": "Hakim Bey",
+        "category": "teoria",
+        "filename": "Hakim Bey - Religin anarquista.pdf"
+      },
+      {
+        "title": "Zona temporalmente autnoma",
+        "author": "Hakim Bey",
+        "category": "teoria",
+        "filename": "Hakim Bey - Zona temporalmente autnoma.pdf"
+      },
+      {
+        "title": "La Grecia libertaria",
+        "author": "Han Ryner",
+        "category": "teoria",
+        "filename": "Han Ryner - La Grecia libertaria (1956).pdf",
+        "pubYear": 1956
+      },
+      {
+        "title": "La sabiduria riente",
+        "author": "Han Ryner",
+        "category": "teoria",
+        "filename": "Han Ryner - La sabiduria riente.pdf"
+      },
+      {
+        "title": "Aprendiendo a obedecer. Critica del sistema de Enseñanza",
+        "author": "Hector C García y Alfredo Olmeda",
+        "category": "teoria",
+        "filename": "Hector C García y Alfredo Olmeda - Aprendiendo a obedecer. Critica del sistema de Enseñanza (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "Antropomania (En defensa de lo humano)",
+        "author": "Heleno Sana",
+        "category": "teoria",
+        "filename": "Heleno Sana - Antropomania (En defensa de lo humano) (2006).pdf",
+        "pubYear": 2006
+      },
+      {
+        "title": "Cultura proletaria y cultura burguesa",
+        "author": "Heleno Sana",
+        "category": "teoria",
+        "filename": "Heleno Sana - Cultura proletaria y cultura burguesa.pdf"
+      },
+      {
+        "title": "Cultura y capitalismo",
+        "author": "Heleno Sana",
+        "category": "teoria",
+        "filename": "Heleno Sana - Cultura y capitalismo.pdf"
+      },
+      {
+        "title": "El ejercito",
+        "author": "Heleno Sana",
+        "category": "teoria",
+        "filename": "Heleno Sana - El ejercito (1974).pdf",
+        "pubYear": 1974
+      },
+      {
+        "title": "La autogestion a traves de la historia",
+        "author": "Heleno Sana",
+        "category": "teoria",
+        "filename": "Heleno Sana - La autogestion a traves de la historia.pdf"
+      },
+      {
+        "title": "La democracia capitalista",
+        "author": "Heleno Sana",
+        "category": "teoria",
+        "filename": "Heleno Sana - La democracia capitalista.pdf"
+      },
+      {
+        "title": "La utopia revolucionaria",
+        "author": "Heleno Sana",
+        "category": "teoria",
+        "filename": "Heleno Sana - La utopia revolucionaria.pdf"
+      },
+      {
+        "title": "Por un mundo mas justo y mas humano. El sentido de la militancia obrera, hoy",
+        "author": "Heleno Sana",
+        "category": "teoria",
+        "filename": "Heleno Sana - Por un mundo mas justo y mas humano. El sentido de la militancia obrera, hoy (2018).pdf",
+        "pubYear": 2018
+      },
+      {
+        "title": "Caminar",
+        "author": "Henry David Thoreau",
+        "category": "teoria",
+        "filename": "Henry David Thoreau - Caminar.pdf"
+      },
+      {
+        "title": "Del deber de la desobediencia civil",
+        "author": "Henry David Thoreau",
+        "category": "teoria",
+        "filename": "Henry David Thoreau - Del deber de la desobediencia civil.pdf"
+      },
+      {
+        "title": "Escritos sobre la vida civilizada",
+        "author": "Henry David Thoreau",
+        "category": "teoria",
+        "filename": "Henry David Thoreau - Escritos sobre la vida civilizada.pdf"
+      },
+      {
+        "title": "La vida sin fundamentos",
+        "author": "Henry David Thoreau",
+        "category": "teoria",
+        "filename": "Henry David Thoreau - La vida sin fundamentos.pdf"
+      },
+      {
+        "title": "Pasear",
+        "author": "Henry David Thoreau",
+        "category": "teoria",
+        "filename": "Henry David Thoreau - Pasear.pdf"
+      },
+      {
+        "title": "Pequena antologia",
+        "author": "Henry David Thoreau",
+        "category": "teoria",
+        "filename": "Henry David Thoreau - Pequena antologia.pdf"
+      },
+      {
+        "title": "Walden",
+        "author": "Henry David Thoreau",
+        "category": "teoria",
+        "filename": "Henry David Thoreau - Walden.pdf"
+      },
+      {
+        "title": "Desobediencia civil y no-violencia",
+        "author": "Henry David Thoreau et al.",
+        "category": "teoria",
+        "filename": "Henry David Thoreau et al. - Desobediencia civil y no-violencia.pdf"
+      },
+      {
+        "title": "Al diablo con la cultura",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - Al diablo con la cultura (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Anarquía y orden (Ensayos sobre política) (1954)",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - Anarquía y orden (Ensayos sobre política) (1954) (1959).pdf",
+        "pubYear": 1959
+      },
+      {
+        "title": "Arte y alienacin",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - Arte y alienacin (1976).pdf",
+        "pubYear": 1976
+      },
+      {
+        "title": "Arte y sociedad",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - Arte y sociedad (1977).pdf",
+        "pubYear": 1977
+      },
+      {
+        "title": "Educacin por el Arte",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - Educacin por el Arte (1959).pdf",
+        "pubYear": 1959
+      },
+      {
+        "title": "El significado del arte",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - El significado del arte.pdf"
+      },
+      {
+        "title": "Imagen e idea. La funcin del arte en el desarrollo de la conciencia humana",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - Imagen e idea. La funcin del arte en el desarrollo de la conciencia humana (1975).pdf",
+        "pubYear": 1975
+      },
+      {
+        "title": "La redencin del robot",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - La redencin del robot.pdf"
+      },
+      {
+        "title": "La renuncia a la palabra",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - La renuncia a la palabra.pdf"
+      },
+      {
+        "title": "Notas de marxismo",
+        "author": "Herbert Read",
+        "category": "teoria",
+        "filename": "Herbert Read - Notas de marxismo.pdf"
+      },
+      {
+        "title": "Discurso al recibir el premio Amis du Monde Diplomatique 2003 en Paris",
+        "author": "Howard Zinn",
+        "category": "teoria",
+        "filename": "Howard Zinn - Discurso al recibir el premio Amis du Monde Diplomatique 2003 en Paris.pdf"
+      },
+      {
+        "title": "La utilizacción de la Historia y la Guerra contra el Terrorismo",
+        "author": "Howard Zinn",
+        "category": "teoria",
+        "filename": "Howard Zinn - La utilizacción de la Historia y la Guerra contra el Terrorismo.pdf"
+      },
+      {
+        "title": "Por que tener esperanzas en tiempos dificiles",
+        "author": "Howard Zinn",
+        "category": "teoria",
+        "filename": "Howard Zinn - Por que tener esperanzas en tiempos dificiles.pdf"
+      },
+      {
+        "title": "Sobre la guerra (La paz como imperativo moral)",
+        "author": "Howard Zinn",
+        "category": "teoria",
+        "filename": "Howard Zinn - Sobre la guerra (La paz como imperativo moral).pdf"
+      },
+      {
+        "title": "Documentos de la IFA",
+        "author": "IFA Internacional de Federaciones Anarquistas",
+        "category": "teoria",
+        "filename": "IFA Internacional de Federaciones Anarquistas - Documentos de la IFA (2001).pdf",
+        "pubYear": 2001
+      },
+      {
+        "title": "El comunismo libertario",
+        "author": "Isaac Puente",
+        "category": "teoria",
+        "filename": "Isaac Puente - El comunismo libertario.pdf"
+      },
+      {
+        "title": "Al diablo con las buenas intenciones",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - Al diablo con las buenas intenciones.pdf"
+      },
+      {
+        "title": "Antologia",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - Antologia.pdf"
+      },
+      {
+        "title": "El género vernaculo",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - El género vernaculo.pdf"
+      },
+      {
+        "title": "El mensaje de la choza de Gandhi y otros textos",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - El mensaje de la choza de Gandhi y otros textos.pdf"
+      },
+      {
+        "title": "En América latina, para que sirve la escuela",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - En América latina, para que sirve la escuela.pdf"
+      },
+      {
+        "title": "En el vinedo del texto. Etologia de la lectura. Un comentario al Didascalicon de Hugo de San Víctor",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - En el vinedo del texto. Etologia de la lectura. Un comentario al Didascalicon de Hugo de San Víctor.pdf"
+      },
+      {
+        "title": "Energia y equidad. Desempleo creador",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - Energia y equidad. Desempleo creador.pdf"
+      },
+      {
+        "title": "La convivencialidad",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - La convivencialidad.pdf"
+      },
+      {
+        "title": "La era de los sistemas (Conversacción con David Cayley)",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - La era de los sistemas (Conversacción con David Cayley).pdf"
+      },
+      {
+        "title": "La sociedad desescolarizada",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - La sociedad desescolarizada.pdf"
+      },
+      {
+        "title": "Nemesis medica (La expropiacción de la salud)",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - Nemesis medica (La expropiacción de la salud).pdf"
+      },
+      {
+        "title": "Obras Reunidas (Vol. I)",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - Obras Reunidas (Vol. I).pdf"
+      },
+      {
+        "title": "Obras Reunidas (Vol. II)",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - Obras Reunidas (Vol. II).pdf"
+      },
+      {
+        "title": "Potencia de los pobres",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - Potencia de los pobres.pdf"
+      },
+      {
+        "title": "Profesiones inhabilitantes",
+        "author": "Ivan Illich",
+        "category": "teoria",
+        "filename": "Ivan Illich - Profesiones inhabilitantes.pdf"
+      },
+      {
+        "title": "Un mundo sin escuelas",
+        "author": "Ivan Illich et al.",
+        "category": "teoria",
+        "filename": "Ivan Illich et al. - Un mundo sin escuelas.pdf"
+      },
+      {
+        "title": "El legado pedagógico del siglo XX para la escuela del siglo XXI",
+        "author": "J Trilla (Coord.)",
+        "category": "teoria",
+        "filename": "J Trilla (Coord.) - El legado pedagógico del siglo XX para la escuela del siglo XXI (2007).pdf",
+        "pubYear": 2007
+      },
+      {
+        "title": "La edad de la técnica",
+        "author": "Jacques Ellul",
+        "category": "teoria",
+        "filename": "Jacques Ellul - La edad de la técnica (2003).pdf",
+        "pubYear": 2003
+      },
+      {
+        "title": "La ideología del trabajo",
+        "author": "Jacques Ellul",
+        "category": "teoria",
+        "filename": "Jacques Ellul - La ideología del trabajo.pdf"
+      },
+      {
+        "title": "Elogio del anarquismo",
+        "author": "James C Scott",
+        "category": "teoria",
+        "filename": "James C Scott - Elogio del anarquismo (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Explotacción normal, resistencia normal",
+        "author": "James C Scott",
+        "category": "teoria",
+        "filename": "James C Scott - Explotacción normal, resistencia normal (2014).pdf",
+        "pubYear": 2014
+      },
+      {
+        "title": "Los dominados y el arte de la resistencia",
+        "author": "James C Scott",
+        "category": "teoria",
+        "filename": "James C Scott - Los dominados y el arte de la resistencia (2004).pdf",
+        "pubYear": 2004
+      },
+      {
+        "title": "Autogestin, autonomía e interdependencia",
+        "author": "Javier Encina et al. (coords.)",
+        "category": "teoria",
+        "filename": "Javier Encina et al. (coords.) - Autogestin, autonomía e interdependencia (2017).pdf",
+        "pubYear": 2017
+      },
+      {
+        "title": "Autogestion cotidiana de la salud",
+        "author": "Javier Encina et al. (coords.)",
+        "category": "teoria",
+        "filename": "Javier Encina et al. (coords.) - Autogestion cotidiana de la salud (2018).pdf",
+        "pubYear": 2018
+      },
+      {
+        "title": "Desempoderamiento, educacin y complejidad",
+        "author": "Javier Encina et al. (coords.)",
+        "category": "teoria",
+        "filename": "Javier Encina et al. (coords.) - Desempoderamiento, educacin y complejidad (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "Educacin sin propiedad",
+        "author": "Javier Encina et al. (coords.)",
+        "category": "teoria",
+        "filename": "Javier Encina et al. (coords.) - Educacin sin propiedad (2018).pdf",
+        "pubYear": 2018
+      },
+      {
+        "title": "Sin poder. Construyendo colectivamente la autogestin de la vida cotidiana",
+        "author": "Javier Encina et al. (coords.)",
+        "category": "teoria",
+        "filename": "Javier Encina et al. (coords.) - Sin poder. Construyendo colectivamente la autogestin de la vida cotidiana (2017).pdf",
+        "pubYear": 2017
+      },
+      {
+        "title": "La historia social en el diván del psicoanalista",
+        "author": "Javier Paniagua Fuentes",
+        "category": "teoria",
+        "filename": "Javier Paniagua Fuentes - La historia social en el diván del psicoanalista.pdf"
+      },
+      {
+        "title": "La Socieda Futura (Tomo I)",
+        "author": "Jean Grave",
+        "category": "teoria",
+        "filename": "Jean Grave - La Socieda Futura (Tomo I).pdf"
+      },
+      {
+        "title": "La Socieda Futura (Tomo II)",
+        "author": "Jean Grave",
+        "category": "teoria",
+        "filename": "Jean Grave - La Socieda Futura (Tomo II).pdf"
+      },
+      {
+        "title": "La sociedad al día siguiente de la revolución",
+        "author": "Jean Grave",
+        "category": "teoria",
+        "filename": "Jean Grave - La sociedad al día siguiente de la revolución (1887).pdf",
+        "pubYear": 1887
+      },
+      {
+        "title": "La sociedad del porvenir",
+        "author": "Jean Grave",
+        "category": "teoria",
+        "filename": "Jean Grave - La sociedad del porvenir.pdf"
+      },
+      {
+        "title": "Marie - Esbozo de una moral sin sancin ni obligacin",
+        "author": "Jean Guyau",
+        "category": "teoria",
+        "filename": "Jean Guyau - Marie - Esbozo de una moral sin sancin ni obligacin.pdf"
+      },
+      {
+        "title": "Mi concepcin del individualismo",
+        "author": "Jean Marestan",
+        "category": "teoria",
+        "filename": "Jean Marestan - Mi concepcin del individualismo.pdf"
+      },
+      {
+        "title": "Crítica de la religin y del Estado",
+        "author": "Jean Meslier",
+        "category": "teoria",
+        "filename": "Jean Meslier - Crítica de la religin y del Estado.pdf"
+      },
+      {
+        "title": "La razn natural o Las ideas naturales opuestas a las sobrenaturales",
+        "author": "Jean Meslier",
+        "category": "teoria",
+        "filename": "Jean Meslier - La razn natural o Las ideas naturales opuestas a las sobrenaturales.pdf"
+      },
+      {
+        "title": "La religin natural (Mi testamento)",
+        "author": "Jean Meslier",
+        "category": "teoria",
+        "filename": "Jean Meslier - La religin natural (Mi testamento).pdf"
+      },
+      {
+        "title": "Las claves de la acción politica Noviolenta en contextos de conflicto armado",
+        "author": "Jesús Castanar Perez",
+        "category": "teoria",
+        "filename": "Jesús Castanar Perez - Las claves de la acción politica Noviolenta en contextos de conflicto armado (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "Teoria e historia de la revolución noviolenta",
+        "author": "Jesús Castanar Perez",
+        "category": "teoria",
+        "filename": "Jesús Castanar Perez - Teoria e historia de la revolución noviolenta (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "La cuestion escolar. críticas y alternativas",
+        "author": "Jesús Palacios",
+        "category": "teoria",
+        "filename": "Jesús Palacios - La cuestion escolar. críticas y alternativas (1984).pdf",
+        "pubYear": 1984
+      },
+      {
+        "title": "El jardin de las peculiaridades",
+        "author": "Jesús Sepúlveda",
+        "category": "teoria",
+        "filename": "Jesús Sepúlveda - El jardin de las peculiaridades.pdf"
+      },
+      {
+        "title": "Capital y trabajo",
+        "author": "Johann Most",
+        "category": "teoria",
+        "filename": "Johann Most - Capital y trabajo.pdf"
+      },
+      {
+        "title": "El monstruo social",
+        "author": "Johann Most",
+        "category": "teoria",
+        "filename": "Johann Most - El monstruo social.pdf"
+      },
+      {
+        "title": "La accin como propaganda",
+        "author": "Johann Most",
+        "category": "teoria",
+        "filename": "Johann Most - La accin como propaganda.pdf"
+      },
+      {
+        "title": "La bestia de la propiedad",
+        "author": "Johann Most",
+        "category": "teoria",
+        "filename": "Johann Most - La bestia de la propiedad.pdf"
+      },
+      {
+        "title": "La peste religiosa",
+        "author": "Johann Most",
+        "category": "teoria",
+        "filename": "Johann Most - La peste religiosa (1915).pdf",
+        "pubYear": 1915
+      },
+      {
+        "title": "La peste, la bestia y el monstruo",
+        "author": "Johann Most",
+        "category": "teoria",
+        "filename": "Johann Most - La peste, la bestia y el monstruo (2014).pdf",
+        "pubYear": 2014
+      },
+      {
+        "title": "Proclama de Pittsburg",
+        "author": "Johann Most",
+        "category": "teoria",
+        "filename": "Johann Most - Proclama de Pittsburg.pdf"
+      },
+      {
+        "title": "Contra la civilizacción. Compilado de textos",
+        "author": "John Zerzan",
+        "category": "teoria",
+        "filename": "John Zerzan - Contra la civilizacción. Compilado de textos.pdf"
+      },
+      {
+        "title": "Esas cosas que hacemos",
+        "author": "John Zerzan",
+        "category": "teoria",
+        "filename": "John Zerzan - Esas cosas que hacemos.pdf"
+      },
+      {
+        "title": "Futuro primitivo y otros ensayos",
+        "author": "John Zerzan",
+        "category": "teoria",
+        "filename": "John Zerzan - Futuro primitivo y otros ensayos (2001).pdf",
+        "pubYear": 2001
+      },
+      {
+        "title": "La catastrofe del posmodernismo",
+        "author": "John Zerzan",
+        "category": "teoria",
+        "filename": "John Zerzan - La catastrofe del posmodernismo.pdf"
+      },
+      {
+        "title": "La psicologia de las masas del sufrimiento",
+        "author": "John Zerzan",
+        "category": "teoria",
+        "filename": "John Zerzan - La psicologia de las masas del sufrimiento.pdf"
+      },
+      {
+        "title": "Malestar en el tiempo",
+        "author": "John Zerzan",
+        "category": "teoria",
+        "filename": "John Zerzan - Malestar en el tiempo.pdf"
+      },
+      {
+        "title": "Henry David Thoreau. Ética como unidad de teoría y praxis (Parte I)",
+        "author": "Jordi Maiso Blanco",
+        "category": "teoria",
+        "filename": "Jordi Maiso Blanco - Henry David Thoreau. Ética como unidad de teoría y praxis (Parte I).pdf"
+      },
+      {
+        "title": "Henry David Thoreau. Ética como unidad de teoría y praxis (Parte II)",
+        "author": "Jordi Maiso Blanco",
+        "category": "teoria",
+        "filename": "Jordi Maiso Blanco - Henry David Thoreau. Ética como unidad de teoría y praxis (Parte II).pdf"
+      },
+      {
+        "title": "Que es el anarquismo",
+        "author": "Jorge Veraclis",
+        "category": "teoria",
+        "filename": "Jorge Veraclis - Que es el anarquismo.pdf"
+      },
+      {
+        "title": "Educacción para la igualdad",
+        "author": "Josefa Martin Luengo",
+        "category": "teoria",
+        "filename": "Josefa Martin Luengo - Educacción para la igualdad.pdf"
+      },
+      {
+        "title": "La escuela de la anarquía",
+        "author": "Josefa Martin Luengo",
+        "category": "teoria",
+        "filename": "Josefa Martin Luengo - La escuela de la anarquía (1993).pdf",
+        "pubYear": 1993
+      },
+      {
+        "title": "Memoria de prácticas de Enseñanza",
+        "author": "Josefa Martin Luengo",
+        "category": "teoria",
+        "filename": "Josefa Martin Luengo - Memoria de prácticas de Enseñanza.pdf"
+      },
+      {
+        "title": "La sociologia criminal",
+        "author": "José (Azorin) Martinez Ruiz",
+        "category": "teoria",
+        "filename": "José (Azorin) Martinez Ruiz - La sociologia criminal (1899).pdf",
+        "pubYear": 1899
+      },
+      {
+        "title": "Sobre la distancia",
+        "author": "José A Miranda",
+        "category": "teoria",
+        "filename": "José A Miranda - Sobre la distancia (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "La anarquía explicada a los ninos",
+        "author": "José Antonio Emmanuel",
+        "category": "teoria",
+        "filename": "José Antonio Emmanuel - La anarquía explicada a los ninos.pdf"
+      },
+      {
+        "title": "La crisis del socialismo",
+        "author": "José García Pradas",
+        "category": "teoria",
+        "filename": "José García Pradas - La crisis del socialismo.pdf"
+      },
+      {
+        "title": "La revolución y el Estado",
+        "author": "José García Pradas",
+        "category": "teoria",
+        "filename": "José García Pradas - La revolución y el Estado.pdf"
+      },
+      {
+        "title": "Criminologia",
+        "author": "José Ingenieros",
+        "category": "teoria",
+        "filename": "José Ingenieros - Criminologia (1913).pdf",
+        "pubYear": 1913
+      },
+      {
+        "title": "El hombre mediocre",
+        "author": "José Ingenieros",
+        "category": "teoria",
+        "filename": "José Ingenieros - El hombre mediocre.pdf"
+      },
+      {
+        "title": "Hacia una moral sin dogmas",
+        "author": "José Ingenieros",
+        "category": "teoria",
+        "filename": "José Ingenieros - Hacia una moral sin dogmas (1917).pdf",
+        "pubYear": 1917
+      },
+      {
+        "title": "La simulacción en la lucha por la vida",
+        "author": "José Ingenieros",
+        "category": "teoria",
+        "filename": "José Ingenieros - La simulacción en la lucha por la vida (1920).pdf",
+        "pubYear": 1920
+      },
+      {
+        "title": "Las fuerzas morales",
+        "author": "José Ingenieros",
+        "category": "teoria",
+        "filename": "José Ingenieros - Las fuerzas morales (2010).pdf",
+        "pubYear": 2010
+      },
+      {
+        "title": "Por la union Latino Americana",
+        "author": "José Ingenieros",
+        "category": "teoria",
+        "filename": "José Ingenieros - Por la union Latino Americana (1922).pdf",
+        "pubYear": 1922
+      },
+      {
+        "title": "Contratos temporales y precariedad",
+        "author": "José Luis Carretero Miramar",
+        "category": "teoria",
+        "filename": "José Luis Carretero Miramar - Contratos temporales y precariedad (2007).pdf",
+        "pubYear": 2007
+      },
+      {
+        "title": "El bienestar malherido",
+        "author": "José Luis Carretero Miramar",
+        "category": "teoria",
+        "filename": "José Luis Carretero Miramar - El bienestar malherido (2008).pdf",
+        "pubYear": 2008
+      },
+      {
+        "title": "El trabajo de la crisis",
+        "author": "José Luis Carretero Miramar",
+        "category": "teoria",
+        "filename": "José Luis Carretero Miramar - El trabajo de la crisis (2012).pdf",
+        "pubYear": 2012
+      },
+      {
+        "title": "Entender la descentralizacción productiva",
+        "author": "José Luis Carretero Miramar",
+        "category": "teoria",
+        "filename": "José Luis Carretero Miramar - Entender la descentralizacción productiva (2010).pdf",
+        "pubYear": 2010
+      },
+      {
+        "title": "La autogestion viva",
+        "author": "José Luis Carretero Miramar",
+        "category": "teoria",
+        "filename": "José Luis Carretero Miramar - La autogestion viva (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "La imaprable crisis del derecho del trabajo",
+        "author": "José Luis Carretero Miramar",
+        "category": "teoria",
+        "filename": "José Luis Carretero Miramar - La imaprable crisis del derecho del trabajo.pdf"
+      },
+      {
+        "title": "Palabra de abogado",
+        "author": "José Luis Carretero Miramar",
+        "category": "teoria",
+        "filename": "José Luis Carretero Miramar - Palabra de abogado (2012).pdf",
+        "pubYear": 2012
+      },
+      {
+        "title": "15-M. Valoracción y critica",
+        "author": "José Luis García Rua",
+        "category": "teoria",
+        "filename": "José Luis García Rua - 15-M. Valoracción y critica.pdf"
+      },
+      {
+        "title": "Articulos en El Pais",
+        "author": "José Luis García Rua",
+        "category": "teoria",
+        "filename": "José Luis García Rua - Articulos en El Pais.pdf"
+      },
+      {
+        "title": "Las ideas socialistas en Feuerbach",
+        "author": "José Luis García Rua",
+        "category": "teoria",
+        "filename": "José Luis García Rua - Las ideas socialistas en Feuerbach.pdf"
+      },
+      {
+        "title": "Politica y pedagogía",
+        "author": "José Luis García Rua",
+        "category": "teoria",
+        "filename": "José Luis García Rua - Politica y pedagogía.pdf"
+      },
+      {
+        "title": "evolución y vaiven en el pensamiento de Karl Marx",
+        "author": "José Luis García Rua",
+        "category": "teoria",
+        "filename": "José Luis García Rua - evolución y vaiven en el pensamiento de Karl Marx.pdf"
+      },
+      {
+        "title": "Ni Dios ni pasta",
+        "author": "José Luis Gutiérrez Molina y Agustín García Calvo",
+        "category": "teoria",
+        "filename": "José Luis Gutiérrez Molina y Agustín García Calvo - Ni Dios ni pasta.pdf"
+      },
+      {
+        "title": "El ateísmo contra el pensamiento religioso. La desacralizacción como libertad de indagacción",
+        "author": "José Maria Fernández Paniagua",
+        "category": "teoria",
+        "filename": "José Maria Fernández Paniagua - El ateísmo contra el pensamiento religioso. La desacralizacción como libertad de indagacción (2012).pdf",
+        "pubYear": 2012
+      },
+      {
+        "title": "La enajenacción en la sociedad capitalista. Una aproximacción a las tesis de Erich Fromm",
+        "author": "José Maria Fernández Paniagua",
+        "category": "teoria",
+        "filename": "José Maria Fernández Paniagua - La enajenacción en la sociedad capitalista. Una aproximacción a las tesis de Erich Fromm (2009).pdf",
+        "pubYear": 2009
+      },
+      {
+        "title": "Leyendo de nuevo a Camus",
+        "author": "José Maria Fernández Paniagua",
+        "category": "teoria",
+        "filename": "José Maria Fernández Paniagua - Leyendo de nuevo a Camus.pdf"
+      },
+      {
+        "title": "Diccionario del anarquismo",
+        "author": "José Peirats",
+        "category": "teoria",
+        "filename": "José Peirats - Diccionario del anarquismo.pdf"
+      },
+      {
+        "title": "El sindicalismo",
+        "author": "José Prat",
+        "category": "teoria",
+        "filename": "José Prat - El sindicalismo (1974).pdf",
+        "pubYear": 1974
+      },
+      {
+        "title": "Herejias",
+        "author": "José Prat",
+        "category": "teoria",
+        "filename": "José Prat - Herejias.pdf"
+      },
+      {
+        "title": "La Burguesía y el Proletariado",
+        "author": "José Prat",
+        "category": "teoria",
+        "filename": "José Prat - La Burguesía y el Proletariado.pdf"
+      },
+      {
+        "title": "Crisis de las democracias",
+        "author": "Juan Lazarte",
+        "category": "teoria",
+        "filename": "Juan Lazarte - Crisis de las democracias (1935).pdf",
+        "pubYear": 1935
+      },
+      {
+        "title": "La buroracia. Sentido y significado Cátedra Lisando de la Torre",
+        "author": "Juan Lazarte",
+        "category": "teoria",
+        "filename": "Juan Lazarte - La buroracia. Sentido y significado Cátedra Lisando de la Torre (1960).pdf",
+        "pubYear": 1960
+      },
+      {
+        "title": "La reforma universitaria. Líneas y trayectorias",
+        "author": "Juan Lazarte",
+        "category": "teoria",
+        "filename": "Juan Lazarte - La reforma universitaria. Líneas y trayectorias (1935).pdf",
+        "pubYear": 1935
+      },
+      {
+        "title": "Carta de Richard Peet a Piotr Kropotkin",
+        "author": "Kropotkin",
+        "category": "teoria",
+        "filename": "Kropotkin - Carta de Richard Peet a Piotr Kropotkin.pdf"
+      },
+      {
+        "title": "Kropotkin contra la eugenesia",
+        "author": "Kropotkin",
+        "category": "teoria",
+        "filename": "Kropotkin - Kropotkin contra la eugenesia.pdf"
+      },
+      {
+        "title": "cristianismo y anarquismo",
+        "author": "Leon Tolstoi",
+        "category": "teoria",
+        "filename": "Leon Tolstoi - cristianismo y anarquismo.pdf"
+      },
+      {
+        "title": "Grupo de lectura en torno a la locura, la enfermedad y la muerte- 2º encuentro",
+        "author": "Leonor Silvestri",
+        "category": "teoria",
+        "filename": "Leonor Silvestri - Grupo de lectura en torno a la locura, la enfermedad y la muerte- 2º encuentro.pdf"
+      },
+      {
+        "title": "La guerra en curso",
+        "author": "Leonor Silvestri",
+        "category": "teoria",
+        "filename": "Leonor Silvestri - La guerra en curso (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "Calendario de la sabiduria",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - Calendario de la sabiduria.pdf"
+      },
+      {
+        "title": "Cual es mi fe. La Iglesia y el Estado",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - Cual es mi fe. La Iglesia y el Estado.pdf"
+      },
+      {
+        "title": "El poder",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - El poder.pdf"
+      },
+      {
+        "title": "El reino de dios esta en ustedes",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - El reino de dios esta en ustedes.pdf"
+      },
+      {
+        "title": "La esclavitud de nuestro tiempo",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - La esclavitud de nuestro tiempo.pdf"
+      },
+      {
+        "title": "La hipocresia",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - La hipocresia.pdf"
+      },
+      {
+        "title": "La insumissión y otros textos",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - La insumissión y otros textos (1993).pdf",
+        "pubYear": 1993
+      },
+      {
+        "title": "Patriotismo y gobierno",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - Patriotismo y gobierno.pdf"
+      },
+      {
+        "title": "Que es el dinero",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - Que es el dinero.pdf"
+      },
+      {
+        "title": "Sobre el suicidio",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - Sobre el suicidio.pdf"
+      },
+      {
+        "title": "Yasnaia Poliana",
+        "author": "Lev Nikolaievich Tolstoi",
+        "category": "teoria",
+        "filename": "Lev Nikolaievich Tolstoi - Yasnaia Poliana.pdf"
+      },
+      {
+        "title": "El mito de la máquina 1 - Técnica y evolucin humana",
+        "author": "Lewis Mumford",
+        "category": "teoria",
+        "filename": "Lewis Mumford - El mito de la máquina 1 - Técnica y evolucin humana.pdf"
+      },
+      {
+        "title": "El mito de la máquina 2 - El pentágono del poder",
+        "author": "Lewis Mumford",
+        "category": "teoria",
+        "filename": "Lewis Mumford - El mito de la máquina 2 - El pentágono del poder.pdf"
+      },
+      {
+        "title": "La Megamáquina",
+        "author": "Lewis Mumford",
+        "category": "teoria",
+        "filename": "Lewis Mumford - La Megamáquina.pdf"
+      },
+      {
+        "title": "La utopía, la ciudad y la máquina",
+        "author": "Lewis Mumford",
+        "category": "teoria",
+        "filename": "Lewis Mumford - La utopía, la ciudad y la máquina.pdf"
+      },
+      {
+        "title": "Mas que palabras",
+        "author": "Liberación Animal",
+        "category": "teoria",
+        "filename": "Liberación Animal - Mas que palabras.pdf"
+      },
+      {
+        "title": "Cartas y textos",
+        "author": "Librado Rivera",
+        "category": "acratas",
+        "filename": "Librado Rivera - Cartas y textos.pdf"
+      },
+      {
+        "title": "Viva Tierra y Libertad",
+        "author": "Librado Rivera",
+        "category": "teoria",
+        "filename": "Librado Rivera - Viva Tierra y Libertad.pdf"
+      },
+      {
+        "title": "El mundo nuevo",
+        "author": "Louise Michel",
+        "category": "teoria",
+        "filename": "Louise Michel - El mundo nuevo.pdf"
+      },
+      {
+        "title": "Carácter ético del anarquismo",
+        "author": "Luce Fabbri",
+        "category": "teoria",
+        "filename": "Luce Fabbri - Carácter ético del anarquismo.pdf"
+      },
+      {
+        "title": "El arte y la vanguardia. La verdadera y la falsa juventud",
+        "author": "Lucia Sánchez Saornil",
+        "category": "teoria",
+        "filename": "Lucia Sánchez Saornil - El arte y la vanguardia. La verdadera y la falsa juventud.pdf"
+      },
+      {
+        "title": "La cuestion femenina en nuestros medios",
+        "author": "Lucia Sánchez Saornil",
+        "category": "teoria",
+        "filename": "Lucia Sánchez Saornil - La cuestion femenina en nuestros medios (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "La exacta medida de lo humano",
+        "author": "Lucia Sánchez Saornil",
+        "category": "teoria",
+        "filename": "Lucia Sánchez Saornil - La exacta medida de lo humano (2021).pdf",
+        "pubYear": 2021
+      },
+      {
+        "title": "Dictadura y revolución",
+        "author": "Luigi Fabbri",
+        "category": "teoria",
+        "filename": "Luigi Fabbri - Dictadura y revolución (1967).pdf",
+        "pubYear": 1967
+      },
+      {
+        "title": "El ideal humano",
+        "author": "Luigi Fabbri",
+        "category": "teoria",
+        "filename": "Luigi Fabbri - El ideal humano (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Revolución no es dictadura (La gestin directa de las bases en el socialismo)",
+        "author": "Luigi Fabbri",
+        "category": "teoria",
+        "filename": "Luigi Fabbri - Revolución no es dictadura (La gestin directa de las bases en el socialismo) (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "El matrimonio esclavo y el matrimonio libre. El deseo esclavo y el deseo libre",
+        "author": "Luisa Capetillo Peron",
+        "category": "teoria",
+        "filename": "Luisa Capetillo Peron - El matrimonio esclavo y el matrimonio libre. El deseo esclavo y el deseo libre.pdf"
+      },
+      {
+        "title": "Mi opinion sobre las libertades, derechos y deberes de la mujer",
+        "author": "Luisa Capetillo Peron",
+        "category": "teoria",
+        "filename": "Luisa Capetillo Peron - Mi opinion sobre las libertades, derechos y deberes de la mujer (1911).pdf",
+        "pubYear": 1911
+      },
+      {
+        "title": "El feminismo",
+        "author": "M Costa Iscar",
+        "category": "teoria",
+        "filename": "M Costa Iscar - El feminismo (1914).pdf",
+        "pubYear": 1914
+      },
+      {
+        "title": "Foucault para Encapuchadas",
+        "author": "Manada de Lobxs",
+        "category": "teoria",
+        "filename": "Manada de Lobxs - Foucault para Encapuchadas.pdf"
+      },
+      {
+        "title": "Qué es el sindicato nico",
+        "author": "Manuel Buenacasa",
+        "category": "teoria",
+        "filename": "Manuel Buenacasa - Qué es el sindicato nico.pdf"
+      },
+      {
+        "title": "Organizacción obrera",
+        "author": "Manuel C Levano",
+        "category": "teoria",
+        "filename": "Manuel C Levano - Organizacción obrera (1910).pdf",
+        "pubYear": 1910
+      },
+      {
+        "title": "Malthusianismo y neo-Malthusianismo",
+        "author": "Manuel Devaldes",
+        "category": "teoria",
+        "filename": "Manuel Devaldes - Malthusianismo y neo-Malthusianismo.pdf"
+      },
+      {
+        "title": "La anarquía",
+        "author": "Manuel Gonzalez Prada",
+        "category": "teoria",
+        "filename": "Manuel Gonzalez Prada - La anarquía.pdf"
+      },
+      {
+        "title": "Pensamiento y librepensamiento",
+        "author": "Manuel Gonzalez Prada",
+        "category": "teoria",
+        "filename": "Manuel Gonzalez Prada - Pensamiento y librepensamiento (2004).pdf",
+        "pubYear": 2004
+      },
+      {
+        "title": "El socialismo y la libertad",
+        "author": "Manuel Rojas",
+        "category": "teoria",
+        "filename": "Manuel Rojas - El socialismo y la libertad.pdf"
+      },
+      {
+        "title": "Condiciones para la revolución en América",
+        "author": "Manuel Villar",
+        "category": "teoria",
+        "filename": "Manuel Villar - Condiciones para la revolución en América (1932).pdf",
+        "pubYear": 1932
+      },
+      {
+        "title": "Contra el fetichismo obrero",
+        "author": "Manuel de la Tierra",
+        "category": "teoria",
+        "filename": "Manuel de la Tierra - Contra el fetichismo obrero.pdf"
+      },
+      {
+        "title": "Veganismo y leyendas Mikmaq",
+        "author": "Margaret Robinson",
+        "category": "teoria",
+        "filename": "Margaret Robinson - Veganismo y leyendas Mikmaq.pdf"
+      },
+      {
+        "title": "Viaje a través de utopía",
+        "author": "Marie Louise Berneri",
+        "category": "teoria",
+        "filename": "Marie Louise Berneri - Viaje a través de utopía.pdf"
+      },
+      {
+        "title": "Caminos de utopía",
+        "author": "Martin Buber",
+        "category": "teoria",
+        "filename": "Martin Buber - Caminos de utopía (1955).pdf",
+        "pubYear": 1955
+      },
+      {
+        "title": "Diversidad, multiculturalismos e identidades. Perspectivas de género",
+        "author": "Mary Nash",
+        "category": "teoria",
+        "filename": "Mary Nash - Diversidad, multiculturalismos e identidades. Perspectivas de género.pdf"
+      },
+      {
+        "title": "El desorden de la libertad",
+        "author": "Massimo Passamani",
+        "category": "teoria",
+        "filename": "Massimo Passamani - El desorden de la libertad.pdf"
+      },
+      {
+        "title": "La Cárcel y su Mundo",
+        "author": "Massimo Passamani",
+        "category": "teoria",
+        "filename": "Massimo Passamani - La Cárcel y su Mundo.pdf"
+      },
+      {
+        "title": "La Fábula de Yelensky",
+        "author": "Matthew Hart",
+        "category": "teoria",
+        "filename": "Matthew Hart - La Fábula de Yelensky.pdf"
+      },
+      {
+        "title": "Un debate imaginario entre Carlos Marx y Miguel Bakunin",
+        "author": "Maurice Cranston",
+        "category": "teoria",
+        "filename": "Maurice Cranston - Un debate imaginario entre Carlos Marx y Miguel Bakunin.pdf"
+      },
+      {
+        "title": "La violencia social-fascista",
+        "author": "Mauro Bajatierra Morán",
+        "category": "teoria",
+        "filename": "Mauro Bajatierra Morán - La violencia social-fascista.pdf"
+      },
+      {
+        "title": "El derecho a vivir",
+        "author": "Max Baginski",
+        "category": "teoria",
+        "filename": "Max Baginski - El derecho a vivir.pdf"
+      },
+      {
+        "title": "Comunismo o individualismo",
+        "author": "Max Nettlau",
+        "category": "teoria",
+        "filename": "Max Nettlau - Comunismo o individualismo.pdf"
+      },
+      {
+        "title": "Sobre la centralizacin",
+        "author": "Max Nettlau",
+        "category": "teoria",
+        "filename": "Max Nettlau - Sobre la centralizacin.pdf"
+      },
+      {
+        "title": "El unico y su propiedad (Vol. I)",
+        "author": "Max Stirner",
+        "category": "teoria",
+        "filename": "Max Stirner - El unico y su propiedad (Vol. I) (1905).pdf",
+        "pubYear": 1905
+      },
+      {
+        "title": "El unico y su propiedad (Vol. II)",
+        "author": "Max Stirner",
+        "category": "teoria",
+        "filename": "Max Stirner - El unico y su propiedad (Vol. II) (1905).pdf",
+        "pubYear": 1905
+      },
+      {
+        "title": "Escritos menores",
+        "author": "Max Stirner",
+        "category": "teoria",
+        "filename": "Max Stirner - Escritos menores (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Varios textos",
+        "author": "Max Stirner",
+        "category": "teoria",
+        "filename": "Max Stirner - Varios textos.pdf"
+      },
+      {
+        "title": "Individualismo e individualismo",
+        "author": "Maximo Dubinsky",
+        "category": "teoria",
+        "filename": "Maximo Dubinsky - Individualismo e individualismo.pdf"
+      },
+      {
+        "title": "Esquemas",
+        "author": "Mercedes Comaposada",
+        "category": "teoria",
+        "filename": "Mercedes Comaposada - Esquemas.pdf"
+      },
+      {
+        "title": "Educacción libertaria y comunalidad",
+        "author": "Miguel Ángel Elorza Morales",
+        "category": "teoria",
+        "filename": "Miguel Ángel Elorza Morales - Educacción libertaria y comunalidad (2014).pdf",
+        "pubYear": 2014
+      },
+      {
+        "title": "Adonde ir y que hacer",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - Adonde ir y que hacer.pdf"
+      },
+      {
+        "title": "Antiteologismo",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - Antiteologismo.pdf"
+      },
+      {
+        "title": "El catecismo nacional (1866)",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - El catecismo nacional (1866) (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "El poder corrompe a los mejores.",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - El poder corrompe a los mejores..pdf"
+      },
+      {
+        "title": "Escrito contra Marx",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - Escrito contra Marx.pdf"
+      },
+      {
+        "title": "Escritos de filosofia politica IV ( Tomo II)",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - Escritos de filosofia politica IV ( Tomo II).pdf"
+      },
+      {
+        "title": "Ideario",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - Ideario.pdf"
+      },
+      {
+        "title": "La Asociacción Roja",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - La Asociacción Roja (1870).pdf",
+        "pubYear": 1870
+      },
+      {
+        "title": "La autonomia en la asociacción",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - La autonomia en la asociacción.pdf"
+      },
+      {
+        "title": "La mujer, el matrimonio y la familia",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - La mujer, el matrimonio y la familia.pdf"
+      },
+      {
+        "title": "La organizacción de la Internacional (1869).lt",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - La organizacción de la Internacional (1869).lt.pdf"
+      },
+      {
+        "title": "La politica del Consejo",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - La politica del Consejo (1869).pdf",
+        "pubYear": 1869
+      },
+      {
+        "title": "Obras (Vol. II)",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - Obras (Vol. II) (1938).pdf",
+        "pubYear": 1938
+      },
+      {
+        "title": "Patria y nacionalidad",
+        "author": "Mijail Bakunin",
+        "category": "teoria",
+        "filename": "Mijail Bakunin - Patria y nacionalidad.pdf"
+      },
+      {
+        "title": "El desierto que viene",
+        "author": "Mike Davis",
+        "category": "teoria",
+        "filename": "Mike Davis - El desierto que viene (2017).pdf",
+        "pubYear": 2017
+      },
+      {
+        "title": "Cmo organizar una Agrupacin Mujeres Libres",
+        "author": "Mujeres Libres 1936-1939",
+        "category": "teoria",
+        "filename": "Mujeres Libres 1936-1939 - Cmo organizar una Agrupacin Mujeres Libres.pdf"
+      },
+      {
+        "title": "Autogestin y nueva tecnología",
+        "author": "Murray Bookchin",
+        "category": "teoria",
+        "filename": "Murray Bookchin - Autogestin y nueva tecnología.pdf"
+      },
+      {
+        "title": "El Naturalismo Filosfico",
+        "author": "Murray Bookchin",
+        "category": "teoria",
+        "filename": "Murray Bookchin - El Naturalismo Filosfico.pdf"
+      },
+      {
+        "title": "Hacia una sociedad ecolgica",
+        "author": "Murray Bookchin",
+        "category": "teoria",
+        "filename": "Murray Bookchin - Hacia una sociedad ecolgica.pdf"
+      },
+      {
+        "title": "Historia, civilizacin y progreso",
+        "author": "Murray Bookchin",
+        "category": "teoria",
+        "filename": "Murray Bookchin - Historia, civilizacin y progreso.pdf"
+      },
+      {
+        "title": "Qué es la ecología social",
+        "author": "Murray Bookchin",
+        "category": "teoria",
+        "filename": "Murray Bookchin - Qué es la ecología social.pdf"
+      },
+      {
+        "title": "áEscucha, marxista",
+        "author": "Murray Bookchin",
+        "category": "teoria",
+        "filename": "Murray Bookchin - áEscucha, marxista.pdf"
+      },
+      {
+        "title": "Menú libertario. Tres platos fuertes contemporáneos de la relación anarquismo-gastronomía",
+        "author": "Nelson Méndez",
+        "category": "teoria",
+        "filename": "Nelson Méndez - Menú libertario. Tres platos fuertes contemporáneos de la relación anarquismo-gastronomía (2019).pdf",
+        "pubYear": 2019
+      },
+      {
+        "title": "El obrero del campo",
+        "author": "Neno Vasco",
+        "category": "teoria",
+        "filename": "Neno Vasco - El obrero del campo (1945).pdf",
+        "pubYear": 1945
+      },
+      {
+        "title": "A todos los judios del mundo",
+        "author": "Nestor Majno",
+        "category": "teoria",
+        "filename": "Nestor Majno - A todos los judios del mundo.pdf"
+      },
+      {
+        "title": "La lucha contra el Estado",
+        "author": "Nestor Majno",
+        "category": "teoria",
+        "filename": "Nestor Majno - La lucha contra el Estado.pdf"
+      },
+      {
+        "title": "Sobre la plataforma",
+        "author": "Nestor Majno",
+        "category": "teoria",
+        "filename": "Nestor Majno - Sobre la plataforma.pdf"
+      },
+      {
+        "title": "República y anarquía",
+        "author": "Nicolo Converti",
+        "category": "teoria",
+        "filename": "Nicolo Converti - República y anarquía.pdf"
+      },
+      {
+        "title": "Actos de agresin",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Actos de agresin (2000).pdf",
+        "pubYear": 2000
+      },
+      {
+        "title": "Aniversarios de la nohistoria",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Aniversarios de la nohistoria.pdf"
+      },
+      {
+        "title": "Antes habia dictadores, ahora hay tiranos privados",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Antes habia dictadores, ahora hay tiranos privados.pdf"
+      },
+      {
+        "title": "Apuntes sobre anarquismo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Apuntes sobre anarquismo.pdf"
+      },
+      {
+        "title": "Apuntes sobre el anarquismo, el marxismo y esperanzas sobre el futuro",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Apuntes sobre el anarquismo, el marxismo y esperanzas sobre el futuro.pdf"
+      },
+      {
+        "title": "Armas silenciosas para guerras tranquilas",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Armas silenciosas para guerras tranquilas.pdf"
+      },
+      {
+        "title": "Artículos y entrevistas",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Artículos y entrevistas.pdf"
+      },
+      {
+        "title": "Capitalismo y anarquía",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Capitalismo y anarquía.pdf"
+      },
+      {
+        "title": "Cmo mantener a raya a la plebe",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Cmo mantener a raya a la plebe (2001).pdf",
+        "pubYear": 2001
+      },
+      {
+        "title": "Conocimiento y libertad",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Conocimiento y libertad (1977).pdf",
+        "pubYear": 1977
+      },
+      {
+        "title": "Consentimiento sin consentimiento, la uniformacin de la opinin pblica",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Consentimiento sin consentimiento, la uniformacin de la opinin pblica.pdf"
+      },
+      {
+        "title": "Construcciones mentales y realidad social",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Construcciones mentales y realidad social (1989).pdf",
+        "pubYear": 1989
+      },
+      {
+        "title": "Conversaciones libertarias",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Conversaciones libertarias.pdf"
+      },
+      {
+        "title": "Crisis global econmica",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Crisis global econmica.pdf"
+      },
+      {
+        "title": "Dando una leccin a Nicaragua",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Dando una leccin a Nicaragua.pdf"
+      },
+      {
+        "title": "Democracia y mercados en el nuevo orden mundial",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Democracia y mercados en el nuevo orden mundial.pdf"
+      },
+      {
+        "title": "Ecos del enfrentamiento en los Balcanes",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Ecos del enfrentamiento en los Balcanes.pdf"
+      },
+      {
+        "title": "El 11 de septiembre y sus consecuencias",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El 11 de septiembre y sus consecuencias (2002).pdf",
+        "pubYear": 2002
+      },
+      {
+        "title": "El Imperialismo salvaje de los EEUU",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El Imperialismo salvaje de los EEUU.pdf"
+      },
+      {
+        "title": "El arma decisiva",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El arma decisiva.pdf"
+      },
+      {
+        "title": "El capitalismo y la democracia, en ltimo extremo, son incompatibles",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El capitalismo y la democracia, en ltimo extremo, son incompatibles.pdf"
+      },
+      {
+        "title": "El conflicto entre Palestina e Israel",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El conflicto entre Palestina e Israel.pdf"
+      },
+      {
+        "title": "El control de los medios de comunicacin",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El control de los medios de comunicacin.pdf"
+      },
+      {
+        "title": "El control de nuestras vidas",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El control de nuestras vidas (2000).pdf",
+        "pubYear": 2000
+      },
+      {
+        "title": "El gobierno en el futuro",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El gobierno en el futuro (2005).pdf",
+        "pubYear": 2005
+      },
+      {
+        "title": "El nuevo humanismo militar. Lecciones de Kosovo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - El nuevo humanismo militar. Lecciones de Kosovo (2002).pdf",
+        "pubYear": 2002
+      },
+      {
+        "title": "Estados Unidos y los derechos humanos",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Estados Unidos y los derechos humanos.pdf"
+      },
+      {
+        "title": "Fabricando el consenso. El control de los medios masivos de comunicacin",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Fabricando el consenso. El control de los medios masivos de comunicacin.pdf"
+      },
+      {
+        "title": "Hegemonía o supervivencia",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Hegemonía o supervivencia.pdf"
+      },
+      {
+        "title": "Ilusiones necesarias (Control del pensamiento en las sociedades democráticas)",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Ilusiones necesarias (Control del pensamiento en las sociedades democráticas) (2007).pdf",
+        "pubYear": 2007
+      },
+      {
+        "title": "Juzguemos a EEUU por sus hechos y no por sus palabras",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Juzguemos a EEUU por sus hechos y no por sus palabras.pdf"
+      },
+      {
+        "title": "La Cultura del Miedo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La Cultura del Miedo (1995).pdf",
+        "pubYear": 1995
+      },
+      {
+        "title": "La URSS vs Socialismo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La URSS vs Socialismo.pdf"
+      },
+      {
+        "title": "La actualidad del anarquismo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La actualidad del anarquismo.pdf"
+      },
+      {
+        "title": "La controversia del darwinismo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La controversia del darwinismo.pdf"
+      },
+      {
+        "title": "La democracia en las sociedades industriales",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La democracia en las sociedades industriales.pdf"
+      },
+      {
+        "title": "La guerra contra (algunas de) las drogas",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La guerra contra (algunas de) las drogas (1992).pdf",
+        "pubYear": 1992
+      },
+      {
+        "title": "La guerra en Afganistán",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La guerra en Afganistán.pdf"
+      },
+      {
+        "title": "La intifada de Al-Aqsa",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La intifada de Al-Aqsa.pdf"
+      },
+      {
+        "title": "La nueva guerra contra el terror",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La nueva guerra contra el terror (2001).pdf",
+        "pubYear": 2001
+      },
+      {
+        "title": "La propaganda y la opinin pblica",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La propaganda y la opinin pblica (2002).pdf",
+        "pubYear": 2002
+      },
+      {
+        "title": "La responsabilidad de los intelectuales",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La responsabilidad de los intelectuales (1967).pdf",
+        "pubYear": 1967
+      },
+      {
+        "title": "La soberanía y el orden mundial",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - La soberanía y el orden mundial (1999).pdf",
+        "pubYear": 1999
+      },
+      {
+        "title": "Las diez estrategias de manipulacin mediática",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Las diez estrategias de manipulacin mediática.pdf"
+      },
+      {
+        "title": "Las intenciones del Tío Sam",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Las intenciones del Tío Sam.pdf"
+      },
+      {
+        "title": "Lenguaje y libertad",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Lenguaje y libertad.pdf"
+      },
+      {
+        "title": "Los estados fallidos",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Los estados fallidos.pdf"
+      },
+      {
+        "title": "Los intelectuales y el estado",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Los intelectuales y el estado (1979).pdf",
+        "pubYear": 1979
+      },
+      {
+        "title": "Lucha de clases",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Lucha de clases (2003).pdf",
+        "pubYear": 2003
+      },
+      {
+        "title": "Mantener la chusma a raya",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Mantener la chusma a raya (1995).pdf",
+        "pubYear": 1995
+      },
+      {
+        "title": "Moralidad distorsionada",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Moralidad distorsionada.pdf"
+      },
+      {
+        "title": "Notas sobre anarquismo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Notas sobre anarquismo.pdf"
+      },
+      {
+        "title": "Objetividad y cultura liberal",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Objetividad y cultura liberal.pdf"
+      },
+      {
+        "title": "Pasin por los mercados libres",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Pasin por los mercados libres (1997).pdf",
+        "pubYear": 1997
+      },
+      {
+        "title": "Piratas y emperadores. Terrorismo internacional en el mundo de hoy",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Piratas y emperadores. Terrorismo internacional en el mundo de hoy (2003).pdf",
+        "pubYear": 2003
+      },
+      {
+        "title": "Quién domina el mundo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Quién domina el mundo.pdf"
+      },
+      {
+        "title": "Respuestas a ocho preguntas sobre el anarquismo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Respuestas a ocho preguntas sobre el anarquismo.pdf"
+      },
+      {
+        "title": "Rollback, el retorno del capitalismo depredador",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Rollback, el retorno del capitalismo depredador.pdf"
+      },
+      {
+        "title": "Sobre el anarquismo",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Sobre el anarquismo.pdf"
+      },
+      {
+        "title": "Sobre el movimiento contra la guerra",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Sobre el movimiento contra la guerra.pdf"
+      },
+      {
+        "title": "Sobre el poder y la ideología",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Sobre el poder y la ideología (1989).pdf",
+        "pubYear": 1989
+      },
+      {
+        "title": "Sobre la manipulacin",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Sobre la manipulacin.pdf"
+      },
+      {
+        "title": "Sobre la sociedad anarquista",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Sobre la sociedad anarquista (1977).pdf",
+        "pubYear": 1977
+      },
+      {
+        "title": "Sobre las explosiones",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Sobre las explosiones.pdf"
+      },
+      {
+        "title": "Sobre mantenerse informado y la defensa propia intelectual",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Sobre mantenerse informado y la defensa propia intelectual.pdf"
+      },
+      {
+        "title": "Una nueva generacción dicta las reglas",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Una nueva generacción dicta las reglas (2000).pdf",
+        "pubYear": 2000
+      },
+      {
+        "title": "Yo me opongo a los intelectuales",
+        "author": "Noam Chomsky",
+        "category": "teoria",
+        "filename": "Noam Chomsky - Yo me opongo a los intelectuales.pdf"
+      },
+      {
+        "title": "El nuevo orden mundial o la conquista interminable",
+        "author": "Noam Chomsky et al.",
+        "category": "teoria",
+        "filename": "Noam Chomsky et al. - El nuevo orden mundial o la conquista interminable (1991).pdf",
+        "pubYear": 1991
+      },
+      {
+        "title": "Los límites de la globalizacin",
+        "author": "Noam Chomsky et al.",
+        "category": "teoria",
+        "filename": "Noam Chomsky et al. - Los límites de la globalizacin (2002).pdf",
+        "pubYear": 2002
+      },
+      {
+        "title": "Los guardianes de la libertad",
+        "author": "Noam Chomsky y Edward S Herman",
+        "category": "teoria",
+        "filename": "Noam Chomsky y Edward S Herman - Los guardianes de la libertad.pdf"
+      },
+      {
+        "title": "La aldea global",
+        "author": "Noam Chomsky y Heinz Dieterich",
+        "category": "teoria",
+        "filename": "Noam Chomsky y Heinz Dieterich - La aldea global (2004).pdf",
+        "pubYear": 2004
+      },
+      {
+        "title": "Cmo nos venden la moto",
+        "author": "Noam Chomsky y Ignacio Ramonet",
+        "category": "teoria",
+        "filename": "Noam Chomsky y Ignacio Ramonet - Cmo nos venden la moto (2002).pdf",
+        "pubYear": 2002
+      },
+      {
+        "title": "La guerra nuclear y la catástrofe ambiental",
+        "author": "Noam Chomsky y Laray Polk",
+        "category": "teoria",
+        "filename": "Noam Chomsky y Laray Polk - La guerra nuclear y la catástrofe ambiental.pdf"
+      },
+      {
+        "title": "Debate La Naturaleza humana Justicia Vs Poder",
+        "author": "Noam Chomsky y M Foucault",
+        "category": "teoria",
+        "filename": "Noam Chomsky y M Foucault - Debate La Naturaleza humana Justicia Vs Poder (1971).pdf",
+        "pubYear": 1971
+      },
+      {
+        "title": "La guerra",
+        "author": "Octave Mirbeau",
+        "category": "teoria",
+        "filename": "Octave Mirbeau - La guerra.pdf"
+      },
+      {
+        "title": "Las Ciencias Naturales en la Escuela Moderna V - Edades de la tierra",
+        "author": "Odon de Buen",
+        "category": "teoria",
+        "filename": "Odon de Buen - Las Ciencias Naturales en la Escuela Moderna V - Edades de la tierra (1908).pdf",
+        "pubYear": 1908
+      },
+      {
+        "title": "Manual de Okupacción",
+        "author": "Oficina de Okupacción de Madrid",
+        "category": "teoria",
+        "filename": "Oficina de Okupacción de Madrid - Manual de Okupacción.pdf"
+      },
+      {
+        "title": "El alma del hombre bajo el socialismo",
+        "author": "Oscar Wilde",
+        "category": "teoria",
+        "filename": "Oscar Wilde - El alma del hombre bajo el socialismo.pdf"
+      },
+      {
+        "title": "La importancia de discutirlo todo",
+        "author": "Oscar Wilde",
+        "category": "teoria",
+        "filename": "Oscar Wilde - La importancia de discutirlo todo.pdf"
+      },
+      {
+        "title": "Javal et al. - Elementos de Aritmetica. Volumen de principiantes",
+        "author": "Paraf",
+        "category": "teoria",
+        "filename": "Paraf - Javal et al. - Elementos de Aritmetica. Volumen de principiantes (1905).pdf",
+        "pubYear": 1905
+      },
+      {
+        "title": "Javal y Bloch, Albert - La sustancia universal",
+        "author": "Paraf",
+        "category": "teoria",
+        "filename": "Paraf - Javal y Bloch, Albert - La sustancia universal (1905).pdf",
+        "pubYear": 1905
+      },
+      {
+        "title": "Dialectica, materialismo y cientificismo",
+        "author": "Patrick Rossineri",
+        "category": "teoria",
+        "filename": "Patrick Rossineri - Dialectica, materialismo y cientificismo.pdf"
+      },
+      {
+        "title": "La quimera del Poder Popular. Una forma de integracción al sistema",
+        "author": "Patrick Rossineri",
+        "category": "teoria",
+        "filename": "Patrick Rossineri - La quimera del Poder Popular. Una forma de integracción al sistema (2009).pdf",
+        "pubYear": 2009
+      },
+      {
+        "title": "Limites y espejismos del materialismo histórico",
+        "author": "Patrick Rossineri",
+        "category": "teoria",
+        "filename": "Patrick Rossineri - Limites y espejismos del materialismo histórico.pdf"
+      },
+      {
+        "title": "áLa huelga",
+        "author": "Paul Delesalle",
+        "category": "teoria",
+        "filename": "Paul Delesalle - áLa huelga.pdf"
+      },
+      {
+        "title": "Adis a la razn",
+        "author": "Paul Feyerabend",
+        "category": "teoria",
+        "filename": "Paul Feyerabend - Adis a la razn.pdf"
+      },
+      {
+        "title": "Ciencia y anarquía",
+        "author": "Paul Feyerabend",
+        "category": "teoria",
+        "filename": "Paul Feyerabend - Ciencia y anarquía.pdf"
+      },
+      {
+        "title": "Cmo defender a la sociedad de la ciencia",
+        "author": "Paul Feyerabend",
+        "category": "teoria",
+        "filename": "Paul Feyerabend - Cmo defender a la sociedad de la ciencia.pdf"
+      },
+      {
+        "title": "La ciencia en una sociedad libre",
+        "author": "Paul Feyerabend",
+        "category": "teoria",
+        "filename": "Paul Feyerabend - La ciencia en una sociedad libre.pdf"
+      },
+      {
+        "title": "Tratado contra el método",
+        "author": "Paul Feyerabend",
+        "category": "teoria",
+        "filename": "Paul Feyerabend - Tratado contra el método (1986).pdf",
+        "pubYear": 1986
+      },
+      {
+        "title": "El universo discursivo en el cual se crece",
+        "author": "Paul Goodman",
+        "category": "teoria",
+        "filename": "Paul Goodman - El universo discursivo en el cual se crece.pdf"
+      },
+      {
+        "title": "La des-educacin obligatoria",
+        "author": "Paul Goodman",
+        "category": "teoria",
+        "filename": "Paul Goodman - La des-educacin obligatoria.pdf"
+      },
+      {
+        "title": "La nueva reforma",
+        "author": "Paul Goodman",
+        "category": "teoria",
+        "filename": "Paul Goodman - La nueva reforma.pdf"
+      },
+      {
+        "title": "Valores objetivos",
+        "author": "Paul Goodman",
+        "category": "teoria",
+        "filename": "Paul Goodman - Valores objetivos.pdf"
+      },
+      {
+        "title": "Computadoras y anarquismo",
+        "author": "Paul Rabin",
+        "category": "teoria",
+        "filename": "Paul Rabin - Computadoras y anarquismo.pdf"
+      },
+      {
+        "title": "Degeneracción de la especie humana",
+        "author": "Paul Robin",
+        "category": "teoria",
+        "filename": "Paul Robin - Degeneracción de la especie humana (1909).pdf",
+        "pubYear": 1909
+      },
+      {
+        "title": "La mujer publica",
+        "author": "Paul Robin",
+        "category": "teoria",
+        "filename": "Paul Robin - La mujer publica.pdf"
+      },
+      {
+        "title": "Manifiesto a los partidarios de la educación integral",
+        "author": "Paul Robin",
+        "category": "teoria",
+        "filename": "Paul Robin - Manifiesto a los partidarios de la educación integral.pdf"
+      },
+      {
+        "title": "Reformismo, dictadura, federalismo",
+        "author": "Pedro Esteve",
+        "category": "teoria",
+        "filename": "Pedro Esteve - Reformismo, dictadura, federalismo (1951).pdf",
+        "pubYear": 1951
+      },
+      {
+        "title": "Entrevista a Richard Cleminson",
+        "author": "Pedro García Guirao",
+        "category": "teoria",
+        "filename": "Pedro García Guirao - Entrevista a Richard Cleminson.pdf"
+      },
+      {
+        "title": "Homo soberanus y democracia radical. Una nueva especie humana en la sociedad global",
+        "author": "Pedro García Guirao",
+        "category": "teoria",
+        "filename": "Pedro García Guirao - Homo soberanus y democracia radical. Una nueva especie humana en la sociedad global.pdf"
+      },
+      {
+        "title": "La subjetividad encadenada. Critica de la modernidad graciana",
+        "author": "Pedro García Guirao",
+        "category": "teoria",
+        "filename": "Pedro García Guirao - La subjetividad encadenada. Critica de la modernidad graciana.pdf"
+      },
+      {
+        "title": "Anarquismo. La conexin feminista",
+        "author": "Peggy Kornegger",
+        "category": "teoria",
+        "filename": "Peggy Kornegger - Anarquismo. La conexin feminista.pdf"
+      },
+      {
+        "title": "Anarquismo y extractivismo",
+        "author": "Periodico el Libertario",
+        "category": "teoria",
+        "filename": "Periodico el Libertario - Anarquismo y extractivismo.pdf"
+      },
+      {
+        "title": "Cmo la no-violencia protege al Estado",
+        "author": "Peter Gelderloos",
+        "category": "teoria",
+        "filename": "Peter Gelderloos - Cmo la no-violencia protege al Estado (2010).pdf",
+        "pubYear": 2010
+      },
+      {
+        "title": "El auge de la jerarquía",
+        "author": "Peter Gelderloos",
+        "category": "teoria",
+        "filename": "Peter Gelderloos - El auge de la jerarquía.pdf"
+      },
+      {
+        "title": "Lenguaje elitista",
+        "author": "Peter Gelderloos",
+        "category": "teoria",
+        "filename": "Peter Gelderloos - Lenguaje elitista.pdf"
+      },
+      {
+        "title": "Una solucin anarquista al calentamiento global",
+        "author": "Peter Gelderloos",
+        "category": "teoria",
+        "filename": "Peter Gelderloos - Una solucin anarquista al calentamiento global.pdf"
+      },
+      {
+        "title": "La degradacción de los suelos. Élisée Reclus frente a Karl Marx",
+        "author": "Philippe Pelletier",
+        "category": "teoria",
+        "filename": "Philippe Pelletier - La degradacción de los suelos. Élisée Reclus frente a Karl Marx.pdf"
+      },
+      {
+        "title": "En los origenes de la geografia critica",
+        "author": "Philippe Pelletier y Federico Ferretti",
+        "category": "teoria",
+        "filename": "Philippe Pelletier y Federico Ferretti - En los origenes de la geografia critica.pdf"
+      },
+      {
+        "title": "Joseph Proudhon - Filosofía del progreso",
+        "author": "Pierre",
+        "category": "teoria",
+        "filename": "Pierre - Joseph Proudhon - Filosofía del progreso (1869).pdf",
+        "pubYear": 1869
+      },
+      {
+        "title": "Joseph Proudhon - Filosofía popular",
+        "author": "Pierre",
+        "category": "teoria",
+        "filename": "Pierre - Joseph Proudhon - Filosofía popular (1868).pdf",
+        "pubYear": 1868
+      },
+      {
+        "title": "Los Sindicatos Obreros y la Revolución Social",
+        "author": "Pierre Besnard",
+        "category": "teoria",
+        "filename": "Pierre Besnard - Los Sindicatos Obreros y la Revolución Social (1931).pdf",
+        "pubYear": 1931
+      },
+      {
+        "title": "Arqueología de la violencia. La guerra en las sociedades primitivas",
+        "author": "Pierre Clastres",
+        "category": "teoria",
+        "filename": "Pierre Clastres - Arqueología de la violencia. La guerra en las sociedades primitivas (2004).pdf",
+        "pubYear": 2004
+      },
+      {
+        "title": "El cuento de la antropología marxista",
+        "author": "Pierre Clastres",
+        "category": "teoria",
+        "filename": "Pierre Clastres - El cuento de la antropología marxista.pdf"
+      },
+      {
+        "title": "Investigaciones en antropología política",
+        "author": "Pierre Clastres",
+        "category": "teoria",
+        "filename": "Pierre Clastres - Investigaciones en antropología política (1987).pdf",
+        "pubYear": 1987
+      },
+      {
+        "title": "La sociedad contra el Estado",
+        "author": "Pierre Clastres",
+        "category": "teoria",
+        "filename": "Pierre Clastres - La sociedad contra el Estado (1978).pdf",
+        "pubYear": 1978
+      },
+      {
+        "title": "Libertad, desventura, Innombrable",
+        "author": "Pierre Clastres",
+        "category": "teoria",
+        "filename": "Pierre Clastres - Libertad, desventura, Innombrable (2002).pdf",
+        "pubYear": 2002
+      },
+      {
+        "title": "Los marxistas y su antropología",
+        "author": "Pierre Clastres",
+        "category": "teoria",
+        "filename": "Pierre Clastres - Los marxistas y su antropología (1987).pdf",
+        "pubYear": 1987
+      },
+      {
+        "title": "El primero de mayo",
+        "author": "Pietro Gori",
+        "category": "teoria",
+        "filename": "Pietro Gori - El primero de mayo.pdf"
+      },
+      {
+        "title": "Ensayos y conferencias",
+        "author": "Pietro Gori",
+        "category": "teoria",
+        "filename": "Pietro Gori - Ensayos y conferencias.pdf"
+      },
+      {
+        "title": "Evolucin de la sociología criminalista y otros ensayos",
+        "author": "Pietro Gori",
+        "category": "teoria",
+        "filename": "Pietro Gori - Evolucin de la sociología criminalista y otros ensayos.pdf"
+      },
+      {
+        "title": "Lo que queremos",
+        "author": "Pietro Gori",
+        "category": "teoria",
+        "filename": "Pietro Gori - Lo que queremos.pdf"
+      },
+      {
+        "title": "A los jvenes",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - A los jvenes.pdf"
+      },
+      {
+        "title": "El apoyo mutuo. Un factor de la evolucin",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - El apoyo mutuo. Un factor de la evolucin (1970).pdf",
+        "pubYear": 1970
+      },
+      {
+        "title": "El gobierno representativo",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - El gobierno representativo.pdf"
+      },
+      {
+        "title": "El gobierno revolucionario",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - El gobierno revolucionario.pdf"
+      },
+      {
+        "title": "La accin de las masas y la accin individual",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - La accin de las masas y la accin individual.pdf"
+      },
+      {
+        "title": "La moral anarquista",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - La moral anarquista (1903).pdf",
+        "pubYear": 1903
+      },
+      {
+        "title": "Los tiempos nuevos",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - Los tiempos nuevos.pdf"
+      },
+      {
+        "title": "Origen y evolucin de la moral",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - Origen y evolucin de la moral (1945).pdf",
+        "pubYear": 1945
+      },
+      {
+        "title": "Sobre el orden",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - Sobre el orden.pdf"
+      },
+      {
+        "title": "Somos lo suficientemente buenos",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - Somos lo suficientemente buenos.pdf"
+      },
+      {
+        "title": "Un siglo de espera",
+        "author": "Piotr Kropotkin",
+        "category": "teoria",
+        "filename": "Piotr Kropotkin - Un siglo de espera.pdf"
+      },
+      {
+        "title": "carcelaria",
+        "author": "Preliminares A Toda Lucha Anti",
+        "category": "teoria",
+        "filename": "Preliminares A Toda Lucha Anti - carcelaria.pdf"
+      },
+      {
+        "title": "Mi anarquismo",
+        "author": "Rafael Barrett",
+        "category": "teoria",
+        "filename": "Rafael Barrett - Mi anarquismo.pdf"
+      },
+      {
+        "title": "Moralidades actuales (Tomo I)",
+        "author": "Rafael Barrett",
+        "category": "teoria",
+        "filename": "Rafael Barrett - Moralidades actuales (Tomo I) (1910).pdf",
+        "pubYear": 1910
+      },
+      {
+        "title": "Páginas Escogidas",
+        "author": "Rafael Barrett",
+        "category": "teoria",
+        "filename": "Rafael Barrett - Páginas Escogidas.pdf"
+      },
+      {
+        "title": "Nos seguimos robando el fuego",
+        "author": "Rafael Uzcategui",
+        "category": "teoria",
+        "filename": "Rafael Uzcategui - Nos seguimos robando el fuego.pdf"
+      },
+      {
+        "title": "Preguntas y limites del anarcopunk en América latina",
+        "author": "Rafael Uzcategui",
+        "category": "teoria",
+        "filename": "Rafael Uzcategui - Preguntas y limites del anarcopunk en América latina.pdf"
+      },
+      {
+        "title": "El matrimonio es inmoral",
+        "author": "Rene Chaughi",
+        "category": "teoria",
+        "filename": "Rene Chaughi - El matrimonio es inmoral.pdf"
+      },
+      {
+        "title": "La mujer esclava",
+        "author": "Rene Chaughi",
+        "category": "teoria",
+        "filename": "Rene Chaughi - La mujer esclava.pdf"
+      },
+      {
+        "title": "El expropiador",
+        "author": "Renzo Novatore",
+        "category": "teoria",
+        "filename": "Renzo Novatore - El expropiador.pdf"
+      },
+      {
+        "title": "Tres breves",
+        "author": "Renzo Novatore",
+        "category": "teoria",
+        "filename": "Renzo Novatore - Tres breves.pdf"
+      },
+      {
+        "title": "Antologia",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - Antologia.pdf"
+      },
+      {
+        "title": "Articulos politicos 1910 (Regeneracción)",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - Articulos politicos 1910 (Regeneracción).pdf"
+      },
+      {
+        "title": "Articulos politicos 1911 (Regeneracción)",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - Articulos politicos 1911 (Regeneracción).pdf"
+      },
+      {
+        "title": "Discursos",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - Discursos.pdf"
+      },
+      {
+        "title": "El derecho de rebelión",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - El derecho de rebelión.pdf"
+      },
+      {
+        "title": "En defensa de la revolución",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - En defensa de la revolución.pdf"
+      },
+      {
+        "title": "Escritos escogidos",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - Escritos escogidos.pdf"
+      },
+      {
+        "title": "Literatura, Utopia y revolución (Antologia)",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - Literatura, Utopia y revolución (Antologia).pdf"
+      },
+      {
+        "title": "Los jefes",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - Los jefes.pdf"
+      },
+      {
+        "title": "Tribuna roja",
+        "author": "Ricardo Flores Magón",
+        "category": "teoria",
+        "filename": "Ricardo Flores Magón - Tribuna roja.pdf"
+      },
+      {
+        "title": "Alrededor de una antinomia",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Alrededor de una antinomia.pdf"
+      },
+      {
+        "title": "Centralismo avasallador",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Centralismo avasallador.pdf"
+      },
+      {
+        "title": "Ciencia oficial de criminología",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Ciencia oficial de criminología.pdf"
+      },
+      {
+        "title": "Cmo se afirma un método",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Cmo se afirma un método.pdf"
+      },
+      {
+        "title": "Doctrina y combate",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Doctrina y combate (1922).pdf",
+        "pubYear": 1922
+      },
+      {
+        "title": "Ensayos y conferencias",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Ensayos y conferencias.pdf"
+      },
+      {
+        "title": "Idealismos culpables",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Idealismos culpables.pdf"
+      },
+      {
+        "title": "Ideario",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Ideario (1926).pdf",
+        "pubYear": 1926
+      },
+      {
+        "title": "Inutilidad de las leyes",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Inutilidad de las leyes.pdf"
+      },
+      {
+        "title": "La esencia del poder. Las dictaduras",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - La esencia del poder. Las dictaduras.pdf"
+      },
+      {
+        "title": "La espuma",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - La espuma.pdf"
+      },
+      {
+        "title": "La frmula 606",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - La frmula 606.pdf"
+      },
+      {
+        "title": "La gran mentira",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - La gran mentira.pdf"
+      },
+      {
+        "title": "La ley del nmero",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - La ley del nmero.pdf"
+      },
+      {
+        "title": "La limosna de un día",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - La limosna de un día.pdf"
+      },
+      {
+        "title": "La nueva Utopía",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - La nueva Utopía (1890).pdf",
+        "pubYear": 1890
+      },
+      {
+        "title": "Las viejas rutinas",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Las viejas rutinas.pdf"
+      },
+      {
+        "title": "Libertarios y autoritarios",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Libertarios y autoritarios.pdf"
+      },
+      {
+        "title": "Literaturas bélicas",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Literaturas bélicas.pdf"
+      },
+      {
+        "title": "Los que imperan",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Los que imperan.pdf"
+      },
+      {
+        "title": "Organizacin, agitacin, revolución",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Organizacin, agitacin, revolución (1890).pdf",
+        "pubYear": 1890
+      },
+      {
+        "title": "Plumazos",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Plumazos (1911).pdf",
+        "pubYear": 1911
+      },
+      {
+        "title": "Por la anarquía",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Por la anarquía (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "Por los bárbaros",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Por los bárbaros.pdf"
+      },
+      {
+        "title": "Psicología de la autoridad",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Psicología de la autoridad.pdf"
+      },
+      {
+        "title": "Regimentacin y naturaleza",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Regimentacin y naturaleza.pdf"
+      },
+      {
+        "title": "Resabios autoritarios",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Resabios autoritarios.pdf"
+      },
+      {
+        "title": "Vota, pero escucha",
+        "author": "Ricardo Mella Cea",
+        "category": "teoria",
+        "filename": "Ricardo Mella Cea - Vota, pero escucha.pdf"
+      },
+      {
+        "title": "Cine y anarquismo (La utopía anarquista en imágenes)",
+        "author": "Richard Porton",
+        "category": "teoria",
+        "filename": "Richard Porton - Cine y anarquismo (La utopía anarquista en imágenes) (2001).pdf",
+        "pubYear": 2001
+      },
+      {
+        "title": "La anarquía y los Anarquistas",
+        "author": "Roberto Gonzalez Pacheco",
+        "category": "teoria",
+        "filename": "Roberto Gonzalez Pacheco - La anarquía y los Anarquistas.pdf"
+      },
+      {
+        "title": "Liberacin animal más allá del veganismo",
+        "author": "Roberto Lemes",
+        "category": "teoria",
+        "filename": "Roberto Lemes - Liberacin animal más allá del veganismo (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "V de veganismo",
+        "author": "Roberto X",
+        "category": "teoria",
+        "filename": "Roberto X - V de veganismo (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "Hundir la flota",
+        "author": "Rod Coronado",
+        "category": "teoria",
+        "filename": "Rod Coronado - Hundir la flota.pdf"
+      },
+      {
+        "title": "Carteles I",
+        "author": "Rodolfo Gonzalez Pacheco",
+        "category": "teoria",
+        "filename": "Rodolfo Gonzalez Pacheco - Carteles I.pdf"
+      },
+      {
+        "title": "Carteles II",
+        "author": "Rodolfo Gonzalez Pacheco",
+        "category": "teoria",
+        "filename": "Rodolfo Gonzalez Pacheco - Carteles II.pdf"
+      },
+      {
+        "title": "El dogma de la no-violencia",
+        "author": "Rolando DAlessandro",
+        "category": "teoria",
+        "filename": "Rolando DAlessandro - El dogma de la no-violencia (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "Luchas o protestas",
+        "author": "Rolando DAlessandro",
+        "category": "teoria",
+        "filename": "Rolando DAlessandro - Luchas o protestas (2019).pdf",
+        "pubYear": 2019
+      },
+      {
+        "title": "Lo que el pueblo español necesita de nosotros",
+        "author": "Roque Santamaria",
+        "category": "teoria",
+        "filename": "Roque Santamaria - Lo que el pueblo español necesita de nosotros (1962).pdf",
+        "pubYear": 1962
+      },
+      {
+        "title": "La danza de Mili sobre el hielo",
+        "author": "Rote Zora",
+        "category": "teoria",
+        "filename": "Rote Zora - La danza de Mili sobre el hielo (2016).pdf",
+        "pubYear": 2016
+      },
+      {
+        "title": "Anarquismo y organizacción",
+        "author": "Rudolf Rocker",
+        "category": "teoria",
+        "filename": "Rudolf Rocker - Anarquismo y organizacción (1982).pdf",
+        "pubYear": 1982
+      },
+      {
+        "title": "Artistas y rebeldes (Escritos literarios y sociales)",
+        "author": "Rudolf Rocker",
+        "category": "teoria",
+        "filename": "Rudolf Rocker - Artistas y rebeldes (Escritos literarios y sociales).pdf"
+      },
+      {
+        "title": "Bolchevismo y anarquismo",
+        "author": "Rudolf Rocker",
+        "category": "teoria",
+        "filename": "Rudolf Rocker - Bolchevismo y anarquismo (1959).pdf",
+        "pubYear": 1959
+      },
+      {
+        "title": "El socialismo y el Estado",
+        "author": "Rudolf Rocker",
+        "category": "teoria",
+        "filename": "Rudolf Rocker - El socialismo y el Estado (2014).pdf",
+        "pubYear": 2014
+      },
+      {
+        "title": "Sociedad y clase",
+        "author": "Rudolf Rocker",
+        "category": "teoria",
+        "filename": "Rudolf Rocker - Sociedad y clase.pdf"
+      },
+      {
+        "title": "El Dragn y la Hidra. Un estudio histrico de los métodos de organizacin",
+        "author": "Russell Maroon Shoatz",
+        "category": "teoria",
+        "filename": "Russell Maroon Shoatz - El Dragn y la Hidra. Un estudio histrico de los métodos de organizacin.pdf"
+      },
+      {
+        "title": "Con A mayuscula",
+        "author": "Ruyman Rodriguez",
+        "category": "teoria",
+        "filename": "Ruyman Rodriguez - Con A mayuscula.pdf"
+      },
+      {
+        "title": "Articulos madrilenos de Salvador Segui (ed. Antonio Elorza)",
+        "author": "Salvador Segui",
+        "category": "teoria",
+        "filename": "Salvador Segui - Articulos madrilenos de Salvador Segui (ed. Antonio Elorza).pdf"
+      },
+      {
+        "title": "Discurso en el Ateneo de Madrid",
+        "author": "Salvador Segui",
+        "category": "teoria",
+        "filename": "Salvador Segui - Discurso en el Ateneo de Madrid (1919).pdf",
+        "pubYear": 1919
+      },
+      {
+        "title": "Contestacción a una creyente",
+        "author": "Sebastien Faure",
+        "category": "teoria",
+        "filename": "Sebastien Faure - Contestacción a una creyente (1916).pdf",
+        "pubYear": 1916
+      },
+      {
+        "title": "El nino",
+        "author": "Sebastien Faure",
+        "category": "teoria",
+        "filename": "Sebastien Faure - El nino (1955).pdf",
+        "pubYear": 1955
+      },
+      {
+        "title": "El sindicalismo",
+        "author": "Sebastien Faure",
+        "category": "teoria",
+        "filename": "Sebastien Faure - El sindicalismo.pdf"
+      },
+      {
+        "title": "La anarquía",
+        "author": "Sebastien Faure",
+        "category": "teoria",
+        "filename": "Sebastien Faure - La anarquía.pdf"
+      },
+      {
+        "title": "La podredumbre parlamentaria",
+        "author": "Sebastien Faure",
+        "category": "teoria",
+        "filename": "Sebastien Faure - La podredumbre parlamentaria.pdf"
+      },
+      {
+        "title": "Los crimenes de Dios",
+        "author": "Sebastien Faure",
+        "category": "teoria",
+        "filename": "Sebastien Faure - Los crimenes de Dios (1919).pdf",
+        "pubYear": 1919
+      },
+      {
+        "title": "Tierra y libertad",
+        "author": "Sever",
+        "category": "teoria",
+        "filename": "Sever - Tierra y libertad.pdf"
+      },
+      {
+        "title": "No somos clasistas",
+        "author": "Severino Campos Campos",
+        "category": "teoria",
+        "filename": "Severino Campos Campos - No somos clasistas (1947).pdf",
+        "pubYear": 1947
+      },
+      {
+        "title": "Educacin, devenir y acontecimiento. Más allá de la utopía formativa",
+        "author": "Silvio Gallo",
+        "category": "teoria",
+        "filename": "Silvio Gallo - Educacin, devenir y acontecimiento. Más allá de la utopía formativa.pdf"
+      },
+      {
+        "title": "Huelga de alquileres. Dudas frecuentes",
+        "author": "Sindicato de Inquilinas de Gran Canaria",
+        "category": "teoria",
+        "filename": "Sindicato de Inquilinas de Gran Canaria - Huelga de alquileres. Dudas frecuentes.pdf"
+      },
+      {
+        "title": "Crisis multidimensional y democracia inclusiva",
+        "author": "Takis Fotopoulos",
+        "category": "teoria",
+        "filename": "Takis Fotopoulos - Crisis multidimensional y democracia inclusiva.pdf"
+      },
+      {
+        "title": "Hacia una democracia inclusiva",
+        "author": "Takis Fotopoulos",
+        "category": "teoria",
+        "filename": "Takis Fotopoulos - Hacia una democracia inclusiva.pdf"
+      },
+      {
+        "title": "Qué es la democracia incluyente",
+        "author": "Takis Fotopoulos",
+        "category": "teoria",
+        "filename": "Takis Fotopoulos - Qué es la democracia incluyente.pdf"
+      },
+      {
+        "title": "Química de la cuestin social. Tomo I",
+        "author": "Teobaldo Nieva",
+        "category": "teoria",
+        "filename": "Teobaldo Nieva - Química de la cuestin social. Tomo I (1906).pdf",
+        "pubYear": 1906
+      },
+      {
+        "title": "Química de la cuestin social. Tomo II",
+        "author": "Teobaldo Nieva",
+        "category": "teoria",
+        "filename": "Teobaldo Nieva - Química de la cuestin social. Tomo II (1906).pdf",
+        "pubYear": 1906
+      },
+      {
+        "title": "Antologia. Un huerto para teodoro Antilli",
+        "author": "Teodoro Antilli",
+        "category": "teoria",
+        "filename": "Teodoro Antilli - Antologia. Un huerto para teodoro Antilli.pdf"
+      },
+      {
+        "title": "Comunismo y anarquía",
+        "author": "Teodoro Antilli",
+        "category": "teoria",
+        "filename": "Teodoro Antilli - Comunismo y anarquía.pdf"
+      },
+      {
+        "title": "Patria y militarismo",
+        "author": "Teodoro Antilli",
+        "category": "teoria",
+        "filename": "Teodoro Antilli - Patria y militarismo.pdf"
+      },
+      {
+        "title": "Seamos rebeldes Folletos y otros escritos",
+        "author": "Teodoro Antilli",
+        "category": "teoria",
+        "filename": "Teodoro Antilli - Seamos rebeldes Folletos y otros escritos.pdf"
+      },
+      {
+        "title": "Afirmando",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Afirmando.pdf"
+      },
+      {
+        "title": "Anarquía",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Anarquía.pdf"
+      },
+      {
+        "title": "De Molde",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - De Molde.pdf"
+      },
+      {
+        "title": "Expansiones",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Expansiones.pdf"
+      },
+      {
+        "title": "Inconsecuencia",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Inconsecuencia.pdf"
+      },
+      {
+        "title": "Insistiendo",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Insistiendo.pdf"
+      },
+      {
+        "title": "La igualdad de la mujer",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - La igualdad de la mujer.pdf"
+      },
+      {
+        "title": "La sustancia ideal",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - La sustancia ideal.pdf"
+      },
+      {
+        "title": "Lo oís jvenes",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Lo oís jvenes.pdf"
+      },
+      {
+        "title": "Lo que estorba",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Lo que estorba.pdf"
+      },
+      {
+        "title": "No estoy conforme",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - No estoy conforme.pdf"
+      },
+      {
+        "title": "Pobres y criminales",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Pobres y criminales.pdf"
+      },
+      {
+        "title": "Seleccin de textos feministas",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - Seleccin de textos feministas.pdf"
+      },
+      {
+        "title": "áEl puente",
+        "author": "Teresa Claramunt",
+        "category": "teoria",
+        "filename": "Teresa Claramunt - áEl puente.pdf"
+      },
+      {
+        "title": "Luchando por nosotres mismes. Anarcosindicalismo y lucha de clases",
+        "author": "Textos Anónimos y de Autoría Colectiva",
+        "category": "teoria",
+        "filename": "Textos Anónimos y de Autoría Colectiva - Luchando por nosotres mismes. Anarcosindicalismo y lucha de clases.pdf"
+      },
+      {
+        "title": "Mas alla del tu. El patriarcado en el anarquismo",
+        "author": "Textos Anónimos y de Autoría Colectiva",
+        "category": "teoria",
+        "filename": "Textos Anónimos y de Autoría Colectiva - Mas alla del tu. El patriarcado en el anarquismo.pdf"
+      },
+      {
+        "title": "El truco más ingenioso del sistema",
+        "author": "Theodore Kaczynski",
+        "category": "teoria",
+        "filename": "Theodore Kaczynski - El truco más ingenioso del sistema.pdf"
+      },
+      {
+        "title": "Golpear donde duele",
+        "author": "Theodore Kaczynski",
+        "category": "teoria",
+        "filename": "Theodore Kaczynski - Golpear donde duele.pdf"
+      },
+      {
+        "title": "La sociedad industrial y su futuro",
+        "author": "Theodore Kaczynski",
+        "category": "teoria",
+        "filename": "Theodore Kaczynski - La sociedad industrial y su futuro (2011).pdf",
+        "pubYear": 2011
+      },
+      {
+        "title": "Como hacer",
+        "author": "Tiqqun",
+        "category": "teoria",
+        "filename": "Tiqqun - Como hacer (2011).pdf",
+        "pubYear": 2011
+      },
+      {
+        "title": "Llamamiento",
+        "author": "Tiqqun",
+        "category": "teoria",
+        "filename": "Tiqqun - Llamamiento (2009).pdf",
+        "pubYear": 2009
+      },
+      {
+        "title": "Y bien, la guerra",
+        "author": "Tiqqun",
+        "category": "teoria",
+        "filename": "Tiqqun - Y bien, la guerra.pdf"
+      },
+      {
+        "title": "El obrero moderno",
+        "author": "Tomas Herreros Miguel",
+        "category": "teoria",
+        "filename": "Tomas Herreros Miguel - El obrero moderno (1911).pdf",
+        "pubYear": 1911
+      },
+      {
+        "title": "Adios a la revolución",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Adios a la revolución.pdf"
+      },
+      {
+        "title": "Algunos puntos de referencia para descifrar las relaciones de poder",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Algunos puntos de referencia para descifrar las relaciones de poder.pdf"
+      },
+      {
+        "title": "Aproximaciones a la psicologia social",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Aproximaciones a la psicologia social.pdf"
+      },
+      {
+        "title": "Contra la Dominación",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Contra la Dominación (2005).pdf",
+        "pubYear": 2005
+      },
+      {
+        "title": "Elogio de la imaginacción",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Elogio de la imaginacción.pdf"
+      },
+      {
+        "title": "Factores sociales de la percepcción. Hacia una psicosociologia del significado",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Factores sociales de la percepcción. Hacia una psicosociologia del significado.pdf"
+      },
+      {
+        "title": "Fondear en la objetividad o navegar hacia el placer",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Fondear en la objetividad o navegar hacia el placer.pdf"
+      },
+      {
+        "title": "Foucault o la etica y la practica de la libertad",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Foucault o la etica y la practica de la libertad.pdf"
+      },
+      {
+        "title": "La construccción social del socioconstruccionismo. Retrospectiva y perspectivas",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - La construccción social del socioconstruccionismo. Retrospectiva y perspectivas.pdf"
+      },
+      {
+        "title": "La psicologia social, en busca del paradigma perdido",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - La psicologia social, en busca del paradigma perdido.pdf"
+      },
+      {
+        "title": "Los efectos politicos de la psicologia social",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Los efectos politicos de la psicologia social.pdf"
+      },
+      {
+        "title": "Psicologia social construccionista",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Psicologia social construccionista.pdf"
+      },
+      {
+        "title": "Psicologia y psicosociologia. Dos disciplinas o dos teorias",
+        "author": "Tomas Ibanez",
+        "category": "teoria",
+        "filename": "Tomas Ibanez - Psicologia y psicosociologia. Dos disciplinas o dos teorias.pdf"
+      },
+      {
+        "title": "Conflicto, identificacción y poder en la influencia minoritaria",
+        "author": "Tomas Ibanez et al.",
+        "category": "teoria",
+        "filename": "Tomas Ibanez et al. - Conflicto, identificacción y poder en la influencia minoritaria.pdf"
+      },
+      {
+        "title": "Ciudadano, demasiado ciudadano. Una breve critica a la ideología ciudadanista",
+        "author": "Tutia Ediciones",
+        "category": "teoria",
+        "filename": "Tutia Ediciones - Ciudadano, demasiado ciudadano. Una breve critica a la ideología ciudadanista.pdf"
+      },
+      {
+        "title": "Nuestra unica propuesta es el conflicto",
+        "author": "Tutia Ediciones",
+        "category": "teoria",
+        "filename": "Tutia Ediciones - Nuestra unica propuesta es el conflicto.pdf"
+      },
+      {
+        "title": "Romper con esta realidad. Dos textos sobre la insurrección anarquica",
+        "author": "Tutia Ediciones",
+        "category": "teoria",
+        "filename": "Tutia Ediciones - Romper con esta realidad. Dos textos sobre la insurrección anarquica.pdf"
+      },
+      {
+        "title": "Sobre el futuro de la izquierda",
+        "author": "Ursula K Le Guin",
+        "category": "teoria",
+        "filename": "Ursula K Le Guin - Sobre el futuro de la izquierda.pdf"
+      },
+      {
+        "title": "El Manifiesto SCUM",
+        "author": "Valerie Solanas",
+        "category": "teoria",
+        "filename": "Valerie Solanas - El Manifiesto SCUM.pdf"
+      },
+      {
+        "title": "Arte y anarquismo",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - Arte y anarquismo (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Ciencia y anarquismo",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - Ciencia y anarquismo (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Dios y los anarquistas",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - Dios y los anarquistas (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Ecologismo y anarquismo",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - Ecologismo y anarquismo (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "La politica y los politicos",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - La politica y los politicos (1930).pdf",
+        "pubYear": 1930
+      },
+      {
+        "title": "Tecnologia y Dominación",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - Tecnologia y Dominación (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Territorio y Dominación",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - Territorio y Dominación (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "cárceles y anarquismo",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - cárceles y anarquismo (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "género y anarquismo",
+        "author": "Varios Autores",
+        "category": "teoria",
+        "filename": "Varios Autores - género y anarquismo (2013).pdf",
+        "pubYear": 2013
+      },
+      {
+        "title": "Confesión de Karl Kautsky sobre la originalidad del Manifiesto Comunista",
+        "author": "Varlaam Cherkesov",
+        "category": "teoria",
+        "filename": "Varlaam Cherkesov - Confesión de Karl Kautsky sobre la originalidad del Manifiesto Comunista.pdf"
+      },
+      {
+        "title": "Critica del marxismo",
+        "author": "Varlaam Cherkesov",
+        "category": "teoria",
+        "filename": "Varlaam Cherkesov - Critica del marxismo.pdf"
+      },
+      {
+        "title": "La sintesis anarquista",
+        "author": "Volin",
+        "category": "teoria",
+        "filename": "Volin - La sintesis anarquista.pdf"
+      },
+      {
+        "title": "Accin directa",
+        "author": "Voltairine de Cleyre",
+        "category": "teoria",
+        "filename": "Voltairine de Cleyre - Accin directa (2005).pdf",
+        "pubYear": 2005
+      },
+      {
+        "title": "Esclavitud sexual",
+        "author": "Voltairine de Cleyre",
+        "category": "teoria",
+        "filename": "Voltairine de Cleyre - Esclavitud sexual.pdf"
+      },
+      {
+        "title": "Los tres pilares de la revolución",
+        "author": "Víctor Sanz",
+        "category": "teoria",
+        "filename": "Víctor Sanz - Los tres pilares de la revolución (1945).pdf",
+        "pubYear": 1945
+      },
+      {
+        "title": "WITCH. Comunicados y hechizos",
+        "author": "WITCH 1968-1970",
+        "category": "teoria",
+        "filename": "WITCH 1968-1970 - WITCH. Comunicados y hechizos (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "La abolicción del estado. Perspectivas anarquistas y marxistas",
+        "author": "Wayne Price",
+        "category": "teoria",
+        "filename": "Wayne Price - La abolicción del estado. Perspectivas anarquistas y marxistas (2012).pdf",
+        "pubYear": 2012
+      },
+      {
+        "title": "Organizacin anarquista, no vanguardia leninista",
+        "author": "Wayne Price",
+        "category": "teoria",
+        "filename": "Wayne Price - Organizacin anarquista, no vanguardia leninista.pdf"
+      },
+      {
+        "title": "La etica stirneana",
+        "author": "William Curtis Swabey",
+        "category": "teoria",
+        "filename": "William Curtis Swabey - La etica stirneana.pdf"
+      },
+      {
+        "title": "De la impostura política",
+        "author": "William Godwin",
+        "category": "teoria",
+        "filename": "William Godwin - De la impostura política.pdf"
+      },
+      {
+        "title": "Arte y socialismo",
+        "author": "William Morris",
+        "category": "teoria",
+        "filename": "William Morris - Arte y socialismo.pdf"
+      },
+      {
+        "title": "La sociedad futura",
+        "author": "William Morris",
+        "category": "teoria",
+        "filename": "William Morris - La sociedad futura (1913).pdf",
+        "pubYear": 1913
+      },
+      {
+        "title": "Manifiestos",
+        "author": "William Morris",
+        "category": "teoria",
+        "filename": "William Morris - Manifiestos.pdf"
+      },
+      {
+        "title": "Por el renacimiento del arte",
+        "author": "William Morris",
+        "category": "teoria",
+        "filename": "William Morris - Por el renacimiento del arte.pdf"
+      },
+      {
+        "title": "Trabajo til contra trabajo intil",
+        "author": "William Morris",
+        "category": "teoria",
+        "filename": "William Morris - Trabajo til contra trabajo intil.pdf"
+      },
+      {
+        "title": "La red de dominacin",
+        "author": "Wolfi Landstreicher",
+        "category": "teoria",
+        "filename": "Wolfi Landstreicher - La red de dominacin.pdf"
+      },
+      {
+        "title": "Otra mirada al sistema de salud mental",
+        "author": "XarxaGAM",
+        "category": "teoria",
+        "filename": "XarxaGAM - Otra mirada al sistema de salud mental (2018).pdf",
+        "pubYear": 2018
+      },
+      {
+        "title": "La construccción ideologica del federalismo. Pi i Margall, inspirador del municipio libre",
+        "author": "Xavier Diez I Rodriguez",
+        "category": "teoria",
+        "filename": "Xavier Diez I Rodriguez - La construccción ideologica del federalismo. Pi i Margall, inspirador del municipio libre.pdf"
+      },
+      {
+        "title": "Que la lucha no muera. Ante la adversidad, rebeldia y amistad",
+        "author": "Xose Tarrio",
+        "category": "teoria",
+        "filename": "Xose Tarrio - Que la lucha no muera. Ante la adversidad, rebeldia y amistad (2015).pdf",
+        "pubYear": 2015
+      },
+      {
+        "title": "humanas contra el encierro",
+        "author": "de Fugas y Otras Negaciones No",
+        "category": "teoria",
+        "filename": "de Fugas y Otras Negaciones No - humanas contra el encierro.pdf"
+      },
+      {
+        "title": "Libres y salvajes. La diversidad insurreccional",
+        "author": "la Turba Ediciones",
+        "category": "teoria",
+        "filename": "la Turba Ediciones - Libres y salvajes. La diversidad insurreccional.pdf"
+      },
+      {
+        "title": "Falacias de la democracia",
+        "author": "Ángel J Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J Cappelletti - Falacias de la democracia (2014).pdf",
+        "pubYear": 2014
+      },
+      {
+        "title": "Ciencia jónica y pitagórica",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Ciencia jónica y pitagórica.pdf"
+      },
+      {
+        "title": "Cuatro filósofos de la Alta Edad Media",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Cuatro filósofos de la Alta Edad Media.pdf"
+      },
+      {
+        "title": "Diógenes de Apolonia y la segunda filosofía jónica",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Diógenes de Apolonia y la segunda filosofía jónica.pdf"
+      },
+      {
+        "title": "El agnosticismo de Protágoras",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - El agnosticismo de Protágoras.pdf"
+      },
+      {
+        "title": "El sentido de la filosofia mediEval",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - El sentido de la filosofia mediEval.pdf"
+      },
+      {
+        "title": "Epístolas pseudo-Heraclíteas",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Epístolas pseudo-Heraclíteas.pdf"
+      },
+      {
+        "title": "Fragmentos de Heráclito",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Fragmentos de Heráclito.pdf"
+      },
+      {
+        "title": "Juan Escoto Erígena y sus obras",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Juan Escoto Erígena y sus obras.pdf"
+      },
+      {
+        "title": "La Teoría aristotélica de la visión",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - La Teoría aristotélica de la visión.pdf"
+      },
+      {
+        "title": "La ideología como filosofia primera y la clasificación de las ciencias en Destutt de Tracy",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - La ideología como filosofia primera y la clasificación de las ciencias en Destutt de Tracy.pdf"
+      },
+      {
+        "title": "Las Teorías del sueño en la filosofia antigua",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Las Teorías del sueño en la filosofia antigua.pdf"
+      },
+      {
+        "title": "Los estoicos antiguos",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Los estoicos antiguos (1996).pdf",
+        "pubYear": 1996
+      },
+      {
+        "title": "Lucrecio. La filosofia como liberación",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Lucrecio. La filosofia como liberación (1987).pdf",
+        "pubYear": 1987
+      },
+      {
+        "title": "Mitología y filosofia. Los presocráticos",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Mitología y filosofia. Los presocráticos (1987).pdf",
+        "pubYear": 1987
+      },
+      {
+        "title": "Sentido antidemocrático del Menexeno de Platón",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Sentido antidemocrático del Menexeno de Platón.pdf"
+      },
+      {
+        "title": "Sobre tres diálogos menores de Platón",
+        "author": "Ángel J. Cappelletti",
+        "category": "teoria",
+        "filename": "Ángel J. Cappelletti - Sobre tres diálogos menores de Platón.pdf"
+      },
       {
         "title": "El único y su propiedad",
         "author": "Max Stirner",
@@ -15324,6 +21328,20 @@ export const regionData = {
   "Venezuela": {
     "iso": "ve",
     "books": [
+      {
+        "title": "Corazon de tinta",
+        "author": "Rafael Uzcategui",
+        "category": "historia",
+        "filename": "Rafael Uzcategui - Corazon de tinta (2001).pdf",
+        "pubYear": 2001
+      },
+      {
+        "title": "Venezuela, la revolución como espectaculo",
+        "author": "Rafael Uzcategui",
+        "category": "historia",
+        "filename": "Rafael Uzcategui - Venezuela, la revolución como espectaculo (2010).pdf",
+        "pubYear": 2010
+      },
       {
         "title": "Alucinaciones, artificios, engaos, fábulas y mitos",
         "author": "Miquel Izard",
