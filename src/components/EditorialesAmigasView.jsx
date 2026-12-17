@@ -4,7 +4,7 @@ import { THEME } from '../constants';
 import { EDITORIALES } from '../data/editoriales';
 import { getAllBooks } from '../utils/library';
 
-const PRIORIDAD = ['marea', 'acratas-de-salta', 'gato-negro', 'crimental'];
+const PRIORIDAD = ['acratas-de-salta', 'gato-negro', 'marea', 'crimental'];
 
 const norm = (s) =>
   (s || '')
@@ -18,35 +18,27 @@ const tokens = (s) => new Set(norm(s).split(' ').filter((w) => w.length > 2));
 
 const scoreMatch = (book, sourceFilename) => {
   const bName = norm((book.filename || '').replace(/\.pdf$/i, ''));
-  const bTitle = norm(book.title || '');
   const sName = norm((sourceFilename || '').replace(/\.pdf$/i, ''));
-  if (!sName) return 0;
-  if (bName && bName === sName) return 1;
-  if (bName && sName.length >= 12 && (bName.includes(sName) || sName.includes(bName))) return 0.96;
-  // comparar por titulo extraido del source
-  const parts = sourceFilename.replace(/\.pdf$/i, '').split(/\s+-\s+/);
-  const sTitle = norm(parts[0] || '');
-  const sTitleTokens = tokens(sTitle);
-  if (bTitle && sTitle && sTitleTokens.size >= 3) {
-    if (bTitle === sTitle) return 0.94;
-    const shorter = bTitle.length <= sTitle.length ? bTitle : sTitle;
-    const longer = bTitle.length > sTitle.length ? bTitle : sTitle;
-    if (longer.includes(shorter) && shorter.length >= Math.max(12, longer.length * 0.6)) return 0.9;
-  }
-  // solapamiento de tokens (nombre completo)
-  const a = tokens(bName || bTitle);
+  if (!bName || !sName) return 0;
+  if (bName === sName) return 1;
+  const a = tokens(bName);
   const b = tokens(sName);
   if (a.size < 3 || b.size < 3) return 0;
   let inter = 0;
   for (const t of a) if (b.has(t)) inter++;
   const ratio = inter / Math.min(a.size, b.size);
   const unionRatio = inter / Math.max(a.size, b.size);
-  if (ratio >= 0.85 && unionRatio >= 0.5) return ratio;
+  // mismo texto, distinto formato de nombre (autor-titulo vs titulo-autor)
+  if (ratio >= 0.9 && unionRatio >= 0.8) return ratio;
+  // reordenamiento con subtítulo/autor extra (ej. Kotoku...)
+  if (ratio >= 0.9 && unionRatio >= 0.55 && Math.min(a.size, b.size) >= 4) return ratio;
+  // contención solo para nombres largos y específicos
+  if (sName.length >= 25 && (bName.includes(sName) || sName.includes(bName)) && unionRatio >= 0.5) return 0.96;
   return 0;
 };
 
 const ownerForBook = (book) => {
-  if (!book) return null;
+  if (!book || !book.filename) return null;
   let bestId = null;
   let bestScore = 0;
   for (const id of PRIORIDAD) {
@@ -61,7 +53,7 @@ const ownerForBook = (book) => {
       if (bestScore >= 1) return bestId;
     }
   }
-  return bestScore >= 0.85 ? bestId : null;
+  return bestScore >= 0.9 ? bestId : null;
 };
 
 const matchesEditorial = (book, editorial, ownerCache) => {

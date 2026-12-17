@@ -365,6 +365,125 @@ export const regionData = {
         "author": "Sociales Catalogo de Publicaciones políticas y Culturales Anarquistas (1890",
         "category": "historia",
         "filename": "Sociales Catalogo de Publicaciones políticas y Culturales Anarquistas (1890 - 1945).pdf"
+      },
+      {
+        "title": "Cartografía ácrata salteña II — Principales puntos de la actividad anarquista en Salta (1901-1930)",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Cartografia_acrata_saltena_II_2023.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Cartografía ácrata salteña I — Primeras coordenadas (1920-1930)",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Cartografia_acrata_saltena_I_2016.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "El anarquismo en las alturas: luchas obreras en el ferrocarril transandino Salta-Antofagasta (década de 1920)",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "El_anarquismo_en_las_alturas_ferrocarril_transandino.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Estudio sobre El Coya (1924-1932) — CeDInCI/Américalee",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Estudio_El_Coya_1924-1932_CEDINCI.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Giras de propaganda II — Cronología de las giras anarquistas en Salta (1901-1930)",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Giras_de_propaganda_II_cronologia_1901-1930.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Giras de propaganda I — Ecos de la visita de Pietro Gori a Salta",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Giras_de_propaganda_I_Pietro_Gori.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Rosario de la Frontera — Sociedad de Resistencia de Obreros de las Termas. Cronología de una huelga (1927)",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Huelga_Rosario_de_la_Frontera_1927.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Papeles salteños en el fondo documental Max Nettlau",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Papeles_saltenos_fondo_Max_Nettlau.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Práctica y cultura anarquista en Salta (1900-1913). Germen y evolución de la prensa ácrata",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Practica_y_cultura_anarquista_en_Salta_1900-1913.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Prensa anarquista salteña III — El periódico Despertar (1920-1923) y los «anarco-bolcheviques»",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Prensa_anarquista_saltena_III_Despertar_1920-1923.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Prensa anarquista salteña II — El periódico ¡Verdad! (1920) y la difusión del maximalismo en Salta",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Prensa_anarquista_saltena_II_Verdad_1920.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Prensa anarquista salteña I. Una aproximación a El Coya (1924-1932)",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Prensa_anarquista_saltena_I_El_Coya_1924-1932.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Repercusiones del asesinato de Kurt Wilckens en los círculos ácratas en Salta",
+        "author": "Idea Editorial Salta",
+        "category": "historia",
+        "filename": "Repercusiones_asesinato_Kurt_Wilckens.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Perfil ácrata | José Puertas · Un anarquista salteño en la Revolución Social Española (1936-1939)",
+        "author": "Idea Editorial Salta",
+        "category": "acratas",
+        "filename": "Perfil_Jose_Puertas_1936-1939.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Perfil ácrata — Juan Farfán, una voz del naturismo libertario salteño",
+        "author": "Idea Editorial Salta",
+        "category": "acratas",
+        "filename": "Perfil_Juan_Gregorio_Farfan.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Perfil ácrata — Juan Riera Torres (1896-1974)",
+        "author": "Idea Editorial Salta",
+        "category": "acratas",
+        "filename": "Perfil_Juan_Riera_Torres.pdf",
+        "origen": "Ácratas de Salta"
+      },
+      {
+        "title": "Perfil ácrata — Luis Martínez Fresco (I)",
+        "author": "Idea Editorial Salta",
+        "category": "acratas",
+        "filename": "Perfil_Luis_Martinez_Fresco.pdf",
+        "origen": "Ácratas de Salta"
       }
     ]
   },
