@@ -84,7 +84,38 @@ export const EDITORIALES = [
     url: 'https://marea.antarquia.cl/',
     logo: '/editoriales/marea.png',
     origen: 'MAREA',
-    filenames: [],
+    filenames: [
+    "cocinando-la-revolucion-en-la-ciudad-de-la-paz-ivanna-margarucci.pdf",
+    "contra-el-dios-emperador-stefan-anarkowic.pdf",
+    "el-poblado-fronterizo-de-tijuana-marco-antonio-samaniego-lopez.pdf",
+    "fuga-del-penal-de-punta-carretas.pdf",
+    "historia-de-la-vida-de-un-proletario-bartolomeo-vanzetti.pdf",
+    "juan-gandulfo-varios-autores.pdf",
+    "kotoku-osugi-yamaga-victor-garcia.pdf",
+    "la-conjura-de-los-indomables-rodolfo-montes-de-oca.pdf",
+    "la-makhnovschina-lorena-paz-paredes.pdf",
+    "los-martires-de-tokio-li-pei-kan.pdf",
+    "el-comunismo-libertario-y-el-regimen-de-transicion-i-christian-cornelissen.pdf",
+    "el-comunismo-libertario-y-el-regimen-de-transicion-ii-christian-cornelissen.pdf",
+    "el-debate-sobre-la-organizacion-anarquista-varios-autores.pdf",
+    "el-ideal-anarquista-elisee-reclus.pdf",
+    "el-principio-de-autoridad-mijail-bakunin.pdf",
+    "el-proyecto-revolucionario-alfredo-maria-bonanno.pdf",
+    "la-anarquia-desde-el-punto-de-vista-de-un-cristiano.pdf",
+    "la-biblia-fuente-de-anarquia-jacques-ellul.pdf",
+    "las-prisiones-piotr-kropotkin.pdf",
+    "patriotismo-y-gobierno-leon-tolstoi.pdf",
+    "seis-tesis-sobre-el-municipalismo-libertario-murray-bookchin.pdf"
+  ],
+    catalogFilenames: [
+    "Stefan Anarkowic - Contra el Dios Emperador. Juicios de la traición anarquista en Japón.pdf",
+    "Grupo J.D. Gómez Rojas - Juan Gandulfo: la hoja sanitaria, el policlínico de la IWW y su legado (1923-1942).pdf",
+    "Víctor García - Kotoku, Osugi, Yamaga: tres anarquistas japoneses.pdf",
+    "Rodolfo Montes de Oca - La conjura de los indomables.pdf",
+    "Lorena Paz Paredes - La Makhnovschina. Un movimiento libertario bajo fuego en Ucrania (1918-1921).pdf",
+    "Ba Jin - Los Mártires de Tokio y la Sociedad de la Guillotina.pdf",
+    "Lev Nikolaievich Tolstoi - Patriotismo y gobierno.pdf"
+  ],
   },
   {
     id: 'crimental',
@@ -139,13 +170,16 @@ export const EDITORIALES = [
     "Reflexiones sobre el Movimiento Anarquista en grecia Y la solidaridad con los_as Presos_as Politicos_as - Anónimo.pdf",
     "¿Anarquia_.pdf"
   ],
+    catalogFilenames: [
+    "Bob Black - Anarquía 101 (2012).pdf"
+  ],
   },
   {
     id: 'gato-negro',
     nombre: 'Editorial Gato Negro',
     lugar: 'Chile',
     descripcion: 'Editorial anarquista dedicada a la difusión de textos históricos y teóricos en formato cuadernillo.',
-    url: 'https://gatonegroeditorial.wordpress.com/',
+    url: null,
     logo: '/editoriales/gato-negro.png',
     origen: 'Gato Negro',
     filenames: [

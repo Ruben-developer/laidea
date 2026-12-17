@@ -44,7 +44,9 @@ const ownerForBook = (book) => {
   for (const id of PRIORIDAD) {
     const ed = EDITORIALES.find((e) => e.id === id);
     if (!ed) continue;
-    for (const fn of ed.filenames) {
+    const catalogList = ed.catalogFilenames || [];
+    if (catalogList.includes(book.filename)) return id;
+    for (const fn of (ed.filenames || [])) {
       const sc = scoreMatch(book, fn);
       if (sc > bestScore) {
         bestScore = sc;

@@ -7685,13 +7685,6 @@ export const regionData = {
         "filename": "Bey - El adis a la red de Hakim Bey.pdf"
       },
       {
-        "title": "Anarquía 101",
-        "author": "Bob Black",
-        "category": "teoria",
-        "filename": "Bob Black - Anarquía 101 (2012).pdf",
-        "pubYear": 2012
-      },
-      {
         "title": "La abolicin del trabajo",
         "author": "Bob Black",
         "category": "teoria",
@@ -14033,23 +14026,13 @@ export const regionData = {
         "filename": "Stefano d'Errico - Anarquismo y política. El 'programa mínimo' de los libertarios del Tercer Milenio.pdf"
       },
       {
-        "title": "Anarquía 101",
-        "author": "Bob Black",
-        "pubYear": 1986,
-        "category": "teoria",
-        "rating": 4.7,
-        "summary": "Edición alternativa del ensayo «¿Anarquía?» de Bob Black, publicada como «Anarquía 101».",
-        "subject": "Bob Black",
-        "filename": "Bob Black - Anarquía 101 (2012).pdf"
-      },
-      {
         "title": "¿Anarquía?",
         "author": "Bob Black",
         "pubYear": 1986,
         "category": "teoria",
         "rating": 4.7,
         "summary": "Ensayo de Bob Black que cuestiona los supuestos del anarquismo tradicional y propone una anarquía del disfrute.",
-        "filename": "Errico Malatesta - Anarquía.pdf"
+        "filename": "Bob Black - Anarquía 101 (2012).pdf"
       },
       {
         "title": "La Anarquía",
