@@ -14033,21 +14033,22 @@ export const regionData = {
         "filename": "Stefano d'Errico - Anarquismo y política. El 'programa mínimo' de los libertarios del Tercer Milenio.pdf"
       },
       {
+        "title": "Anarquía 101",
+        "author": "Bob Black",
+        "pubYear": 1986,
+        "category": "teoria",
+        "rating": 4.7,
+        "summary": "Edición alternativa del ensayo «¿Anarquía?» de Bob Black, publicada como «Anarquía 101».",
+        "subject": "Bob Black",
+        "filename": "Bob Black - Anarquía 101 (2012).pdf"
+      },
+      {
         "title": "¿Anarquía?",
         "author": "Bob Black",
         "pubYear": 1986,
-        "category": "acratas",
-        "rating": 4.7,
-        "summary": "Ensayo de Bob Black que cuestiona los supuestos del anarquismo tradicional y critica la moral del trabajo y la utopía, proponiendo una anarquía del disfrute.",
-        "subject": "Bob Black"
-      },
-      {
-        "title": "Anarquía",
-        "author": "Errico Malatesta",
-        "pubYear": 1891,
         "category": "teoria",
         "rating": 4.7,
-        "summary": "Versión del célebre texto de Malatesta sobre el ideal anarquista, su viabilidad y los medios para alcanzarlo.",
+        "summary": "Ensayo de Bob Black que cuestiona los supuestos del anarquismo tradicional y propone una anarquía del disfrute.",
         "filename": "Errico Malatesta - Anarquía.pdf"
       },
       {
@@ -14886,13 +14887,6 @@ export const regionData = {
         "category": "teoria",
         "rating": 4.5,
         "filename": "Gerfried Ambrosch - Reivindicacin de una dieta vegana.pdf"
-      },
-      {
-        "title": "Anarquia profesional y desarme teorico. Sobre Insurreccionalismo",
-        "author": "Miquel Amorós",
-        "category": "teoria",
-        "rating": 4.5,
-        "filename": "Miquel Amorós - Anarquia profesional y desarme teorico. Sobre Insurreccionalismo.pdf"
       },
       {
         "title": "Autonomia obrera, anarcosindicalismo, anarquismo",
