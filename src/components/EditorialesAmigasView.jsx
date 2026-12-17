@@ -6,19 +6,68 @@ import { getAllBooks } from '../utils/library';
 
 const PRIORIDAD = ['marea', 'acratas-de-salta', 'gato-negro', 'crimental'];
 
-const ownerForFilename = (filename) => {
-  if (!filename) return null;
-  for (const id of PRIORIDAD) {
-    const ed = EDITORIALES.find((e) => e.id === id);
-    if (ed && ed.filenames.includes(filename)) return id;
+const norm = (s) =>
+  (s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+
+const tokens = (s) => new Set(norm(s).split(' ').filter((w) => w.length > 2));
+
+const scoreMatch = (book, sourceFilename) => {
+  const bName = norm((book.filename || '').replace(/\.pdf$/i, ''));
+  const bTitle = norm(book.title || '');
+  const sName = norm((sourceFilename || '').replace(/\.pdf$/i, ''));
+  if (!sName) return 0;
+  if (bName && bName === sName) return 1;
+  if (bName && sName.length >= 12 && (bName.includes(sName) || sName.includes(bName))) return 0.96;
+  // comparar por titulo extraido del source
+  const parts = sourceFilename.replace(/\.pdf$/i, '').split(/\s+-\s+/);
+  const sTitle = norm(parts[0] || '');
+  const sTitleTokens = tokens(sTitle);
+  if (bTitle && sTitle && sTitleTokens.size >= 3) {
+    if (bTitle === sTitle) return 0.94;
+    const shorter = bTitle.length <= sTitle.length ? bTitle : sTitle;
+    const longer = bTitle.length > sTitle.length ? bTitle : sTitle;
+    if (longer.includes(shorter) && shorter.length >= Math.max(12, longer.length * 0.6)) return 0.9;
   }
-  return null;
+  // solapamiento de tokens (nombre completo)
+  const a = tokens(bName || bTitle);
+  const b = tokens(sName);
+  if (a.size < 3 || b.size < 3) return 0;
+  let inter = 0;
+  for (const t of a) if (b.has(t)) inter++;
+  const ratio = inter / Math.min(a.size, b.size);
+  const unionRatio = inter / Math.max(a.size, b.size);
+  if (ratio >= 0.85 && unionRatio >= 0.5) return ratio;
+  return 0;
 };
 
-const matchesEditorial = (book, editorial) => {
+const ownerForBook = (book) => {
+  if (!book) return null;
+  let bestId = null;
+  let bestScore = 0;
+  for (const id of PRIORIDAD) {
+    const ed = EDITORIALES.find((e) => e.id === id);
+    if (!ed) continue;
+    for (const fn of ed.filenames) {
+      const sc = scoreMatch(book, fn);
+      if (sc > bestScore) {
+        bestScore = sc;
+        bestId = id;
+      }
+      if (bestScore >= 1) return bestId;
+    }
+  }
+  return bestScore >= 0.85 ? bestId : null;
+};
+
+const matchesEditorial = (book, editorial, ownerCache) => {
   if (!book) return false;
   if (book.origen) return book.origen === editorial.origen;
-  return ownerForFilename(book.filename) === editorial.id;
+  return ownerCache.get(book) === editorial.id;
 };
 
 const Logo = ({ nombre, logo, darkMode }) => {
@@ -58,7 +107,7 @@ const EditorialModal = ({ editorial, books, darkMode, onClose, onRead }) => {
       <div className={`relative w-full max-w-3xl max-h-[85vh] overflow-hidden rounded-lg border-2 shadow-2xl flex flex-col ${darkMode ? 'bg-gray-900 border-accent/50' : 'bg-[#f6f0e4] border-line'}`}>
         <div className={`flex items-start justify-between gap-4 p-5 border-b-2 ${darkMode ? 'border-accent/50' : 'border-line'}`}>
           <div className="flex items-center gap-4 min-w-0">
-            <div className={`w-16 h-16 shrink-0 rounded overflow-hidden border ${darkMode ? 'border-accent/50 bg-black/20' : 'border-line bg-amber-50'}`}>
+            <div className={`w-16 h-16 shrink-0 rounded overflow-hidden border ${darkMode ? 'border-accent/50 bg-white' : 'border-line bg-white'}`}>
               <Logo nombre={editorial.nombre} logo={editorial.logo} darkMode={darkMode} />
             </div>
             <div className="min-w-0">
@@ -115,9 +164,11 @@ const EditorialesAmigasView = ({ darkMode, regionData, onRead = () => {} }) => {
   const allBooks = useMemo(() => getAllBooks(regionData || {}), [regionData]);
 
   const booksByEditorial = useMemo(() => {
+    const ownerCache = new Map();
+    for (const b of allBooks) ownerCache.set(b, ownerForBook(b));
     const map = {};
     for (const ed of EDITORIALES) {
-      map[ed.id] = allBooks.filter((b) => matchesEditorial(b, ed));
+      map[ed.id] = allBooks.filter((b) => matchesEditorial(b, ed, ownerCache));
     }
     return map;
   }, [allBooks]);
@@ -143,7 +194,7 @@ const EditorialesAmigasView = ({ darkMode, regionData, onRead = () => {} }) => {
               onClick={() => setSelected(ed)}
               className={`${cardClass} border-2 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all flex flex-col text-left`}
             >
-              <div className={`h-44 flex items-center justify-center border-b-2 ${darkMode ? 'bg-black/20 border-accent/50' : 'bg-amber-50 border-line'}`}>
+              <div className={`h-44 flex items-center justify-center border-b-2 ${darkMode ? 'bg-white border-accent/50' : 'bg-white border-line'}`}>
                 <Logo nombre={ed.nombre} logo={ed.logo} darkMode={darkMode} />
               </div>
               <div className="p-5 flex flex-col gap-2 flex-1">
