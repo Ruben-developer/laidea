@@ -307,7 +307,7 @@ const AnarchistArchive = () => {
           )}
 
           {activeView === VIEWS.AMIGAS && (
-            <EditorialesAmigasView darkMode={darkMode} />
+            <EditorialesAmigasView darkMode={darkMode} regionData={regionData} onRead={setReadingBook} />
           )}
 
           {activeView === VIEWS.CONTACT && (
