@@ -99,7 +99,7 @@ const EditorialModal = ({ editorial, books, darkMode, onClose, onRead }) => {
       <div className={`relative w-full max-w-3xl max-h-[85vh] overflow-hidden rounded-lg border-2 shadow-2xl flex flex-col ${darkMode ? 'bg-gray-900 border-accent/50' : 'bg-[#f6f0e4] border-line'}`}>
         <div className={`flex items-start justify-between gap-4 p-5 border-b-2 ${darkMode ? 'border-accent/50' : 'border-line'}`}>
           <div className="flex items-center gap-4 min-w-0">
-            <div className={`w-16 h-16 shrink-0 rounded overflow-hidden border ${darkMode ? 'border-accent/50 bg-white' : 'border-line bg-white'}`}>
+            <div className={`w-16 h-16 shrink-0 rounded overflow-hidden border ${darkMode ? 'border-accent/50 bg-[#FFFFFF]' : 'border-line bg-[#FFFFFF]'}`}>
               <Logo nombre={editorial.nombre} logo={editorial.logo} darkMode={darkMode} />
             </div>
             <div className="min-w-0">
@@ -186,7 +186,7 @@ const EditorialesAmigasView = ({ darkMode, regionData, onRead = () => {} }) => {
               onClick={() => setSelected(ed)}
               className={`${cardClass} border-2 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all flex flex-col text-left`}
             >
-              <div className={`h-44 flex items-center justify-center border-b-2 ${darkMode ? 'bg-white border-accent/50' : 'bg-white border-line'}`}>
+              <div className={`h-44 flex items-center justify-center border-b-2 ${darkMode ? 'bg-[#FFFFFF] border-accent/50' : 'bg-[#FFFFFF] border-line'}`}>
                 <Logo nombre={ed.nombre} logo={ed.logo} darkMode={darkMode} />
               </div>
               <div className="p-5 flex flex-col gap-2 flex-1">
