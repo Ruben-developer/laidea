@@ -30,6 +30,7 @@ import PraxisView from './PraxisView';
 import ReadingPathsView from './ReadingPathsView';
 import GlossaryView from './GlossaryView';
 import ContactView from './ContactView';
+import EditorialesAmigasView from './EditorialesAmigasView';
 import ReaderOverlay from './ReaderOverlay';
 import RegionModal from './RegionModal';
 import EventModal from './EventModal';
@@ -303,6 +304,10 @@ const AnarchistArchive = () => {
               onRead={setReadingBook}
               onOpenLibrary={openLibraryWithFilters}
             />
+          )}
+
+          {activeView === VIEWS.AMIGAS && (
+            <EditorialesAmigasView darkMode={darkMode} />
           )}
 
           {activeView === VIEWS.CONTACT && (

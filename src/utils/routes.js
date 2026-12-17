@@ -33,6 +33,7 @@ export const VIEW_SLUGS = {
   [VIEWS.ACRATAS]: 'acratas',
   [VIEWS.PATHS]: 'rutas',
   [VIEWS.GLOSSARY]: 'glosario',
+  [VIEWS.AMIGAS]: 'editoriales',
   [VIEWS.CONTACT]: 'contacto',
   [VIEWS.STATS]: 'estadisticas'
 };

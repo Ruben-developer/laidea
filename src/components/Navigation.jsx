@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { Calendar, MapPin, User, Heart, BookOpen, Compass, Milestone, UserSquare, X } from 'lucide-react';
+import { Calendar, MapPin, User, Heart, BookOpen, Compass, Milestone, UserSquare, HeartHandshake, X } from 'lucide-react';
 import { THEME, VIEWS } from '../constants';
 
 const Navigation = ({
@@ -41,6 +41,7 @@ const Navigation = ({
     { view: VIEWS.ACRATAS, label: 'Acratas', icon: UserSquare },
     { view: VIEWS.THEORIES, label: 'Praxis', icon: Compass },
     { view: VIEWS.PATHS, label: 'Rutas', icon: Milestone },
+    { view: VIEWS.AMIGAS, label: 'Editoriales', icon: HeartHandshake },
     { view: VIEWS.FAVORITES, label: `Mi Biblioteca (${favoriteCount})`, icon: Heart }
   ];
 
