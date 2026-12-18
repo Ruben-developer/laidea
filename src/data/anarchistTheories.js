@@ -486,7 +486,7 @@ export const anarchistTheories = [
       "Cuadernos de negación",
       "Antes del momento",
       "Ai ferri corti. Romper con esta realidad",
-      "Anarquia profesional y desarme teorico. Sobre Insurreccionalismo",
+      "Anarquía profesional y desarme teórico",
       "Anarquia insurreccionalista, organizarse para atacar",
       "La accion sometida a la critica",
       "Un plan de organización anarquista",
