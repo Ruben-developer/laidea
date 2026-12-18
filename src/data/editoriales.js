@@ -8,6 +8,7 @@ export const EDITORIALES = [
     lugar: 'Salta, Argentina',
     descripcion: 'Proyecto editorial e investigación sobre la historia del anarquismo en Salta. Reúne prensa, estudios, perfiles y fuentes documentales.',
     url: 'https://acratasdesalta.wordpress.com/',
+    urlLabel: 'Sitio de Ácratas de Salta',
     logo: '/editoriales/acratas-de-salta.png',
     origen: 'Ácratas de Salta',
     filenames: [

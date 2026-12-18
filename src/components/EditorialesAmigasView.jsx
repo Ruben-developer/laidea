@@ -214,7 +214,7 @@ const EditorialesAmigasView = ({ darkMode, regionData, onRead = () => {} }) => {
                       className={`inline-flex items-center gap-2 text-sm font-medium ${darkMode ? 'text-red-400 hover:text-red-300' : 'text-amber-800 hover:text-amber-950'}`}
                     >
                       <ExternalLink size={14} />
-                      Visitar sitio
+                      {ed.urlLabel || 'Visitar sitio'}
                     </a>
                   ) : <span />}
                   <span className={`text-sm font-medium ${darkMode ? 'text-gray-300' : 'text-amber-900'}`}>Ver textos →</span>
