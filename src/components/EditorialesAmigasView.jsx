@@ -175,7 +175,7 @@ const EditorialesAmigasView = ({ darkMode, regionData, onRead = () => {} }) => {
         Editoriales
       </h2>
       <p className={`text-sm mb-8 max-w-3xl ${muted}`}>
-        Proyectos y editoriales que comparten, editan y cuidan memoria anarquista. Haz clic en una editorial para ver sus textos en la biblioteca.
+        Proyectos editoriales que comparten, editan y cuidan la memoria anarquista. Haz clic en una editorial para ver sus textos en la biblioteca o conocer su página web.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
