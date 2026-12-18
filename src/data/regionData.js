@@ -506,7 +506,8 @@ export const regionData = {
         "category": "historia",
         "rating": 4.6,
         "summary": "El activismo de las mujeres de la Federación Obrera Femenina de La Paz y su papel central en el desarrollo del anarquismo boliviano entre 1927 y 1946.",
-        "filename": "Ivanna Margarucci - Cocinando la revolución en la ciudad de La Paz (1927-1946).pdf"
+        "filename": "cocinando-la-revolucion-en-la-ciudad-de-la-paz-ivanna-margarucci.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "Los artesanos libertarios y la ética del trabajo",
@@ -659,7 +660,8 @@ export const regionData = {
         "category": "historia",
         "rating": 4.5,
         "summary": "La labor del médico y anarquista Juan Gandulfo en la hoja sanitaria y el policlínico de la IWW en Chile (1923-1942): medicina popular, salud obrera y su legado.",
-        "filename": "Grupo J.D. Gómez Rojas - Juan Gandulfo: la hoja sanitaria, el policlínico de la IWW y su legado (1923-1942).pdf"
+        "filename": "juan-gandulfo-varios-autores.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "Entre el dolor y la ira, la venganza de Ramón Ramón",
@@ -4332,7 +4334,8 @@ export const regionData = {
         "category": "historia",
         "rating": 4.6,
         "summary": "Motín y evasión anarquista en la colonia penitenciaria de la Guayana francesa.",
-        "filename": "Rodolfo Montes de Oca - La conjura de los indomables.pdf"
+        "filename": "la-conjura-de-los-indomables-rodolfo-montes-de-oca.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "La comuna de París (antología)",
@@ -4670,7 +4673,8 @@ export const regionData = {
         "category": "historia",
         "rating": 4.6,
         "summary": "Crónica de los anarquistas japoneses ejecutados en 1911 y del movimiento de Kōtoku Shūsui.",
-        "filename": "Ba Jin - Los Mártires de Tokio y la Sociedad de la Guillotina.pdf"
+        "filename": "los-martires-de-tokio-li-pei-kan.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "Kotoku, Osugi, Yamaga: tres anarquistas japoneses",
@@ -4679,7 +4683,8 @@ export const regionData = {
         "category": "historia",
         "rating": 4.6,
         "summary": "Biografías de tres anarquistas japoneses —Kōtoku Shūsui, Ōsugi Sakae y Yamaga Taiji—, víctimas de la represión del Estado japonés entre el incidente Taigyaku Jiken (1911) y la masacre del gran terremoto de Kantō (1923).",
-        "filename": "Víctor García - Kotoku, Osugi, Yamaga: tres anarquistas japoneses.pdf"
+        "filename": "kotoku-osugi-yamaga-victor-garcia.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "Contra el Dios Emperador. Juicios de la traición anarquista en Japón",
@@ -4688,7 +4693,8 @@ export const regionData = {
         "category": "historia",
         "rating": 4.6,
         "summary": "Los juicios por traición contra los anarquistas japoneses del incidente Taigyaku Jiken (1911): el mito del emperador y la represión judicial del anarquismo en Japón.",
-        "filename": "Stefan Anarkowic - Contra el Dios Emperador. Juicios de la traición anarquista en Japón.pdf"
+        "filename": "contra-el-dios-emperador-stefan-anarkowic.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "Museihushugi: el anarquismo japonés",
@@ -5142,7 +5148,8 @@ export const regionData = {
         "category": "historia",
         "rating": 4.7,
         "summary": "Estudio del movimiento campesino libertario ucraniano de Néstor Makhno durante la guerra civil rusa.",
-        "filename": "Lorena Paz Paredes - La Makhnovschina. Un movimiento libertario bajo fuego en Ucrania (1918-1921).pdf"
+        "filename": "la-makhnovschina-lorena-paz-paredes.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "Los anarquistas y los soviets",
@@ -5523,7 +5530,8 @@ export const regionData = {
         "category": "historia",
         "rating": 4.5,
         "summary": "Relato de la fuga de presos anarquistas de la cárcel de Punta Carretas (Montevideo) a través de un túnel excavado desde una carbonería vecina en 1971.",
-        "filename": "Varios autores - Fuga del penal de Punta Carretas.pdf"
+        "filename": "fuga-del-penal-de-punta-carretas.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "Orígenes del movimiento obrero en el Uruguay",
@@ -6287,6 +6295,55 @@ export const regionData = {
   },
   "Ideas": {
     "books": [
+      {
+        "title": "El poblado fronterizo de Tijuana",
+        "author": "Marco Antonio Samaniego López",
+        "category": "historia",
+        "filename": "el-poblado-fronterizo-de-tijuana-marco-antonio-samaniego-lopez.pdf",
+        "origen": "MAREA"
+      },
+      {
+        "title": "El comunismo libertario y el régimen de transición I",
+        "author": "Christian Cornelissen",
+        "category": "teoria",
+        "filename": "el-comunismo-libertario-y-el-regimen-de-transicion-i-christian-cornelissen.pdf",
+        "origen": "MAREA"
+      },
+      {
+        "title": "El comunismo libertario y el régimen de transición II",
+        "author": "Christian Cornelissen",
+        "category": "teoria",
+        "filename": "el-comunismo-libertario-y-el-regimen-de-transicion-ii-christian-cornelissen.pdf",
+        "origen": "MAREA"
+      },
+      {
+        "title": "El Debate sobre la Organización Anarquista",
+        "author": "Varios autores",
+        "category": "teoria",
+        "filename": "el-debate-sobre-la-organizacion-anarquista-varios-autores.pdf",
+        "origen": "MAREA"
+      },
+      {
+        "title": "El Proyecto Revolucionario",
+        "author": "Alfredo Maria Bonanno",
+        "category": "teoria",
+        "filename": "el-proyecto-revolucionario-alfredo-maria-bonanno.pdf",
+        "origen": "MAREA"
+      },
+      {
+        "title": "La anarquía desde el punto de vista de un cristiano",
+        "author": "Jacques Ellul",
+        "category": "teoria",
+        "filename": "la-anarquia-desde-el-punto-de-vista-de-un-cristiano.pdf",
+        "origen": "MAREA"
+      },
+      {
+        "title": "La Biblia, fuente de anarquía",
+        "author": "Jacques Ellul",
+        "category": "teoria",
+        "filename": "la-biblia-fuente-de-anarquia-jacques-ellul.pdf",
+        "origen": "MAREA"
+      },
       {
         "title": "Mujeres para la historia. La España soleada del siglo XX",
         "author": "Antonina Rodrigo",
@@ -10081,7 +10138,8 @@ export const regionData = {
         "title": "Patriotismo y gobierno",
         "author": "Lev Nikolaievich Tolstoi",
         "category": "teoria",
-        "filename": "Lev Nikolaievich Tolstoi - Patriotismo y gobierno.pdf"
+        "filename": "patriotismo-y-gobierno-leon-tolstoi.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "Que es el dinero",
@@ -13631,7 +13689,8 @@ export const regionData = {
         "category": "teoria",
         "rating": 4.6,
         "summary": "La obra política y filosófica de Reclus, más allá del geógrafo: el ideal anarquista como horizonte ético.",
-        "filename": "Élisée Reclus - El ideal anarquista.pdf"
+        "filename": "el-ideal-anarquista-elisee-reclus.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "¡Abajo los jefes!",
@@ -14253,7 +14312,8 @@ export const regionData = {
         "category": "teoria",
         "rating": 4.6,
         "summary": "Crítica radical del sistema penitenciario desde la propia experiencia carcelaria de Kropotkin.",
-        "filename": "Piotr Kropotkin - Las prisiones.pdf"
+        "filename": "las-prisiones-piotr-kropotkin.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "El Estado",
@@ -14271,7 +14331,8 @@ export const regionData = {
         "category": "teoria",
         "rating": 4.6,
         "summary": "Idealistas y materialistas: la ciencia contra la autoridad como fundamento de la libertad.",
-        "filename": "Mijaíl Bakunin - El principio de autoridad.pdf"
+        "filename": "el-principio-de-autoridad-mijail-bakunin.pdf",
+        "origen": "MAREA"
       },
       {
         "title": "El principio del Estado",
@@ -17677,7 +17738,8 @@ export const regionData = {
         "rating": null
       },
       {
-        "filename": "Murray Bookchin - Seis tesis sobre municipalismo libertario.pdf",
+        "filename": "seis-tesis-sobre-el-municipalismo-libertario-murray-bookchin.pdf",
+        "origen": "MAREA",
         "category": "teoria",
         "author": "Murray Bookchin",
         "title": "Seis tesis sobre municipalismo libertario",
@@ -20608,7 +20670,8 @@ export const regionData = {
         "author": "Bartolomeo Vanzetti",
         "pubYear": null,
         "category": "acratas",
-        "filename": "Bartolomeo Vanzetti - Historia de la vida de un proletario (2013).pdf",
+        "filename": "historia-de-la-vida-de-un-proletario-bartolomeo-vanzetti.pdf",
+        "origen": "MAREA",
         "subject": "Bartolomeo Vanzetti"
       }
     ]

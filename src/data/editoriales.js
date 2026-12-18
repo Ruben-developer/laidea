@@ -158,7 +158,6 @@ export const EDITORIALES = [
     "La Anarquia - Errico Malatesta.pdf",
     "La Insurreccion que llega.pdf",
     "La Peste, La Bestia y el Monstruo…Johann Most - Aníbal D'Auria.pdf",
-    "La Sociedad Industrial y Su Futuro.pdf",
     "Las 12 Pruebas De la Inexistencia de Dios.pdf",
     "Llamamiento.pdf",
     "Los Invisibles.pdf",
