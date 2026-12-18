@@ -6,7 +6,7 @@ export const EDITORIALES = [
     id: 'acratas-de-salta',
     nombre: 'Idea Editorial Salta',
     lugar: 'Salta, Argentina',
-    descripcion: 'Proyecto editorial e investigación sobre la historia del anarquismo en Salta. Reúne prensa, estudios, perfiles y fuentes documentales.',
+    descripcion: 'Proyecto editorial salteño de difusión de historia y pensamiento anarquista. Se articula con el trabajo de investigación de Ácratas de Salta; el enlace abre el sitio de Ácratas.',
     url: 'https://acratasdesalta.wordpress.com/',
     urlLabel: 'Sitio de Ácratas de Salta',
     logo: '/editoriales/acratas-de-salta.png',
