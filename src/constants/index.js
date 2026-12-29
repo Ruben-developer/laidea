@@ -29,6 +29,7 @@ export const VIEWS = {
   ACRATAS: 'acratas',
   PATHS: 'paths',
   GLOSSARY: 'glossary',
+  AMIGAS: 'amigas',
   CONTACT: 'contact',
   STATS: 'stats'
 };
@@ -45,6 +46,7 @@ export const VIEW_LABELS = {
   [VIEWS.ACRATAS]: 'Acratas',
   [VIEWS.PATHS]: 'Rutas',
   [VIEWS.GLOSSARY]: 'Glosario',
+  [VIEWS.AMIGAS]: 'Editoriales',
   [VIEWS.CONTACT]: 'Contacto',
   [VIEWS.STATS]: 'Estadísticas'
 };

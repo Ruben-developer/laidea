@@ -10,6 +10,7 @@ export const timelineEvents = [
     "region": "Mediterráneo y Caribe",
     "category": "historia",
     "relatedTexts": [
+      "Utopismo socialista (1830-1893)",
       "Utopías antiguas y modernas",
       "Prehistoria del anarquismo",
       "El anarquismo en la antigua Grecia",
@@ -151,6 +152,8 @@ export const timelineEvents = [
     "region": "Argentina y Uruguay",
     "category": "historia",
     "relatedTexts": [
+      "La primera huelga general en el Uruguay (23 de mayo 1911)",
+      "Textos",
       "El movimiento anarquista en la Argentina (Desde sus inicios hasta 1910)",
       "Los anarquistas expropiadores",
       "La Patagonia Rebelde",
@@ -252,6 +255,7 @@ export const timelineEvents = [
     "region": "Chile",
     "category": "historia",
     "relatedTexts": [
+      "De la poesía a la revolución",
       "Sin Dios ni patrones. Historia del anarquismo en la región chilena (1890-1990)",
       "Destruir para construir: violencia y acción directa en la corriente anarquista chilena (1890-1914)",
       "La propaganda por los hechos en el movimiento anarquista chileno (1890-1910)",
@@ -350,6 +354,8 @@ export const timelineEvents = [
     "region": "Perú, Bolivia, Colombia y Paraguay",
     "category": "historia",
     "relatedTexts": [
+      "El dolor paraguayo",
+      "El anarquismo en Colombia",
       "Anarquismo y sindicalismo en el Perú (1904-1929)",
       "El anarcosindicalismo en el Perú",
       "El anarcosindicalismo en el sur andino peruano: Arequipa, Mollendo, Cusco, Puno",
@@ -385,6 +391,7 @@ export const timelineEvents = [
     "region": "México y Sur de EE.UU.",
     "category": "historia",
     "relatedTexts": [
+      "Manifiesto y poemas",
       "Historia de la Revolucion Mexicana",
       "Revolución en Baja California, México (1911)",
       "Baja California heroica",
@@ -468,6 +475,7 @@ export const timelineEvents = [
     "author": "Chris Ealham",
     "description": "1890-1936 · España",
     "relatedTexts": [
+      "Lobos en España (Estudio político-religioso)",
       "El arraigo del anarquismo en Cataluña",
       "Historiografía reciente sobre el anarquismo y el sindicalismo en España (1870-1923)",
       "La calle como memoria y conflicto (Barcelona, 1914-1923)",
@@ -597,6 +605,8 @@ export const timelineEvents = [
     "region": "Rusia y Ucrania",
     "category": "historia",
     "relatedTexts": [
+      "Historia del Movimiento Makhnovista",
+      "Setenta dias en Rusia. Lo que yo pienso",
       "La revolución desconocida",
       "Los anarquistas en la Revolución Rusa: la Makhnovtchina (Ucrania 1919)",
       "La Revolución Rusa en Ucrania (1918-1921)",
@@ -734,6 +744,8 @@ export const timelineEvents = [
     "author": "Julián Vadillo Muñoz",
     "description": "1931-1934 · España",
     "relatedTexts": [
+      "Los anarquistas en la crisis politica española",
+      "El Amigo del Pueblo. Un modelo de prensa obrera. Azuaga 1930-33",
       "Heroínas",
       "A propósito de la rebelión en Asturias. Octubre 1934",
       "Casas Viejas. No convertir la rebelión en cultura",
@@ -764,6 +776,10 @@ export const timelineEvents = [
     "region": "Global / Internacional",
     "category": "historia",
     "relatedTexts": [
+      "Vidas cortas pero llenas",
+      "Corazon de tinta",
+      "Venezuela, la revolución como espectaculo",
+      "El anarquismo en América Latina",
       "La anarquía a través de los tiempos",
       "El anarquismo: historia de las ideas y movimientos libertarios",
       "Bajo la bandera negra",
@@ -852,6 +868,8 @@ export const timelineEvents = [
     "region": "España",
     "category": "historia",
     "relatedTexts": [
+      "Durruti en la revolución española",
+      "Homenaje a Catalua",
       "Los anarquistas en la crisis política española (1869-1939)",
       "Homenaje a Cataluña",
       "La CNT en la revolución española (Vol. I)",
@@ -955,6 +973,7 @@ export const timelineEvents = [
     "author": "Gastón Leval",
     "description": "1936-1939 · España",
     "relatedTexts": [
+      "La colectivizacin",
       "Las colectividades libertarias en España (1936-1938)",
       "La experiencia autogestionaria durante la Guerra Civil española",
       "La sociedad rural anarquista durante la guerra civil española",
@@ -1008,6 +1027,8 @@ export const timelineEvents = [
     "region": "España",
     "category": "historia",
     "relatedTexts": [
+      "Mujeres Libres. Emancipacción femenina y revolución social",
+      "Propuestas anarcofeministas en La conquista del pan",
       "Mujeres Libres. España 1936-1939",
       "Mujeres Libres: emancipación femenina y revolución social",
       "El anarcofeminismo en España: las propuestas de Mujeres Libres",
@@ -1037,6 +1058,7 @@ export const timelineEvents = [
     "region": "España, Francia e Italia",
     "category": "historia",
     "relatedTexts": [
+      "Republicanos espaoles en la liberación de París",
       "La resistencia Libertaria contra el Franquismo. El D.I.",
       "Los servicios secretos en España. La represión contra el Movimiento Libertario español",
       "Los libertarios y la Memoria histórica",
@@ -1217,6 +1239,7 @@ export const timelineEvents = [
     "region": "España",
     "category": "historia",
     "relatedTexts": [
+      "Pequea historia del reformismo okupa matritense",
       "Movilizando a los precarios. El anarcosindicalismo español contemporáneo ante el capitalismo flexible",
       "De la tierra a los supermercados. El SAT como ejemplo de particularismo militante y de renovación sindical",
       "Narrativas de la reconversión. Historias de vida, memoria social y acción colectiva en el astillero de Puerto Real",
